@@ -1,0 +1,81 @@
+{
+ "afirmaciones": [
+  {
+   "texto": "Entre las 20 mayores ciudades del mundo figuran cinco del Subcontinente Indio (Bombay, Nueva Delhi, Dacca, Calcuta y Karachi), dos del Sureste Asiático (Yakarta y Manila) y tres de China (Shangai, Pekín y Tianjin)",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025: 15 de las 20 mayores ciudades del mundo están en la región. Seis del Subcontinente indio (Dacca, Delhi, Calcuta, Karachi, Bombay y Lahore), cuatro del Sureste asiático (Yakarta, Manila, Bangkok y Ciudad Ho Chi Minh), tres de China (Shanghái, Cantón y Pekín), Seúl y Estambul. Yakarta, con 41,9 millones, es la mayor ciudad del mundo.",
+   "nota": "Tianjin sale de la lista y entran Lahore, Bangkok y Ciudad Ho Chi Minh. Las cifras no son comparables con las del manual: la ONU delimita ahora todas las ciudades con un mismo criterio (el grado de urbanización), que agranda mucho Yakarta, Dacca o Cantón."
+  },
+  {
+   "texto": "La tasa de urbanización del Subcontinente Indio y del Sureste Asiático en 2015 es todavía bastante baja: 30% en el Subcontinente Indio, 40% en el Sureste Asiático, mientras que China, que en 2008 tenía el 45%, en 2015 ha pasado al 54%",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025 (definiciones nacionales), 2025: Asia meridional, 37,9 %; India, 35,7 %; Sureste asiático, 54,4 %; China, 66,3 % (67,0 % a fin de 2024 según la Oficina Nacional de Estadística); mundo, 57,8 %.",
+   "nota": "China ha superado ampliamente la media mundial. La ONU ha revisado además las cifras de 2015: hoy estima el 57,3 % para China y el 47,9 % para el Sureste asiático."
+  },
+  {
+   "texto": "En la India la población urbana crece al 2,5% anual, en Pakistán, Camboya e Indonesia al 2,8%, Tailandia, Vietnam y China al 3%, Bangladés al 3,5% y Laos al 5%",
+   "apartado": "3.3.2",
+   "hoy": "Crecimiento anual medio de la población urbana entre 2020 y 2025 (cálculo propio con las World Urbanization Prospects 2025 y las World Population Prospects 2024): India, 1,8 %; Pakistán, 2,7 %; Camboya, 1,9 %; Indonesia, 1,9 %; Tailandia, 1,9 %; Vietnam, 2,4 %; China, 0,7 %; Bangladés, 2,5 %; Laos, 3,4 %.",
+   "nota": "El crecimiento urbano se ha frenado en todos los países, y sobre todo en China, cuya población total ya disminuye: sus ciudades crecen solo con el éxodo rural."
+  },
+  {
+   "texto": "China, aunque en conjunto sigue siendo un país débilmente urbanizado, en valores absolutos, cuenta con la mayor población urbana del mundo: casi 750 millones de personas viven en ciudades",
+   "apartado": "3.3.2",
+   "hoy": "Oficina Nacional de Estadística: 943,5 millones de habitantes urbanos a fin de 2024, el 67,0 % de la población.",
+   "nota": "Casi 200 millones más que en la edición del manual. Ya no puede decirse que China sea un país débilmente urbanizado."
+  },
+  {
+   "texto": "China cuenta en 2014 con más de 50 ciudades millonarias, de las cuales cuatro pasan de los diez millones de habitantes: Shenzhen, Guangzhou, Pekín, con 11,7 mill. y Shanghai con 20 millones en su aglomeración urbana",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025: 72 ciudades de un millón de habitantes o más en China (la India tiene 79) y las mismas cuatro por encima de los diez millones: Shanghái, 29,6 millones; Cantón, 27,6; Pekín, 17,0; Shenzhen, 13,9.",
+   "nota": "Con el criterio común de la ONU, la India tiene ya más ciudades millonarias que China. Los municipios chinos de rango provincial son mucho mayores que la ciudad: el de Shanghái tenía 24,8 millones de habitantes a fin de 2024 y el de Pekín, 21,8, incluidas sus áreas rurales."
+  },
+  {
+   "texto": "Bangalore se ha convertido en centro de las multinacionales de la informática [...] cuya población ha pasado de 1,7 millones de hab. en 1970 a 2,9 millones en 1991 y a 8,5 millones en el 2015",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025: 13,2 millones de habitantes en 2025 (8,9 en 2010). La ONU prevé que siga creciendo, más despacio, hasta unos 14,3 millones en 2050.",
+   "nota": "Con el criterio común de la ONU, Bangalore es hoy la cuarta ciudad de la India, por detrás de Delhi, Calcuta y Bombay, y por delante de Madrás."
+  },
+  {
+   "texto": "En Camboya, la capital del país, Pnonh Penh (1,5 millones de hab. en 2015), absorbe más del 60% de la población urbana total, sin que aparezca ninguna otra ciudad que llegue a los 200.000",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025: Phnom Penh tiene 2,26 millones de habitantes; la segunda ciudad, Siem Reap, 353.000, y la tercera, Battambang, 180.000.",
+   "nota": "La macrocefalia se mantiene (la capital es más de seis veces mayor que la segunda ciudad), pero Siem Reap, la ciudad de los templos de Angkor y del turismo, ya supera los 200.000 habitantes."
+  },
+  {
+   "texto": "Los contrastes van desde Yemen y Afganistán que registran menos del 30% [de población urbana] a los países petroleros del Golfo que superan el 90% (Kuwait, Bahrein, Qatar), al igual que Israel (91% en 2014)",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025 (definiciones nacionales): Kuwait y Baréin, 100 %; Catar, 99,4 %; Israel, 91,6 %; Yemen, 37,0 %; Afganistán, 25,9 %.",
+   "nota": "Afganistán sigue siendo de los países menos urbanizados del mundo; Yemen ya ha pasado del 30 %."
+  },
+  {
+   "texto": "En Beirut vive el 35% de la población total del Líbano",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025: Beirut tiene 1,79 millones de habitantes, el 30,5 % de la población del Líbano (cálculo propio con las World Population Prospects 2024).",
+   "nota": "El peso de la capital sigue siendo muy alto: es un caso claro de macrocefalia."
+  },
+  {
+   "texto": "Turquía es el país que cuenta con el mayor número de ciudades millonarias y con el sistema urbano más equilibrado del conjunto",
+   "apartado": "3.3.2",
+   "hoy": "World Urbanization Prospects 2025: Irak tiene 8 ciudades de un millón de habitantes o más, y Turquía e Irán, 7 cada una. En Turquía: Estambul (15,0 millones), Ankara (3,6), Esmirna (2,7), Bursa (2,3), Gaziantep (1,6), Antalya (1,3) y Sincan (1,2).",
+   "nota": "La cuenta depende mucho de cómo se delimitan las ciudades: con el criterio de la ONU algunos barrios periféricos aparecen como ciudades aparte (Sincan está junto a Ankara), así que la comparación es aproximada. Estambul sigue siendo, con diferencia, la mayor ciudad del Próximo y Medio Oriente."
+  }
+ ],
+ "cuadros": [
+  {
+   "titulo": "Grandes ciudades con cifras en el manual",
+   "columnas": ["Manual (2014-2015)"],
+   "columnaHoy": "Oficial: municipio (fin de 2024)",
+   "escalaDatos": 1000,
+   "filas": [
+    {"nombre": "Shanghái", "manual": [20000000], "hoy": {"valor": 24800000, "fecha": "municipio de rango provincial, NBS"}, "wup": "CHN|Shanghái"},
+    {"nombre": "Cantón (Guangzhou)", "manual": [null], "hoy": null, "wup": "CHN|Cantón"},
+    {"nombre": "Pekín", "manual": [11700000], "hoy": {"valor": 21830000, "fecha": "municipio de rango provincial, NBS"}, "wup": "CHN|Pekín"},
+    {"nombre": "Shenzhen", "manual": [null], "hoy": null, "wup": "CHN|Shenzhen"},
+    {"nombre": "Bangalore", "manual": [8500000], "hoy": null, "wup": "IND|Bangalore"},
+    {"nombre": "Phnom Penh", "manual": [1500000], "hoy": null, "wup": "KHM|Phnom Penh"}
+   ],
+   "nota": "El manual no da cifras de Cantón ni de Shenzhen: solo dice que pasan de los diez millones. Los municipios chinos de rango provincial incluyen extensas áreas rurales, por eso su población no se puede comparar con la de la ciudad. La India no hace censo desde 2011 y Camboya no publica estimaciones anuales de sus ciudades. Columna de la ONU: World Urbanization Prospects 2025, ciudad delimitada con el grado de urbanización."
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "titulo": "Ciudades y redes urbanas de Asia meridional y oriental",
+ "preguntas": [
+  {
+   "id": "mayor-ciudad",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 2025
+   },
+   "enunciado": "En el mapa de 2025, ¿cuál es la mayor ciudad del mundo según la ONU?",
+   "opciones": [
+    {
+     "t": "Yakarta (41,9 millones), seguida de Dacca (36,6) y Tokio (33,4)",
+     "r": "Con el criterio común de la ONU (World Urbanization Prospects 2025), las ciudades del sur y el sureste de Asia ya superan a Tokio.",
+     "ok": true
+    },
+    {
+     "t": "Tokio",
+     "r": "Ha bajado al tercer puesto."
+    },
+    {
+     "t": "Shanghái",
+     "r": "Es la quinta (29,6 millones)."
+    },
+    {
+     "t": "Bombay",
+     "r": "Tiene 20,2 millones."
+    }
+   ],
+   "explicacion": [
+    "15 de las 20 mayores ciudades del mundo están en la región."
+   ],
+   "manual": "Apartado 3.3.2"
+  },
+  {
+   "id": "perlas",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 2025,
+    "trazados": [
+     "Delta del río de las Perlas",
+     "Delta del Yangtsé"
+    ]
+   },
+   "enunciado": "Con el trazado del delta del río de las Perlas, ¿qué ciudades lo forman?",
+   "opciones": [
+    {
+     "t": "Cantón, Shenzhen, Dongguan, Foshan, Hong Kong y Macao: una de las mayores concentraciones urbanas e industriales del mundo, la «fábrica del mundo»",
+     "r": "Es una de las regiones abiertas al exterior que describe el manual.",
+     "ok": true
+    },
+    {
+     "t": "Shanghái, Nanjing y Hangzhou",
+     "r": "Esas son las del delta del Yangtsé."
+    },
+    {
+     "t": "Pekín y Tianjin",
+     "r": "Están en el norte, en torno al golfo de Bohai."
+    },
+    {
+     "t": "Wuhan y Chongqing",
+     "r": "Están en el interior, en el curso del Yangtsé."
+    }
+   ],
+   "explicacion": [
+    "Shenzhen era un pueblo de pescadores cuando se creó la zona económica especial en 1980; Cantón tenía 1,6 millones de habitantes en 1975 y hoy, según la ONU, 27,6."
+   ],
+   "manual": "Apartados 6.1.3.2 y 6.2"
+  },
+  {
+   "id": "crecimiento",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 1975
+   },
+   "enunciado": "Comparad el mapa de 1975 con el de 2025. ¿Dónde ha sido mayor el crecimiento urbano?",
+   "opciones": [
+    {
+     "t": "En China (Shenzhen, Cantón, Shanghái), en el sur de Asia (Dacca, Delhi, Karachi, Lahore) y en el Sureste asiático (Yakarta, Manila)",
+     "r": "Dacca ha pasado de 5,0 a 36,6 millones; Delhi, de 6,1 a 30,2.",
+     "ok": true
+    },
+    {
+     "t": "En Japón",
+     "r": "Tokio apenas ha crecido y empezará a perder población."
+    },
+    {
+     "t": "En el Golfo Pérsico",
+     "r": "Sus ciudades han crecido mucho, pero son mucho menores."
+    },
+    {
+     "t": "En ningún sitio: las ciudades asiáticas no han crecido",
+     "r": "Es la mayor explosión urbana de la historia."
+    }
+   ],
+   "explicacion": [
+    "El manual habla de «la explosión del crecimiento urbano» en Asia meridional y oriental."
+   ],
+   "manual": "Apartado 3.3.2"
+  },
+  {
+   "id": "bangkok",
+   "vista": {
+    "pestana": "jerarquia",
+    "pais": "THA",
+    "comparar": "CHN"
+   },
+   "enunciado": "En la jerarquía urbana de Tailandia, Bangkok tiene 18,2 millones de habitantes y la segunda ciudad, Chiang Mai, 627.000. ¿Cómo se llama esta situación?",
+   "opciones": [
+    {
+     "t": "Macrocefalia: la capital concentra casi toda la población urbana y las funciones del país, y la regla rango-tamaño no se cumple",
+     "r": "El manual cita la macrocefalia en Camboya, Myanmar y en las capitales del Próximo Oriente.",
+     "ok": true
+    },
+    {
+     "t": "Una red urbana equilibrada",
+     "r": "La segunda ciudad es 29 veces menor."
+    },
+    {
+     "t": "Una megalópolis",
+     "r": "Una megalópolis une varias grandes ciudades."
+    },
+    {
+     "t": "Una conurbación",
+     "r": "Una conurbación es la unión física de ciudades vecinas."
+    }
+   ],
+   "explicacion": [
+    "Comparad con la jerarquía de China, con cuatro ciudades de más de diez millones y decenas de millonarias."
+   ],
+   "manual": "Apartados 3.3.2 y 3.3.3"
+  },
+  {
+   "id": "china-red",
+   "vista": {
+    "pestana": "jerarquia",
+    "pais": "CHN",
+    "comparar": "IND"
+   },
+   "enunciado": "En la jerarquía urbana de China, ¿qué rasgo destaca?",
+   "opciones": [
+    {
+     "t": "Una red muy completa: cuatro ciudades de más de diez millones (Shanghái, Cantón, Pekín y Shenzhen) y 72 de un millón o más, sin una sola ciudad dominante",
+     "r": "El manual habla de más de 50 ciudades millonarias en 2014.",
+     "ok": true
+    },
+    {
+     "t": "Una macrocefalia como la de Tailandia",
+     "r": "Ninguna ciudad china concentra la mayor parte de la población urbana."
+    },
+    {
+     "t": "Solo tiene una gran ciudad, Pekín",
+     "r": "Shanghái y Cantón son mayores."
+    },
+    {
+     "t": "No tiene ciudades millonarias",
+     "r": "Tiene 72."
+    }
+   ],
+   "explicacion": [
+    "Comparad con la India, que con el mismo criterio tiene 79 ciudades millonarias."
+   ],
+   "manual": "Apartado 3.3.2"
+  },
+  {
+   "id": "urbanizacion",
+   "vista": {
+    "pestana": "urbanizacion",
+    "series": [
+     "CHN",
+     "IND",
+     "WLD"
+    ]
+   },
+   "enunciado": "Comparad la urbanización de China y la India desde 1950. ¿Qué ha ocurrido?",
+   "opciones": [
+    {
+     "t": "China ha pasado del 11 % al 66 % y ha superado la media mundial; la India, del 17 % al 36 %, sigue siendo mayoritariamente rural",
+     "r": "En 1950 la India era más urbana que China.",
+     "ok": true
+    },
+    {
+     "t": "Las dos han seguido el mismo ritmo",
+     "r": "China se ha urbanizado mucho más deprisa."
+    },
+    {
+     "t": "La India es hoy más urbana que China",
+     "r": "Es al revés."
+    },
+    {
+     "t": "Ninguna de las dos ha cambiado",
+     "r": "China ha multiplicado por seis su tasa."
+    }
+   ],
+   "explicacion": [
+    "Cada país define lo urbano a su manera: comparad también con el porcentaje que vive en ciudades según el criterio común de la ONU."
+   ],
+   "manual": "Apartado 3.3.2"
+  },
+  {
+   "id": "bangalore",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 2025,
+    "ciudad": "IND|Bangalore"
+   },
+   "enunciado": "Seleccionad Bangalore. El manual le daba 8,5 millones de habitantes en 2015. ¿Qué explica su crecimiento?",
+   "opciones": [
+    {
+     "t": "Se ha convertido en el centro de la informática y la alta tecnología de la India, con multinacionales y empresas indias: hoy la ONU le atribuye 13,2 millones",
+     "r": "El manual la presenta como el «Silicon Valley» indio.",
+     "ok": true
+    },
+    {
+     "t": "El petróleo de la costa de Malabar",
+     "r": "Su base es la informática, no el petróleo."
+    },
+    {
+     "t": "La industria del yute",
+     "r": "El yute es propio de Calcuta y Bengala."
+    },
+    {
+     "t": "El turismo de playa",
+     "r": "Está en la meseta del Decán, a 900 m."
+    }
+   ],
+   "explicacion": [
+    "Con el criterio común de la ONU, Bangalore es hoy la cuarta ciudad de la India."
+   ],
+   "manual": "Apartados 3.3.2 y 5.3"
+  },
+  {
+   "id": "manual-china",
+   "vista": {
+    "pestana": "manual"
+   },
+   "enunciado": "En la pestaña «El manual y los datos», ¿qué ha cambiado en la población urbana de China?",
+   "opciones": [
+    {
+     "t": "Ha pasado de casi 750 millones a 943,5 millones (fin de 2024): el 67 % de la población, por encima de la media mundial",
+     "r": "El manual todavía la presentaba como un país débilmente urbanizado.",
+     "ok": true
+    },
+    {
+     "t": "Ha disminuido",
+     "r": "Sigue creciendo por el éxodo rural, aunque la población total baje."
+    },
+    {
+     "t": "No ha cambiado",
+     "r": "Ha ganado casi 200 millones de habitantes urbanos."
+    },
+    {
+     "t": "Ya es del 95 %",
+     "r": "Es del 67 %."
+    }
+   ],
+   "explicacion": [
+    "El crecimiento urbano chino ya es lento (0,7 % anual en 2020-2025), porque la población total disminuye."
+   ],
+   "manual": "Apartado 3.3.2"
+  }
+ ]
+}

@@ -1,0 +1,619 @@
+{
+ "revisado": "diciembre de 2026",
+ "nota": "Afirmaciones del manual (edición de 2016, datos de 2014-2015) frente a los datos oficiales más recientes, a comienzos de diciembre de 2026. La crisis de Ormuz de 2026 sigue abierta y cambia el petróleo, el gas y el comercio de la región mes a mes: comprobad la fecha de cada dato. Las cifras de ciudades de la ONU usan desde 2025 un criterio común que no se puede comparar con el del manual.",
+ "items": [
+  {
+   "id": "region_poblacion",
+   "tema": "Toda la región",
+   "apartado": "Introducción y 3.2",
+   "manual": "La región ocupa «unos 25 millones de km2» y tiene «3.600 millones de personas, más de la mitad de la población mundial» (introducción). En 3.2: «sobre una superficie de 25 millones de km2 viven 4.045 millones de personas», con una «densidad media de 162 hab./km2»; Próximo y Medio Oriente, 50 hab./km²; Subcontinente Indio, 1.661 millones y 386 hab./km²; Sureste Asiático, 632 millones y 141 hab./km²; China, 1.400 millones y 145 hab./km².",
+   "actual": "Según las World Population Prospects 2024 de la ONU, los 42 países y territorios que este atlas incluye en la región sumaban 4.624 millones de habitantes en 2025, el 55,9 % de la población mundial, sobre 26,6 millones de km² de tierra (174 hab./km²). Por conjuntos: Próximo y Medio Oriente, 435 millones (63 hab./km²); Subcontinente indio, 1.959 millones (476 hab./km²); Sureste asiático, 702 millones (159 hab./km²); China con Hong Kong y Macao, 1.423 millones (152 hab./km²); Mongolia, las dos Coreas y Taiwán, 105 millones.",
+   "nota": "Las dos cifras del manual no casan entre sí: los 4.045 millones son la suma de los cuatro conjuntos del cuadro 5.1 (datos de 2014). Sin Mongolia, las Coreas ni Taiwán, que el cuadro no recoge, esos mismos conjuntos suman hoy unos 4.519 millones, casi 475 millones más (+12 %). El Subcontinente indio es el que más crece y el que tiene las densidades más altas.",
+   "observaciones": "Superficie de tierra del Banco Mundial, sin aguas interiores (Taiwán: superficie calculada). La composición de los conjuntos es la de la tabla «Datos por país» de esta página y puede no coincidir exactamente con la del manual; parte de la diferencia de densidad se debe a la superficie empleada.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    },
+    {
+     "titulo": "Banco Mundial, superficie de tierra (AG.LND.TOTL.K2)",
+     "url": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2"
+    }
+   ]
+  },
+  {
+   "id": "fecundidad",
+   "tema": "Toda la región",
+   "apartado": "3.1 (cuadro 5.1)",
+   "manual": "Cuadro 5.1 (2014), hijos por mujer: China, 1,6; India, 2,4; Bangladés, 2,2; Pakistán, 3,8; Tailandia, 1,8; Singapur, 1,2; Irak, 4,1; Yemen, 4,4; Afganistán, 5,1; España, 1,3. China tenía una natalidad del 12 ‰ y un crecimiento natural del 0,5 %.",
+   "actual": "World Population Prospects 2024 (estimación de 2024): China, 1,01 hijos por mujer, con una natalidad del 6,2 ‰ y un crecimiento del −0,2 %; India, 1,96; Bangladés, 2,14; Pakistán, 3,55; Tailandia, 1,20; Singapur, 0,95; Taiwán, 0,86; Corea del Sur y Hong Kong, 0,73; Macao, 0,68; Irak, 3,22; Yemen, 4,50; Afganistán, 4,76. España y Japón, 1,22.",
+   "nota": "En diez años la fecundidad se ha desplomado en Asia oriental: China, Corea, Taiwán, Hong Kong, Singapur y Tailandia tienen hoy menos hijos por mujer que España o Japón, y la India ya está por debajo del nivel de reemplazo (2,1). La fecundidad alta queda reducida a Afganistán, Yemen, Pakistán e Irak.",
+   "observaciones": "Las estimaciones de la ONU no siempre coinciden con las oficiales de cada país (véase «China: población» en el apartado de China).",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ]
+  },
+  {
+   "id": "everest_altitud",
+   "tema": "Toda la región",
+   "apartado": "1.1.1",
+   "manual": "«el Everest, el techo del mundo, con 8.846 m».",
+   "actual": "Altitud oficial: 8.848,86 m sobre el nivel del mar (cota de la nieve en la cima), anunciada conjuntamente por China y Nepal el 8-12-2020, mediante cartas intercambiadas entre los presidentes Xi Jinping y Bidya Devi Bhandari, tras las expediciones de medición de ambos países.",
+   "nota": "Las cifras anteriores dependían de quién medía y qué se medía (8.848 m de la medición india de 1955, usada por Nepal; 8.844,43 m de roca según China en 2005). La medición conjunta con GNSS fijó un valor único, que es el que debe usarse hoy.",
+   "observaciones": "Las cifras de 1955 y 2005 se citan como contexto y no se han contrastado aquí con fuente primaria.",
+   "fuentes": [
+    {
+     "titulo": "China Daily (portal gubernamental): Qomolangma remeasured at 8,848.86 m (9-12-2020)",
+     "url": "https://govt.chinadaily.com.cn/s/202012/09/WS5fd09fc4498eaba5051bd741/qomolangma-remeasured-at-8-848-86-m.html"
+    },
+    {
+     "titulo": "Al Jazeera: Mt Everest: Nepal, China announce revised height (8-12-2020)",
+     "url": "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres"
+    }
+   ]
+  },
+  {
+   "id": "clima_turfan",
+   "tema": "Toda la región",
+   "apartado": "1.2.1",
+   "manual": "La depresión de Turfán, «cuyo clima es el más extremado de China», soporta «una amplitud térmica de 49 ºC y unas precipitaciones muy escasas, que oscilan entre 50 y 100 mm de media anual».",
+   "actual": "Normales de 1991-2020 de la estación de Turfán (OMM 51573): enero, −6,7 °C; julio, 33,1 °C; amplitud térmica anual de 39,8 °C; temperatura media de 15,7 °C; precipitación media de 15 mm al año.",
+   "nota": "Turfán es todavía más árido de lo que dice el manual (15 mm, no 50-100), pero la amplitud de las medias mensuales es de unos 40 °C, no de 49 °C.",
+   "observaciones": "Los 49 °C podrían referirse a otra medida (por ejemplo, la diferencia entre extremos absolutos); no se ha podido comprobar. El climograma de Turfán está en la herramienta de climogramas.",
+   "fuentes": [
+    {
+     "titulo": "OMM, normales climatológicas 1991-2020 (NOAA NCEI)",
+     "url": "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+    }
+   ]
+  },
+  {
+   "id": "clima_monzon_ecuatorial",
+   "tema": "Toda la región",
+   "apartado": "1.2.2 y 1.2.3",
+   "manual": "En Bengala-Assam las lluvias alcanzan «un volumen superior a 10.000 mm (14.000 mm en Cherrapungi, polo lluvioso de la Tierra)». Clima ecuatorial: «temperaturas medias por encima de los 24 ºC y la oscilación térmica es inferior a 3 ºC (Singapur: 26 ºC y 1,8 ºC, respectivamente)».",
+   "actual": "Normales de 1991-2020: Cherrapunji (Sohra, OMM 42515), 11.176 mm al año, el 84 % entre mayo y septiembre; Singapur (Changi, OMM 48698), temperatura media de 27,8 °C, oscilación de 1,8 °C y 2.113 mm al año.",
+   "nota": "Cherrapunji sigue entre los lugares más lluviosos del planeta, pero su media actual queda lejos de los 14.000 mm del manual. En Singapur la oscilación es la misma, pero la temperatura media es casi 2 °C más alta que la que da el manual.",
+   "observaciones": "No se sabe qué serie usa el manual. La subida de la media de Singapur puede deberse en parte al calentamiento y a la urbanización, y en parte al cambio de periodo o de estación; no se ha comprobado.",
+   "fuentes": [
+    {
+     "titulo": "OMM, normales climatológicas 1991-2020 (NOAA NCEI)",
+     "url": "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+    }
+   ]
+  },
+  {
+   "id": "urbanizacion",
+   "tema": "Toda la región",
+   "apartado": "3.3.2",
+   "manual": "El Próximo y Medio Oriente tiene una «tasa media de urbanización cercana al 80%»; en 2015, «30% en el Subcontinente Indio, 40% en el Sureste Asiático, mientras que China, que en 2008 tenía el 45%, en 2015 ha pasado al 54%», frente a la «media mundial (54%)».",
+   "actual": "World Urbanization Prospects 2025 (definiciones nacionales), 2025: Asia meridional, 37,9 % (India, 35,7 %); Sureste asiático, 54,4 %; China, 66,3 % (la Oficina Nacional de Estadística da el 67,0 % a fin de 2024); Asia occidental, 76,2 %; el conjunto de la región, 52,4 %; mundo, 57,8 %.",
+   "nota": "China ha ganado unos nueve puntos de urbanización en diez años (57,3 % en 2015 según la misma fuente) y el Sureste asiático, más de seis. Asia meridional sigue siendo la gran región menos urbanizada del mundo.",
+   "observaciones": "La ONU ha revisado las cifras de 2015: hoy estima el 57,3 % para China y el 47,9 % para el Sureste asiático, por encima de lo que dice el manual. Sus agregados son los de sus regiones estadísticas: «Asia meridional» incluye Irán y Afganistán, y «Asia occidental», Turquía, el Cáucaso y Chipre.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Urbanization Prospects 2025",
+     "url": "https://population.un.org/wup/"
+    }
+   ]
+  },
+  {
+   "id": "mayores_ciudades",
+   "tema": "Toda la región",
+   "apartado": "3.3.2",
+   "manual": "«Entre las 20 mayores ciudades del mundo figuran cinco del Subcontinente Indio (Bombay, Nueva Delhi, Dacca, Calcuta y Karachi), dos del Sureste Asiático (Yakarta y Manila) y tres de China (Shangai, Pekín y Tianjin)».",
+   "actual": "World Urbanization Prospects 2025, con un criterio común para todos los países: 15 de las 20 mayores ciudades del mundo en 2025 están en la región. Yakarta (41,9 millones) es la primera del mundo y Dacca (36,6), la segunda, por delante de Tokio (33,4). Del Subcontinente indio, seis: Dacca, Delhi (30,2), Calcuta (22,6), Karachi (21,4), Bombay (20,2) y Lahore (15,2). Del Sureste asiático, cuatro: Yakarta, Manila (24,7), Bangkok (18,2) y Ciudad Ho Chi Minh (14,1). De China, tres: Shanghái (29,6), Cantón (27,6) y Pekín (17,0). Además, Seúl (22,5) y Estambul (15,0).",
+   "nota": "La región domina la cúspide urbana mundial: Lahore, Bangkok y Ciudad Ho Chi Minh entran en la lista y Tianjin sale de ella. Pero las cifras no se pueden comparar con las del manual, porque la ONU ya no usa las aglomeraciones que define cada país, sino un mismo criterio (el grado de urbanización, sobre una cuadrícula de población de 1 km²), que agranda mucho ciudades como Yakarta, Dacca o Cantón.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Urbanization Prospects 2025",
+     "url": "https://population.un.org/wup/"
+    }
+   ]
+  },
+  {
+   "id": "turquia_trigo_avellana",
+   "tema": "Asia suroccidental",
+   "apartado": "2.1",
+   "manual": "Turquía era el «undécimo país productor mundial de trigo en el año 2015» y su avellana «aporta el 70 % del mercado mundial».",
+   "actual": "Avellana (FAOSTAT, 2023): Turquía produjo 650.000 t de avellana con cáscara de un total mundial de 1.125.221 t, el 57,8 %, muy por delante de Italia (102.740 t), EE. UU. (85.460 t) y Azerbaiyán (75.409 t). Trigo: en FAOSTAT Turquía fue el 12.º productor mundial en 2022 (19,8 millones de t) y el 11.º en 2021. Según TÜİK, la cosecha fue de 22,0 millones de t en 2023 y de unos 21 millones en 2024, y la primera estimación para 2025 era de 19,6 millones de t.",
+   "nota": "Turquía sigue siendo con diferencia el primer productor de avellana, pero su peso en la producción mundial ronda hoy el 58 %, no el 70 %, porque crecen otros productores (Italia, EE. UU., Azerbaiyán, Chile). En trigo se mantiene en torno a los puestos 11.º-12.º, con cosechas muy variables de un año a otro.",
+   "observaciones": "FAOSTAT no ha sido accesible desde este entorno: los datos de FAOSTAT proceden de tablas de Wikipedia que lo citan (consulta de diciembre de 2025) y conviene comprobarlos en la base de datos. No se ha podido verificar el puesto de Turquía en trigo en 2023 ni en 2024. El 70 % del manual parece referirse al mercado (exportaciones), no a la producción; no se ha verificado la cuota actual de Turquía en las exportaciones mundiales. Las cifras de TÜİK son de campaña (2023/24 y 2024/25) y proceden del informe TEPGE de julio de 2025.",
+   "fuentes": [
+    {
+     "titulo": "FAO: FAOSTAT, cultivos y productos ganaderos (base de datos)",
+     "url": "https://www.fao.org/faostat/en/#data/QCL"
+    },
+    {
+     "titulo": "Wikipedia: Hazelnut, tabla de producción 2023 según FAOSTAT (fuente secundaria)",
+     "url": "https://en.wikipedia.org/wiki/Hazelnut"
+    },
+    {
+     "titulo": "Wikipedia: List of countries by wheat production, según FAOSTAT (fuente secundaria)",
+     "url": "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_production"
+    },
+    {
+     "titulo": "Ministerio de Agricultura y Bosques de Turquía (TEPGE): Buğday Tarım Ürünleri Piyasaları Raporu (julio de 2025)",
+     "url": "https://arastirma.tarimorman.gov.tr/tepge/Belgeler/PDF%20Tarım%20Ürünleri%20Piyasaları/2025-Temmuz%20Tarım%20Ürünleri%20Raporu/Buğday%20Tarım%20Ürünleri%20Piyasaları%20Raporu%20Temmuz-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "presa_ilisu",
+   "tema": "Asia suroccidental",
+   "apartado": "2.1",
+   "manual": "La presa de Ilisu «proporciona regadío a grandes extensiones de Anatolia sudoriental desde el año 2010».",
+   "actual": "La primera turbina de la central de Ilisu (río Tigris, provincia de Mardin) entró en servicio el 19-5-2020 y la central alcanzó su plena capacidad en diciembre de 2020: 1.200 MW en seis grupos, con una producción prevista de unos 4.100 GWh anuales; es la cuarta central de Turquía por producción de energía. Su función es esencialmente hidroeléctrica: las fuentes consultadas no le atribuyen regadío.",
+   "nota": "El manual se adelanta una década y confunde la función: Ilisu es una gran presa hidroeléctrica del proyecto GAP, no de regadío. Su embalse anegó la ciudad histórica de Hasankeyf y su gestión del Tigris es motivo de tensión con Irak.",
+   "observaciones": "Fechas y potencia, según Invest in Türkiye (Presidencia de la República, 19-5-2020) y Daily Sabah (24-12-2020); no se ha consultado la ficha de DSİ. La inundación de Hasankeyf (2019-2020) y la controversia con Irak se citan como contexto conocido, sin fuente leída en esta búsqueda. No se ha verificado si alguna obra aguas abajo (presa de Cizre) prevé regadío.",
+   "fuentes": [
+    {
+     "titulo": "Invest in Türkiye (Presidencia de la República de Turquía): First turbine of Ilısu Dam commissioned (19-5-2020)",
+     "url": "https://www.invest.gov.tr/en/News/News-from-Turkey/Pages/first-turbine-of-ilisu-dam-commissioned-.aspx"
+    },
+    {
+     "titulo": "Daily Sabah: Turkey's Ilısu Dam on Tigris starts generating energy at full capacity (24-12-2020; fuente secundaria)",
+     "url": "https://www.dailysabah.com/business/energy/turkeys-ilisu-dam-on-tigris-starts-generating-energy-at-full-capacity"
+    }
+   ]
+  },
+  {
+   "id": "oriente_medio_petroleo",
+   "tema": "Asia suroccidental",
+   "apartado": "4 y 4.2",
+   "manual": "Asia suroccidental extrae «casi la tercera parte de la producción mundial» de petróleo y guarda «el 50 % de las [reservas] mundiales»; «Arabia Saudí es el segundo productor mundial de petróleo bruto (13 %), por detrás de Rusia, en 2014» y guarda «el 16 % de las reservas»; Irán es el «séptimo país del mundo en producción de petróleo»; Irak, «160 millones de t, el 3,8 %» en 2014.",
+   "actual": "Energy Institute, Statistical Review of World Energy 2026 (datos de 2025): producción mundial de 100,6 millones de barriles diarios (4.701,1 millones de t); Oriente Medio, 31,1 millones de b/d, el 30,9 %. Primeros productores (millones de t y cuota): 1.º EE. UU., 889,9 (18,9 %); 2.º Arabia Saudí, 535,8 (11,4 %); 3.º Rusia, 523,3 (11,1 %); 4.º Canadá, 302,2 (6,4 %); 5.º Irán, 242,1 (5,2 %); 6.º China, 216,1 (4,6 %); 7.º Irak, 214,6 (4,6 %); 8.º Brasil, 203,6; 9.º Emiratos Árabes Unidos, 189,1. En barriles diarios Irak (4,40 millones) supera a China (4,34) y es 6.º.",
+   "nota": "La región sigue aportando casi un tercio del petróleo mundial, pero el primer productor ya no es Rusia ni Arabia Saudí, sino EE. UU., gracias al petróleo de esquisto; Irán e Irak han ganado puestos. En 2026 la guerra con Irán y el bloqueo de Ormuz han hundido la producción del Golfo (véase el elemento sobre la OPEP y Ormuz).",
+   "observaciones": "El Statistical Review ya no publica reservas probadas, por lo que no se han podido actualizar el 50 % regional ni el 16 % saudí; la fuente alternativa sería el Annual Statistical Bulletin 2026 de la OPEP (29-4-2026), cuyas cifras de reservas no se han podido leer. Los datos incluyen crudo, condensados y líquidos del gas natural. La ordenación de puestos es propia, a partir de las tablas. Se ha usado una copia del PDF oficial alojada en la web de KPMG, que colabora en su elaboración. Son datos de 2025, anteriores a la crisis de 2026.",
+   "fuentes": [
+    {
+     "titulo": "Energy Institute: Statistical Review of World Energy 2026, tablas de producción de petróleo (junio de 2026; PDF alojado por KPMG)",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2026/statistical-review-of-world-energy.pdf"
+    },
+    {
+     "titulo": "OPEP: 61.ª edición del Annual Statistical Bulletin (ASB-2026) (29-4-2026)",
+     "url": "https://www.opec.org/pr-detail/1784601-29-april-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "oriente_medio_gas",
+   "tema": "Asia suroccidental",
+   "apartado": "4 y 4.2",
+   "manual": "Irán es el «tercero [del mundo] en gas»; Catar, el «tercer país del mundo por sus reservas probadas» de gas; la región aporta el «15 % del gas mundial» y guarda el «40 % de las reservas».",
+   "actual": "Energy Institute, Statistical Review of World Energy 2026 (datos de 2025): producción mundial de 4.196,5 miles de millones de m³; Oriente Medio, 758,3 (18,1 %). Primeros productores: 1.º EE. UU., 1.073,7 (25,6 %); 2.º Rusia, 609,4 (14,5 %); 3.º Irán, 264,8 (6,3 %), por delante de China (264,1); 5.º Canadá, 206,2 (4,9 %); 6.º Catar, 183,5 (4,4 %); Arabia Saudí, 133,8 (3,2 %).",
+   "nota": "Irán conserva el tercer puesto como productor y el peso de la región ha subido del 15 % a más del 18 %, con Catar como gran exportador de GNL. En 2026 el cierre de Ormuz ha cortado buena parte de ese GNL: según la AIE, el suministro de Catar y EAU cayó en más de 300 millones de m³ diarios desde el 1-3-2026.",
+   "observaciones": "Las reservas probadas (el 40 % regional y el tercer puesto de Catar) no se han podido actualizar: el Statistical Review ya no las publica y no se han leído las del boletín estadístico de la OPEP. Datos de 2025, anteriores a la crisis de 2026. Ordenación de puestos propia, a partir de las tablas.",
+   "fuentes": [
+    {
+     "titulo": "Energy Institute: Statistical Review of World Energy 2026, tablas de producción de gas natural (junio de 2026; PDF alojado por KPMG)",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2026/statistical-review-of-world-energy.pdf"
+    },
+    {
+     "titulo": "AIE: The Middle East and global energy markets (página temática, actualizada en julio de 2026)",
+     "url": "https://www.iea.org/topics/the-middle-east-and-global-energy-markets"
+    }
+   ]
+  },
+  {
+   "id": "opep_ormuz_2026",
+   "tema": "Asia suroccidental",
+   "apartado": "4.1",
+   "manual": "El manual enumera los miembros de la OPEP, entre ellos Indonesia y Catar.",
+   "actual": "La OPEP tenía 12 miembros en abril de 2026: Arabia Saudí, Argelia, Congo, Emiratos Árabes Unidos, Gabón, Guinea Ecuatorial, Irak, Irán, Kuwait, Libia, Nigeria y Venezuela. Los Emiratos anunciaron el 28-4-2026 su salida de la OPEP y de la OPEP+, efectiva el 1-5-2026, por lo que quedan 11. Ya no son miembros Indonesia (suspendida desde 2016), Catar (2019), Ecuador (2020) ni Angola (2024). Crisis de Ormuz: el 28-2-2026 EE. UU. e Israel atacaron Irán y el tráfico por el estrecho de Ormuz, por el que pasaba en 2025 en torno al 25 % del comercio marítimo mundial de petróleo, quedó prácticamente paralizado. La AIE la califica como la mayor interrupción de suministro de la historia del mercado petrolero; sus miembros acordaron el 11-3-2026 liberar 400 millones de barriles de reservas de emergencia, la mayor operación de su historia. A finales de abril el Brent llegó a superar en más de un 60 % su nivel previo al conflicto. Tras un alto el fuego provisional en junio, las hostilidades se reanudaron en julio; a comienzos de septiembre la producción saudí había caído a 6,24 millones de b/d, la más baja desde 1990. Según la EIA (19-11-2026), los flujos por Ormuz aumentaron en el tercer trimestre y se mantuvieron en octubre, mes en que el Brent promedió 124 dólares por barril; a mediados de noviembre había bajado más de 30 dólares. Solo Arabia Saudí (oleoducto Este-Oeste, hacia el mar Rojo) y los EAU (oleoducto de Abu Dabi a Fujairah) pueden sortear el estrecho, con 3,5 a 5,5 millones de b/d de capacidad disponible según la AIE.",
+   "nota": "La OPEP ha perdido miembros asiáticos (Indonesia, Catar y ahora los EAU) y peso en el mercado, y la guerra de 2026 ha mostrado la vulnerabilidad del estrecho de Ormuz, por el que sale la mayor parte del petróleo y del GNL del Golfo: un caso de libro de la importancia geopolítica de los pasos marítimos.",
+   "observaciones": "Situación cambiante: los datos de la crisis llegan hasta el 19-11-2026 (EIA) y deben revisarse antes de publicar. La lista de 12 miembros procede de la nota de prensa de la OPEP de 29-4-2026, anterior a la salida efectiva de los EAU; no se ha comprobado la lista posterior en la web de la OPEP. Los años de salida de Indonesia, Catar, Ecuador y Angola son conocimiento general (ninguno figura en la lista oficial de 2026). La caída de la producción saudí y la reanudación de hostilidades en julio proceden de un documento de trabajo del Baker Institute (septiembre de 2026), fuente académica, no oficial. El trazado del oleoducto emiratí hasta Fujairah es contexto conocido; las fuentes leídas solo citan el oleoducto de crudo de Abu Dabi.",
+   "fuentes": [
+    {
+     "titulo": "OPEP: 61.ª edición del Annual Statistical Bulletin (ASB-2026), con la lista de países miembros (29-4-2026)",
+     "url": "https://www.opec.org/pr-detail/1784601-29-april-2026.html"
+    },
+    {
+     "titulo": "Al Jazeera: UAE leaves OPEC in blow to oil cartel during war on Iran (28-4-2026; fuente secundaria)",
+     "url": "https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec"
+    },
+    {
+     "titulo": "AIE: The Middle East and global energy markets (página temática, actualizada en julio de 2026)",
+     "url": "https://www.iea.org/topics/the-middle-east-and-global-energy-markets"
+    },
+    {
+     "titulo": "EIA: Oil flows through Middle East chokepoints increased in the third quarter (Today in Energy, 19-11-2026)",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485"
+    },
+    {
+     "titulo": "Baker Institute (Rice University): From Hormuz to the Red Sea. The Iran War's Expansion, documento de trabajo (septiembre de 2026)",
+     "url": "https://www.bakerinstitute.org/sites/default/files/2026-09/20260925-Hormuz%20to%20the%20Red%20Sea-Working%20Paper.pdf"
+    }
+   ]
+  },
+  {
+   "id": "india_poblacion",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "Introducción y 3.1",
+   "manual": "El manual presenta a China como «el primer país del mundo según el número de habitantes», con la India, por tanto, en segundo lugar.",
+   "actual": "La División de Población de la ONU (DESA) estimó que la India superó a China como país más poblado del mundo en abril de 2023. Según las World Population Prospects 2024 y el informe del UNFPA de 2025, la India tenía unos 1.463,9 millones de habitantes en 2025, con una fecundidad ya por debajo del nivel de reemplazo; la ONU prevé que culmine en torno a 1.700 millones a comienzos de la década de 2060 y que después descienda.",
+   "nota": "El relevo entre China e India es uno de los grandes cambios del mapa demográfico mundial desde la edición del manual: la India sigue creciendo por la inercia de una población joven, aunque su fecundidad ya es baja, mientras China mengua.",
+   "observaciones": "Son estimaciones y proyecciones de la ONU, no recuentos: la India no hace censo desde 2011 (el próximo, aplazado, tiene como referencia el 1-3-2027; dato no contrastado aquí). La cifra de 1.463,9 millones procede de la prensa que resume el informe del UNFPA (junio de 2025), basado en WPP 2024; no se ha podido consultar directamente la base de datos de la ONU. No se ha encontrado una revisión WPP 2026 ni se ha verificado una cifra para 2026.",
+   "fuentes": [
+    {
+     "titulo": "ONU DESA: Policy Brief n.º 153, India overtakes China as the world's most populous country (abril de 2023)",
+     "url": "https://desapublications.un.org/policy-briefs/un-desa-policy-brief-no-153-india-overtakes-china-worlds-most-populous-country"
+    },
+    {
+     "titulo": "ONU DESA: World Population Prospects 2024 (base de datos)",
+     "url": "https://population.un.org/wpp/"
+    },
+    {
+     "titulo": "Business Today: India's fertility rate falls below replacement level even as population hits 1.46 bn: UN report (fuente secundaria)",
+     "url": "https://www.businesstoday.in/india/story/indias-fertility-rate-falls-below-replacement-level-even-as-population-hits-146-bn-un-report-492664-2025-09-05"
+    },
+    {
+     "titulo": "ThePrint: India's population to peak at 1.7 billion… UN report (julio de 2024; fuente secundaria)",
+     "url": "https://theprint.in/india/indias-population-to-peak-at-1-7-billion-in-next-35-years-before-declining-by-12-un-report/2175194"
+    }
+   ]
+  },
+  {
+   "id": "arroz_trigo_sur",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "2.2",
+   "manual": "Entre los grandes productores de arroz, la «India (1/4 parte de la superficie agrícola útil y 150 millones de t en el 2014), Indonesia (70 millones de t), Vietnam, Bangladés, Tailandia». Trigo: la India es «2.º productor mundial con más de 90 millones de t en el año 2015» y Pakistán, «8.º productor mundial».",
+   "actual": "FAOSTAT, 2024. Arroz con cáscara: mundo, 820 millones de t; 1.º India, 217,9 (26,6 %); 2.º China, 207,5 (25,3 %); 3.º Bangladés, 60,6; 4.º Indonesia, 53,1; 5.º Vietnam, 43,5; 6.º Tailandia, 33,6. Los países de la región producen el 86,6 % del arroz mundial. Trigo: la India, 2.ª con 113,3 millones de t (14,2 %); Pakistán, 7.º con 31,8 millones (4,0 %).",
+   "nota": "La India ha adelantado a China como primer productor de arroz y su cosecha de trigo supera en una cuarta parte la cifra que da el manual. Indonesia, en cambio, aparece hoy con bastante menos arroz que en 2014.",
+   "observaciones": "La caída de Indonesia se debe en gran parte a un cambio de método: desde 2018 su oficina estadística (BPS) estima la cosecha con un muestreo de áreas que rebajó las cifras anteriores. Los datos del arroz y del trigo de FAOSTAT se han tomado a través de Our World in Data.",
+   "fuentes": [
+    {
+     "titulo": "FAOSTAT, producción de cultivos (QCL), datos de 2024",
+     "url": "https://www.fao.org/faostat/es/#data/QCL"
+    }
+   ]
+  },
+  {
+   "id": "plantaciones",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "2.2",
+   "manual": "«El yute en la India y Bangladés (primeros productores mundiales)»; «el té, con tres de los cinco grandes productores mundiales (India, Sri Lanka y Vietnam)»; «caucho natural en Tailandia, Indonesia, Vietnam, India y Malasia (80% de la producción mundial)».",
+   "actual": "FAOSTAT, 2024. Yute: Bangladés, 2,1 millones de t (56,3 %), e India, 1,4 millones (38,2 %); entre los dos, el 94,5 % del mundo. Té (hoja fresca): China, 49,7 %; India, 18,8 %; Kenia, 8,2 %; Sri Lanka, 4,6 %; Turquía, 4,3 %; Vietnam, 3,5 % (6.º). Caucho natural: Tailandia, 32,3 %; Indonesia, 15,3 %; Costa de Marfil, 11,4 %; Vietnam, 9,0 %; China, 5,9 %; India, 5,9 %; Malasia, 2,6 % (8.ª). Los cinco países que cita el manual suman el 65,1 %.",
+   "nota": "Bangladés es hoy el primer productor de yute. Vietnam ha salido de los cinco grandes del té, que ahora son China, India, Kenia, Sri Lanka y Turquía. En el caucho, Malasia ha perdido mucho peso y Costa de Marfil es ya el tercer productor mundial, así que los cinco países asiáticos del manual ya no llegan al 80 %.",
+   "observaciones": "FAOSTAT da el té como hoja fresca (32,7 millones de t en el mundo), por lo que las toneladas no se pueden comparar con las de té elaborado; las cuotas sí, de forma aproximada.",
+   "fuentes": [
+    {
+     "titulo": "FAOSTAT, producción de cultivos (QCL), datos de 2024",
+     "url": "https://www.fao.org/faostat/es/#data/QCL"
+    }
+   ]
+  },
+  {
+   "id": "estano_mineria_india",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "5.1",
+   "manual": "El estaño del Subcontinente y del Sureste «representa el 26 % del total mundial»; «Malasia ha sido durante años el primer productor mundial… hoy el primer puesto lo ocupa Indonesia»; la India produce «150 millones de t de hierro en 2014 (4.º productor)», bauxita «19 millones de t, 4.º», mica «75 % de la producción mundial», y carbón «el 8 % del total mundial (3.er productor)».",
+   "actual": "Estaño (USGS, Mineral Commodity Summaries 2026, estimación de 2025 en contenido metálico): producción mundial de 290.000 t; 1.º China, 71.000 t; 2.º Indonesia, 61.000; 3.º Perú, 33.000; 4.º Brasil, 28.000; 5.º R. D. del Congo, 27.000; Myanmar, 12.000 (20.000 en 2024); Vietnam, 11.000; Malasia, 5.000; Laos, 1.800. El Sureste asiático suma unas 90.800 t, en torno al 31 % mundial (cálculo propio). India (USGS 2026, estimación de 2025): mineral de hierro utilizable, 310 millones de t, 3.er productor mundial tras Australia (980) y Brasil (420) y por delante de China (290); bauxita, 25 millones de t, 5.º productor tras Guinea (150), Australia (97), China (87) y Brasil (33), de un total mundial de 440 millones. Carbón (Energy Institute 2026): 1.084,2 millones de t en 2025, el 12,0 % mundial, 2.º productor tras China.",
+   "nota": "El primer productor de estaño es hoy China, no Indonesia, y Malasia ha quedado como productor marginal. La India ha duplicado su extracción de hierro desde 2014 y es el segundo productor mundial de carbón, base de su electricidad.",
+   "observaciones": "Las cifras de 2025 del USGS son estimaciones, y el USGS advierte de revisiones importantes en los datos de Myanmar y Malasia. La caída de Myanmar suele atribuirse a la suspensión de la minería en el estado Wa desde 2023 (no consta en el USGS; no verificado). El USGS mide el hierro como mineral utilizable, no del todo comparable con las 150 Mt del manual. No se ha buscado el dato de la mica. El carbón del Energy Institute es por año natural; el Ministerio del Carbón indio publica por año fiscal (no consultado).",
+   "fuentes": [
+    {
+     "titulo": "USGS: Mineral Commodity Summaries 2026, Tin (enero de 2026)",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tin.pdf"
+    },
+    {
+     "titulo": "USGS: Mineral Commodity Summaries 2026, Iron Ore (enero de 2026)",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf"
+    },
+    {
+     "titulo": "USGS: Mineral Commodity Summaries 2026, Bauxite and Alumina (enero de 2026)",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf"
+    },
+    {
+     "titulo": "Energy Institute: Statistical Review of World Energy 2026, tablas de producción de carbón (junio de 2026; PDF alojado por KPMG)",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2026/statistical-review-of-world-energy.pdf"
+    }
+   ]
+  },
+  {
+   "id": "india_acero_automovil",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "5.3",
+   "manual": "La India produjo «86 millones de t [de acero] en 2014, siendo 4.º productor mundial»; «3,9 millones de vehículos y 6.º productor mundial en 2014»; «el grupo indio Mittal es el mayor grupo siderúrgico del mundo, con 70 millones de t».",
+   "actual": "Acero (worldsteel, World Steel in Figures 2026): la India produjo 164,9 millones de t de acero bruto en 2025 y es el 2.º productor mundial, tras China (960,8) y por delante de EE. UU. (81,9) y Japón (80,7); supone el 8,9 % de la producción mundial (1.848,9 millones de t). Empresas (2025): 1.ª China Baowu, 124,76 millones de t; 2.ª ArcelorMittal, 63,43 (incluye el 60 % de AM/NS India); 3.ª Nippon Steel, 57,78; Tata Steel (10.ª, 30,46) y JSW Steel (11.ª, 30,28) son los mayores grupos con sede en la India. Automóvil (OICA, 23-4-2026): la India fabricó 6,49 millones de vehículos en 2025 y es el 4.º productor mundial, tras China (34,53), EE. UU. (10,24) y Japón (8,41), de un total mundial de 96,4 millones.",
+   "nota": "La India ha duplicado su producción de acero y es ya el segundo productor mundial, además del cuarto fabricante de vehículos. ArcelorMittal, controlado por la familia Mittal pero con sede en Luxemburgo, ha sido superado por el grupo estatal China Baowu, reflejo del dominio chino en la siderurgia.",
+   "observaciones": "La cuota del 8,9 % es cálculo propio. El 4.º puesto de la India en vehículos se deduce del comunicado de la OICA, que en esa página no publica la clasificación completa; algunos medios señalan que la India es 3.ª en turismos (no verificado). La sede de ArcelorMittal en Luxemburgo es conocimiento general.",
+   "fuentes": [
+    {
+     "titulo": "worldsteel: World Steel in Figures 2026",
+     "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
+    },
+    {
+     "titulo": "OICA: Auto industry growth shifted east in 2025 amid global repositioning (23-4-2026)",
+     "url": "https://oica.net/auto-industry-growth-shifted-east-in-2025-amid-global-repositioning/"
+    }
+   ]
+  },
+  {
+   "id": "bangalore_phnompenh",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "3.3.2",
+   "manual": "Bangalore, centro de la informática, ha pasado «de 1,7 millones de hab. en 1970 a 2,9 millones en 1991 y a 8,5 millones en el 2015». En Camboya, «Pnonh Penh (1,5 millones de hab. en 2015), absorbe más del 60% de la población urbana total, sin que aparezca ninguna otra ciudad que llegue a los 200.000».",
+   "actual": "World Urbanization Prospects 2025: Bangalore, 13,2 millones de habitantes en 2025 (8,9 en 2010; 14,3 previstos para 2050). Phnom Penh, 2,26 millones en 2025; la segunda ciudad de Camboya, Siem Reap, tiene 353.000, y la tercera, Battambang, 180.000.",
+   "nota": "Bangalore sigue siendo una de las metrópolis indias que más crecen. La macrocefalia camboyana se mantiene, pero Siem Reap, la ciudad de los templos de Angkor y del turismo, ya supera los 200.000 habitantes.",
+   "observaciones": "Cifras del criterio común del grado de urbanización, que no coinciden con las de los censos ni con las del manual.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Urbanization Prospects 2025",
+     "url": "https://population.un.org/wup/"
+    }
+   ]
+  },
+  {
+   "id": "puertos_singapur",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "5.4 y conclusión",
+   "manual": "«Singapur es el segundo puerto mundial en tráfico de contenedores, después de Hong Kong»; Shanghái es el «primer puerto de China y tercero del mundo»; en Singapur «los chinos… representan el 77 % del total»; turismo, «10 millones de visitantes»; servicios, «76 % del PIB».",
+   "actual": "Contenedores (2025): Shanghái es el primer puerto del mundo por 16.º año consecutivo, con más de 55 millones de TEU (récord); Singapur, 2.º, movió 44,66 millones de TEU (+8,6 %); Ningbo-Zhoushan quedó a unos 0,8 millones de TEU y en el primer semestre de 2026 ya ha adelantado a Singapur (Alphaliner). Hong Kong prolonga su declive y está lejos de los primeros puestos (Lloyd's List, One Hundred Ports 2026). Población: a junio de 2026 Singapur tenía 6,21 millones de habitantes, de ellos 4,23 millones residentes; entre los residentes, chinos 73,9 %, malayos 13,5 %, indios 9,0 % y otros 3,6 % (SingStat). Turismo: 16,9 millones de visitantes internacionales en 2025 (+2,3 %); primeros mercados, China (3,1 millones), Indonesia (2,4), Malasia y Australia (1,3 cada uno) e India (1,2); previsión de 17-18 millones para 2026 (Singapore Tourism Board).",
+   "nota": "La jerarquía portuaria se ha invertido: los puertos de la China continental encabezan el ranking, Singapur resiste como gran puerto de transbordo y Hong Kong ha perdido su antiguo papel. El turismo de Singapur casi duplica la cifra del manual, y el peso de la población de origen chino baja poco a poco (del 77 % al 74 %).",
+   "observaciones": "No se ha podido leer la tabla completa de Lloyd's List ni la cifra exacta de 2025 de Ningbo-Zhoushan y Hong Kong. El 73,9 % se refiere a residentes (ciudadanos y residentes permanentes), no a la población total, que incluye unos 1,98 millones de no residentes (cálculo propio: 6,21 − 4,23). El dato de visitantes procede de TTG Asia, que resume el balance anual del STB (febrero de 2026). No se ha actualizado el peso de los servicios en el PIB.",
+   "fuentes": [
+    {
+     "titulo": "Gobierno Municipal de Shanghái: Shanghai retains world's busiest container port title for 16th year in a row (7-1-2026)",
+     "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260107/981624ec9df14b6a9810893afcf1cad8.html"
+    },
+    {
+     "titulo": "Maritime and Port Authority of Singapore: Singapore Posts Record Port Performance in 2025… (13-1-2026)",
+     "url": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026"
+    },
+    {
+     "titulo": "The Maritime Executive: Ningbo-Zhoushan tops Singapore as world's second busiest container port (26-8-2026; fuente secundaria, datos de Alphaliner)",
+     "url": "https://maritime-executive.com/article/ningbo-zhoushan-tops-singapore-as-world-s-second-busiest-container-port"
+    },
+    {
+     "titulo": "Lloyd's List: Top 100 Ports. Disruption reshapes the rankings rather than derailing growth (1-9-2026; reproducido por Kuehne+Nagel)",
+     "url": "https://mykn.kuehne-nagel.com/news/article/disruption-reshapes-the-rankings-rather-than"
+    },
+    {
+     "titulo": "Singapore Department of Statistics: Population Trends 2026 (25-9-2026)",
+     "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026"
+    },
+    {
+     "titulo": "TTG Asia: Visitor arrivals to Singapore increase as tourism receipts grow (3-2-2026; fuente secundaria, datos del STB)",
+     "url": "https://www.ttgasia.com/2026/02/03/visitor-arrivals-to-singapore-increase-as-tourism-receipts-grow/"
+    }
+   ]
+  },
+  {
+   "id": "pobreza_desarrollo_humano",
+   "tema": "Subcontinente indio y Sureste asiático",
+   "apartado": "Conclusión",
+   "manual": "En la India «300 millones de personas viven con menos de un dólar al día y más de 600 millones con menos de dos»; en Indonesia «los que viven con menos de dos dólares al día equivalen a la mitad de la población»; solo Singapur y Brunéi están en una situación semejante a la de países desarrollados; el PNUD sitúa entre los «países menos desarrollados» a Timor Oriental, Bangladés, Nepal, Bután, Laos, Camboya y Myanmar.",
+   "actual": "Banco Mundial (junio de 2025; nueva línea de pobreza extrema de 3,00 dólares diarios en PPA de 2021): India, 5,3 % en 2022-2023 (27,1 % en 2011-2012), unos 75 millones de personas; Indonesia, 5,4 % en 2024 (19,9 % con la línea de 4,20 dólares y 68,3 % con la de 8,30 dólares de los países de renta media-alta). IDH de 2023 (PNUD, Informe sobre Desarrollo Humano 2025): Singapur 0,946 (13.º), Brunéi 0,837 (60.º), China 0,797 (78.º), Indonesia 0,728 (113.º), India y Bangladés 0,685 (130.º ex aequo); Bután 0,698, Timor-Leste 0,634, Nepal 0,622, Laos 0,617, Myanmar 0,609 y Camboya 0,606. Países menos adelantados (ONU): Bután salió de la categoría en 2023; el 29-10-2026 la Asamblea General aplazó la salida de Bangladés y Nepal del 24-11-2026 al 24-11-2029; Laos tenía prevista su salida el 24-11-2026, y su Gobierno la reafirmó en septiembre; Camboya, Myanmar y Timor-Leste siguen en la categoría.",
+   "nota": "La pobreza extrema se ha reducido de forma espectacular en la India e Indonesia, aunque con líneas más exigentes la mayoría de los indonesios sigue siendo pobre. La lista de países menos adelantados no la elabora el PNUD, sino la ONU (Comité de Políticas de Desarrollo y Asamblea General), y empieza a vaciarse en Asia, aunque con aplazamientos.",
+   "observaciones": "Las líneas actuales no son comparables con las de 1 y 2 dólares del manual (PPA antiguas). La cifra de la India procede de la prensa (ThePrint, junio de 2025) que recoge los datos del Banco Mundial; los 75 millones son la cifra difundida por la agencia PTI, no leída en la ficha del Banco Mundial. No consta confirmación oficial de la ONU de que la salida de Laos se haya hecho efectiva (la página de la ONU todavía la da como prevista). La salida de Bután (diciembre de 2023) y la situación de Camboya (recomendada para salir en la revisión trienal de 2024, a confirmar) no se han verificado aquí. Los IDH proceden de una tabla de Wikipedia basada en el Informe de 2025; no se ha comprobado si existe ya un Informe 2026.",
+   "fuentes": [
+    {
+     "titulo": "Banco Mundial: June 2025 Update to Global Poverty Lines (5-6-2025)",
+     "url": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines"
+    },
+    {
+     "titulo": "Banco Mundial: Updated global poverty lines: Indonesia (13-6-2025)",
+     "url": "https://www.worldbank.org/en/news/factsheet/2025/06/13/updated-global-poverty-lines-indonesia"
+    },
+    {
+     "titulo": "ThePrint: Extreme poverty in India down to 5.3 pc in 2022-23: World Bank (junio de 2025; fuente secundaria)",
+     "url": "https://theprint.in/economy/extreme-poverty-in-india-down-to-5-3-pc-in-2022-23-world-bank/2650667"
+    },
+    {
+     "titulo": "Wikipedia: List of countries by Human Development Index, según el Informe sobre Desarrollo Humano 2025 del PNUD (fuente secundaria)",
+     "url": "https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index"
+    },
+    {
+     "titulo": "Outlook India: UN extends LDC graduation deadline for Bangladesh and Nepal by three years (30-10-2026; fuente secundaria)",
+     "url": "https://www.outlookindia.com/international/un-extends-bangladesh-nepal-ldc-graduation-deadline-2029"
+    },
+    {
+     "titulo": "ONU, Portal de los PMA: Lao PDR graduation status",
+     "url": "https://www.un.org/ldcportal/content/lao-pdr-graduation-status"
+    },
+    {
+     "titulo": "The Star: Government reaffirms Laos' 2026 graduation from Least Developed Country status (28-9-2026; fuente secundaria)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/28/government-reaffirms-laos-2026-graduation-from-least-developed-country-status"
+    }
+   ]
+  },
+  {
+   "id": "china_poblacion",
+   "tema": "China",
+   "apartado": "Introducción y 3.1",
+   "manual": "China está «muy cerca de 1.400 millones» de habitantes y es «el primer país del mundo según el número de habitantes»; en 2015, «natalidad del 12,2 ‰ y mortalidad del 7,2 ‰», con un «crecimiento en torno al 0,5 % anual», y la «posibilidad de tener dos hijos, medida adoptada en 2015».",
+   "actual": "Según la Oficina Nacional de Estadística (NBS), China tenía 1.404,89 millones de habitantes a 31-12-2025, 3,39 millones menos que un año antes. En 2025 hubo 7,92 millones de nacimientos (natalidad del 5,63 ‰; 9,54 millones en 2024) y 11,31 millones de defunciones (mortalidad del 8,04 ‰): crecimiento natural del −2,41 ‰. La población disminuye desde 2022 (primer descenso desde 1961) y 2025 es el cuarto año seguido de pérdida. Desde 2021 rige la política de tres hijos y en julio de 2025 el Gobierno central aprobó un subsidio nacional de 3.600 yuanes anuales por cada hijo menor de tres años. Desde 2023 China ya no es el país más poblado del mundo (véase India).",
+   "nota": "En una década China ha pasado de crecer un 0,5 % anual a perder población: la natalidad es menos de la mitad que en 2015 y ya es inferior a la mortalidad. Las sucesivas medidas natalistas (dos hijos, tres hijos, subsidios) no han frenado una caída que acelera el envejecimiento.",
+   "observaciones": "Cifras preliminares del NBS (población de la China continental, sin Hong Kong, Macao ni Taiwán), publicadas el 19-1-2026 y recogidas en el Comunicado Estadístico de 2025 (28-2-2026). La política de tres hijos se anunció el 31-5-2021 (fecha no contrastada aquí con fuente primaria). Del subsidio se ha visto el anuncio oficial de julio de 2025 (gov.cn) y la prensa, no el texto completo de la norma; según lo difundido se aplica con efectos desde el 1-1-2025.",
+   "fuentes": [
+    {
+     "titulo": "NBS: Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development (28-2-2026)",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    },
+    {
+     "titulo": "Caixin Global: China's population decline accelerates as births hit modern-era low in 2025 (19-1-2026; fuente secundaria)",
+     "url": "https://www.caixinglobal.com/2026-01-19/chinas-population-decline-accelerates-as-births-hit-modern-era-low-in-2025-102405520.html"
+    },
+    {
+     "titulo": "Gobierno de la RP China (gov.cn): anuncio del subsidio nacional por crianza (30-7-2025)",
+     "url": "https://english.www.gov.cn/news/202507/30/content_WS6889e474c6d0868f4e8f48d2.html"
+    }
+   ]
+  },
+  {
+   "id": "china_densidad",
+   "tema": "China",
+   "apartado": "3.2",
+   "manual": "«La densidad media es de 145 hab./km2 en el año 2015»; «las ocho provincias cuya densidad es superior a los 400 hab./km2 concentran al 60% de la población total, sobre poco menos de la quinta parte del territorio», y «las cuatro provincias con una densidad inferior a los 20 hab./km2 no llegan a albergar al 4% de la población, sobre casi la mitad de la superficie del país».",
+   "actual": "Población provincial a fin de 2024 (NBS): 1.406 millones en las 31 provincias, 150 hab./km². Nueve unidades provinciales superan los 400 hab./km² (Pekín, Tianjin, Shanghái, Jiangsu, Zhejiang, Anhui, Shandong, Henan y Cantón): reúnen el 42,7 % de la población en el 9,3 % del territorio. Tres quedan por debajo de 20 hab./km² (Tíbet, Qinghai y Xinjiang): el 2,5 % de la población en el 37,1 % del territorio. Mongolia Interior roza el umbral, con 21 hab./km².",
+   "nota": "El contraste entre la China oriental y la occidental se mantiene, pero el 60 % del manual no sale con las estadísticas provinciales: las provincias más densas reúnen algo más del 40 % de la población.",
+   "observaciones": "Con el censo de 2010 tampoco sale el 60 %: las nueve provincias de más de 400 hab./km² sumaban el 40,7 %. Las cuatro provincias menos densas, contando Mongolia Interior, reúnen hoy el 4,2 % de la población en el 49,3 % del territorio, cifras muy próximas a las del manual. Superficies calculadas sobre los límites de Natural Earth; la suma provincial no incluye a los militares en activo.",
+   "fuentes": [
+    {
+     "titulo": "NBS, China Statistical Yearbook 2025",
+     "url": "https://www.stats.gov.cn/sj/ndsj/2025/indexeh.htm"
+    }
+   ]
+  },
+  {
+   "id": "china_ciudades",
+   "tema": "China",
+   "apartado": "3.3.2",
+   "manual": "China «cuenta con la mayor población urbana del mundo: casi 750 millones de personas viven en ciudades», y en 2014 tenía «más de 50 ciudades millonarias, de las cuales cuatro pasan de los diez millones de habitantes: Shenzhen, Guangzhou, Pekín, con 11,7 mill. y Shanghai con 20 millones».",
+   "actual": "NBS: 943,5 millones de habitantes urbanos a fin de 2024 (67,0 % de la población). World Urbanization Prospects 2025, con su criterio común: 72 ciudades de un millón de habitantes o más en 2025 (la India, 79) y las mismas cuatro por encima de los diez millones: Shanghái, 29,6; Cantón, 27,6; Pekín, 17,0; Shenzhen, 13,9.",
+   "nota": "La población urbana china ha crecido en unos 200 millones de personas en una década. Con el criterio común de la ONU, la India tiene ya más ciudades millonarias que China.",
+   "observaciones": "Las cifras de ciudades de la ONU no coinciden con las de los municipios chinos, que incluyen extensas áreas rurales.",
+   "fuentes": [
+    {
+     "titulo": "NBS, China Statistical Yearbook 2025",
+     "url": "https://www.stats.gov.cn/sj/ndsj/2025/indexeh.htm"
+    },
+    {
+     "titulo": "Naciones Unidas, World Urbanization Prospects 2025",
+     "url": "https://population.un.org/wup/"
+    }
+   ]
+  },
+  {
+   "id": "china_desigualdad",
+   "tema": "China",
+   "apartado": "Conclusión",
+   "manual": "PIB por habitante: «entre Guizhou, la provincia más pobre, y Shanghai, la municipalidad más rica, la proporción es de 1 a 13».",
+   "actual": "Producto regional bruto de 2024 (NBS): los PIB por habitante más altos son los de Pekín (228.167 yuanes), Shanghái (217.140) y Jiangsu (160.694); los más bajos, los de Gansu (52.825), Heilongjiang (54.102) y Guangxi (57.071). Guizhou tiene 58.685. Entre Pekín y Gansu la proporción es de 4,3 a 1, y entre Shanghái y Guizhou, de 3,7 a 1.",
+   "nota": "Las desigualdades regionales siguen siendo grandes, pero muy inferiores a la proporción de 1 a 13. Guizhou ya no es la provincia más pobre: lo son Gansu y el antiguo cinturón industrial del noreste (Heilongjiang).",
+   "observaciones": "No se ha localizado la fuente de la proporción de 1 a 13. Una distancia de ese orden entre Shanghái y Guizhou se daba a comienzos de la década de 2000, pero no se ha comprobado. PIB por habitante calculado con la población media de 2023 y 2024.",
+   "fuentes": [
+    {
+     "titulo": "NBS, China Statistical Yearbook 2025",
+     "url": "https://www.stats.gov.cn/sj/ndsj/2025/indexeh.htm"
+    }
+   ]
+  },
+  {
+   "id": "china_trigo_te",
+   "tema": "China",
+   "apartado": "2.3.1",
+   "manual": "«China es el primer productor mundial de trigo con el 18% de la cosecha mundial en 2014, seguido de la India (12%) y Estados Unidos (8%)»; «con más de dos millones de toneladas anuales de té en el año 2015, China es la primera productora del mundo».",
+   "actual": "FAOSTAT, 2024. Trigo: 1.º China, 140,1 millones de t (17,5 %); 2.º India, 113,3 (14,2 %); 3.º Rusia, 82,6 (10,3 %); 4.º EE. UU., 53,7 (6,7 %). Té: China, 16,3 millones de t de hoja fresca, el 49,7 % del total mundial.",
+   "nota": "China mantiene el primer puesto en el trigo con una cuota casi igual, pero Rusia ha desplazado a Estados Unidos y la India se acerca. En el té, China produce ya la mitad del total mundial.",
+   "observaciones": "FAOSTAT da el té como hoja fresca, por lo que las toneladas no se pueden comparar con los dos millones de t de té elaborado del manual.",
+   "fuentes": [
+    {
+     "titulo": "FAOSTAT, producción de cultivos (QCL), datos de 2024",
+     "url": "https://www.fao.org/faostat/es/#data/QCL"
+    }
+   ]
+  },
+  {
+   "id": "china_soja",
+   "tema": "China",
+   "apartado": "2.3.1",
+   "manual": "China es el «cuarto productor mundial de soja, con 15 millones de t en 2014, y a la vez primer importador mundial».",
+   "actual": "Según el NBS, China produjo 20,91 millones de t de soja en 2025 (+1,3 %) e importó 111,83 millones de t (+6,5 %; unos 105 millones en 2024). Las importaciones multiplican por más de cinco la producción nacional y cubren en torno al 84 % de la oferta disponible (cálculo propio). China sigue siendo, con gran diferencia, el primer importador mundial de soja.",
+   "nota": "La producción ha crecido casi un 40 % desde 2014 gracias a los planes de fomento, pero la dependencia exterior es mayor que nunca: la soja importada, sobre todo de Brasil y EE. UU., alimenta la ganadería porcina y avícola china y se ha convertido en una pieza de las disputas comerciales con Washington.",
+   "observaciones": "Producción e importaciones: Comunicado Estadístico del NBS de 2025 (las importaciones proceden de las aduanas). No se ha verificado en esta búsqueda el puesto de China entre los productores (en los datos del USDA suele figurar 4.º, tras Brasil, EE. UU. y Argentina) ni su cuota en las importaciones mundiales. El 84 % es una aproximación que no descuenta exportaciones ni variación de existencias. El papel de Brasil y EE. UU. como proveedores es contexto conocido, no verificado aquí.",
+   "fuentes": [
+    {
+     "titulo": "NBS: Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development (28-2-2026)",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    }
+   ]
+  },
+  {
+   "id": "china_porcino_acuicultura",
+   "tema": "China",
+   "apartado": "2.3.2",
+   "manual": "China «cuenta con más de la mitad de la cabaña porcina mundial (casi 500 millones de cabezas en 2015)»; su piscicultura y acuicultura ocupan «el primer puesto en el ranking mundial».",
+   "actual": "Porcino (NBS): 429,67 millones de cabezas a fin de 2025 (+0,5 %); en el año se sacrificaron 719,73 millones de cerdos y se produjeron 59,38 millones de t de carne de cerdo. Pesca y acuicultura (FAO, El estado mundial de la pesca y la acuicultura 2026, 16-6-2026): la producción mundial de animales acuáticos alcanzó en 2024 un récord de 188,2 millones de t, de ellas 103,3 millones de acuicultura, que ya supera a la pesca de captura. China, con 57,6 millones de t de animales acuáticos de cultivo, aporta en torno al 56 % de la acuicultura mundial (cálculo propio) y es también el primer país en pesca marítima de captura. Asia reúne el 76 % de la producción mundial de animales acuáticos y algas (235 millones de t). El NBS cifra la producción acuática china de 2025 en 76,57 millones de t.",
+   "nota": "La cabaña porcina china es hoy menor que en 2015, tras la peste porcina africana de 2018-2019 y la posterior recuperación, aunque China sigue siendo el primer país porcino del mundo. En acuicultura su liderazgo es abrumador: más de la mitad de lo que se cultiva en el mundo.",
+   "observaciones": "No se ha podido consultar FAOSTAT (bloqueado desde este entorno), por lo que no se da la cuota china en la cabaña porcina mundial (probablemente cercana a la mitad, sin confirmar). El 56 % es un cálculo propio con las cifras de la FAO difundidas por UN News y la prensa (Daily FT, Sri Lanka); no se ha leído directamente el informe de la FAO. La referencia a la peste porcina africana es contexto conocido, no verificado aquí.",
+   "fuentes": [
+    {
+     "titulo": "NBS: Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development (28-2-2026)",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    },
+    {
+     "titulo": "Noticias ONU: presentación del informe de la FAO El estado mundial de la pesca y la acuicultura 2026 (16-6-2026)",
+     "url": "https://news.un.org/en/story/2026/06/1167727"
+    },
+    {
+     "titulo": "Daily FT: Asia drives global aquatic production to record high, powered by aquaculture expansion (junio de 2026; fuente secundaria, datos de la FAO)",
+     "url": "https://www.ft.lk/agriculture/Asia-drives-global-aquatic-production-to-record-high-powered-by-aquaculture-expansion/31-793539"
+    }
+   ]
+  },
+  {
+   "id": "china_industria_empleo",
+   "tema": "China",
+   "apartado": "6.1 (cuadro 5.2)",
+   "manual": "Según el cuadro 5.2, la industria aporta el 44 % del PIB y el 27 % del empleo en 2014.",
+   "actual": "NBS (Comunicado Estadístico de 2025): el sector secundario (industria y construcción) generó el 35,6 % del PIB en 2025, frente al 57,7 % de los servicios y el 6,7 % del sector primario; el valor añadido de la industria fue de 41.682,6 miles de millones de yuanes. Empleo: de 725,04 millones de ocupados a fin de 2025, unos 205,8 millones trabajaban en el sector secundario, en torno al 28,4 % (cálculo propio con series del NBS). En 2025 China produjo 960,8 millones de t de acero, el 52 % del total mundial (worldsteel), y 34,78 millones de vehículos (NBS).",
+   "nota": "China sigue siendo la «fábrica del mundo», pero la industria pesa bastante menos en el PIB que en 2014 y los servicios superan ya el 57 %: una terciarización propia de una economía de renta media-alta, mientras el empleo del sector secundario se mantiene algo por encima de la cuarta parte del total.",
+   "observaciones": "El 44 % del manual parece corresponder al sector secundario completo, por lo que se compara con el 35,6 % del sector secundario en 2025. La cifra de ocupados del sector secundario (205,76 millones) procede de una base de datos que reproduce series del NBS (TrendForce), no del NBS directamente; el porcentaje y la cuota mundial del acero son cálculos propios. La OICA da para China 34,53 millones de vehículos, algo menos que el NBS.",
+   "fuentes": [
+    {
+     "titulo": "NBS: Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development (28-2-2026)",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    },
+    {
+     "titulo": "TrendForce DataTrack: China, Employed Persons, Secondary Industry (serie del NBS; fuente secundaria)",
+     "url": "https://datatrack.trendforce.com/Chart/content/460/china-employed-persons-secondary-industry"
+    },
+    {
+     "titulo": "worldsteel: World Steel in Figures 2026",
+     "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "china_energia",
+   "tema": "China",
+   "apartado": "6.1.2 (cuadro 5.3)",
+   "manual": "Cuadro 5.3 (2014): carbón, 3.874 millones de t (1.º, 47,4 % mundial); petróleo, 211 millones de t (4.º, 4,1 %); hidráulica, 1.064 TWh (1.º, 27,4 %); electricidad, 4.768 TWh (1.º, 21 %). China es el «tercer importador mundial de crudo (por detrás de EE UU y la UE), con 373 millones de toneladas»; las Tres Gargantas tienen «26 turbinas de 700.000 kW».",
+   "actual": "Energy Institute, Statistical Review of World Energy 2026 (datos de 2025): carbón, 4.663,0 millones de t (1.º, 51,5 % mundial; el NBS da 4.850 millones de t de carbón bruto); petróleo, 216,1 millones de t (6.º, 4,6 %); hidroelectricidad, 1.392,2 TWh (1.º, 31,1 %; el NBS da 1.461,7 TWh); electricidad, 10.575,3 TWh (1.º, 32,8 %, más del doble que EE. UU., con 4.772,2). Importaciones de crudo: 577,73 millones de t en 2025 (+4,4 %, NBS a partir de datos aduaneros); según el Energy Institute (581,2 millones de t; 13,9 millones de b/d), China es el primer importador mundial de crudo, por delante de Europa (442,5) y EE. UU. (307,2). Tres Gargantas: 22.500 MW en 32 grupos de 700 MW más 2 de 50 MW. China tenía 448,02 GW hidroeléctricos instalados a fin de 2025 (NBS).",
+   "nota": "China ha duplicado con creces su producción eléctrica en una década y genera un tercio de la electricidad mundial; sigue dependiendo del carbón (más de la mitad del carbón del mundo) y ha pasado de tercer a primer importador de crudo, lo que explica su interés por la seguridad de las rutas marítimas (Ormuz, Malaca).",
+   "observaciones": "Hay diferencias entre fuentes: el NBS mide carbón bruto y el Energy Institute aplica otros criterios; la diferencia en hidroelectricidad podría deberse a la inclusión del bombeo (no verificado). En petróleo China es 6.ª en toneladas y 7.ª en barriles diarios (por detrás de Irak). Los datos de las Tres Gargantas proceden de fuentes secundarias (Wikipedia), no de la China Three Gorges Corporation. Se ha usado una copia del PDF oficial del Energy Institute alojada por KPMG.",
+   "fuentes": [
+    {
+     "titulo": "Energy Institute: Statistical Review of World Energy 2026 (junio de 2026; PDF alojado por KPMG)",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2026/statistical-review-of-world-energy.pdf"
+    },
+    {
+     "titulo": "NBS: Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development (28-2-2026)",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    },
+    {
+     "titulo": "Wikipedia: Three Gorges Dam (fuente secundaria)",
+     "url": "https://en.wikipedia.org/wiki/Three_Gorges_Dam"
+    }
+   ]
+  },
+  {
+   "id": "china_comercio_turismo",
+   "tema": "China",
+   "apartado": "6.2",
+   "manual": "China «pronto se convertirá en la segunda potencia comercial del mundo»; turismo: «casi 58 millones de turistas en el año 2015… cuarto del mundo» y «más de 100 millones» de salidas de turistas chinos.",
+   "actual": "OMC (Global Trade Outlook and Statistics, marzo de 2026): en 2025 China fue el primer exportador mundial de mercancías, con 3.772.000 millones de dólares (14,4 %), y el segundo importador, con 2.583.000 millones (9,7 %); con 6.355.000 millones en total supera a EE. UU. (5.692.000 millones) como primer comerciante de mercancías del mundo (cálculo propio). Turismo (NBS, 2025): 154,50 millones de entradas de visitantes en China (+17,1 %) y 167,92 millones de salidas de residentes de la China continental.",
+   "nota": "China no es la segunda, sino la primera potencia comercial del mundo en mercancías. Su turismo emisor, que en 2015 superaba los 100 millones de salidas, se acerca ya a los 170 millones, aunque una parte importante tiene como destino Hong Kong y Macao.",
+   "observaciones": "Las cifras del NBS son visitas (entradas y salidas en frontera) e incluyen los viajes entre la China continental y Hong Kong, Macao y Taiwán, por lo que no son comparables con las llegadas de turistas internacionales de ONU Turismo; no se ha encontrado el dato ni el puesto de China según ONU Turismo para 2024-2025. Que China sea el primer comerciante de mercancías desde 2013 y el peso de Hong Kong y Macao en sus viajes son conocimiento general, no verificado aquí. Se ha leído una copia del informe de la OMC alojada en astrid-online.it.",
+   "fuentes": [
+    {
+     "titulo": "OMC: Global Trade Outlook and Statistics, marzo de 2026 (cuadro A1 del apéndice)",
+     "url": "https://www.wto.org/english/res_e/publications_e/gtos0326_e.htm"
+    },
+    {
+     "titulo": "OMC: Global Trade Outlook 2026 (copia en PDF alojada por Astrid)",
+     "url": "https://www.astrid-online.it/static/upload/wto-/wto-global-trade-outlook-2026.pdf"
+    },
+    {
+     "titulo": "NBS: Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development (28-2-2026)",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,12 @@ body.pagina-app { min-height: 100vh; display: flex; flex-direction: column; }
 .atlas-mapa { position: relative; background: var(--mar); min-height: 0; overflow: hidden; }
 .atlas-mapa svg { display: block; width: 100%; height: 100%; touch-action: none; }
 .atlas-panel { border-left: 1px solid var(--linea); background: var(--papel); overflow-y: auto; font-family: var(--sans); }
-@media (min-width: 901px) { .atlas { height: calc(100vh - 3.1rem); } }
+/* En pantalla ancha, mapa y panel ocupan exactamente el alto que deja la cabecera (de una o dos filas);
+   la fila de la rejilla no crece con el panel, que se desplaza por dentro */
+@media (min-width: 901px) {
+  body.pagina-app { height: 100vh; }
+  .atlas { grid-template-rows: minmax(0, 1fr); }
+}
 @media (max-width: 900px) {
   .atlas { grid-template-columns: 1fr; }
   .atlas-mapa { height: auto; overflow: visible; }

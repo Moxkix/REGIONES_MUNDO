@@ -1,0 +1,3366 @@
+{
+"picos": [
+{
+"type": "Feature",
+"properties": {
+"n": "Everest (Chomolungma)",
+"h": 8849
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+86.925,
+27.988
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "K2",
+"h": 8611
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+76.513,
+35.881
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kangchenjunga",
+"h": 8586
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+88.147,
+27.703
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nanga Parbat",
+"h": 8126
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+74.589,
+35.237
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tirich Mir (Hindu Kush)",
+"h": 7708
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+71.84,
+36.25
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kongur Tagh",
+"h": 7649
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+75.31,
+38.59
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gongga Shan",
+"h": 7556
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+101.88,
+29.59
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jengish Chokusu (Tian Shan)",
+"h": 7439
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+80.13,
+42.03
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ulugh Muztagh (Kunlun)",
+"h": 6973
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+87.3,
+36.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hkakabo Razi",
+"h": 5881
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+97.53,
+28.32
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Damavand (volcán)",
+"h": 5610
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+52.11,
+35.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ararat (volcán)",
+"h": 5137
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+44.3,
+39.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Puncak Jaya",
+"h": 4884
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+137.16,
+-4.08
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Khüiten (Altái)",
+"h": 4374
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+87.81,
+49.15
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kinabalu",
+"h": 4095
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+116.56,
+6.08
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yushan",
+"h": 3952
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+120.96,
+23.47
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kerinci (volcán)",
+"h": 3805
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+101.26,
+-1.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jabal an-Nabi Shuayb",
+"h": 3666
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+43.98,
+15.28
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Fansipan",
+"h": 3143
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+103.78,
+22.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jabal Shams",
+"h": 3009
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+57.26,
+23.24
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Merapi (volcán)",
+"h": 2930
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+110.44,
+-7.54
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tambora (volcán)",
+"h": 2850
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+117.99,
+-8.25
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Anamudi (Ghats)",
+"h": 2695
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+77.06,
+10.17
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Pidurutalagala (Ceilán)",
+"h": 2524
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+80.77,
+7.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mayon (volcán)",
+"h": 2463
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+123.69,
+13.26
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Halla (volcán)",
+"h": 1947
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+126.53,
+33.36
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Pinatubo (volcán)",
+"h": 1486
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+120.35,
+15.13
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tai Shan",
+"h": 1545
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+117.1,
+36.25
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Krakatoa (volcán)",
+"h": 813
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+105.42,
+-6.1
+]
+}
+}
+],
+"ciudades": [
+{
+"type": "Feature",
+"properties": {
+"n": "Estambul",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.98,
+41.01
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ankara",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.86,
+39.93
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Beirut",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.5,
+33.89
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Damasco",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+36.29,
+33.51
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Amán",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.93,
+31.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jerusalén",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.21,
+31.77
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tel Aviv",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+34.78,
+32.08
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bagdad",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+44.37,
+33.31
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Teherán",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+51.39,
+35.69
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Isfahán",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+51.67,
+32.65
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Riad",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+46.72,
+24.69
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yeda",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+39.17,
+21.54
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "La Meca",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+39.83,
+21.42
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kuwait",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+47.98,
+29.37
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Manama",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+50.58,
+26.22
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Doha",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+51.53,
+25.29
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Abu Dabi",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+54.37,
+24.45
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dubái",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+55.27,
+25.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mascate",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+58.41,
+23.59
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Saná",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+44.21,
+15.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Adén",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+45.03,
+12.79
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kabul",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+69.17,
+34.53
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Islamabad",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+73.05,
+33.69
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lahore",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+74.34,
+31.55
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Karachi",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+67.01,
+24.86
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nueva Delhi",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+77.21,
+28.61
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bombay",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+72.88,
+19.08
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Calcuta",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+88.36,
+22.57
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Madrás (Chennai)",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+80.27,
+13.08
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bangalore",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+77.59,
+12.97
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hyderabad",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+78.47,
+17.39
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ahmedabad",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+72.57,
+23.02
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Katmandú",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+85.32,
+27.71
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Thimphu",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+89.64,
+27.47
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dacca",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+90.41,
+23.81
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Colombo",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+79.86,
+6.93
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Malé",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+73.51,
+4.18
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Rangún",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+96.16,
+16.84
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Naipyidó",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+96.13,
+19.76
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mandalay",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+96.08,
+21.97
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bangkok",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+100.5,
+13.76
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Vientián",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+102.63,
+17.97
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Phnom Penh",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+104.92,
+11.56
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hanói",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+105.85,
+21.03
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ciudad Ho Chi Minh",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.63,
+10.82
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kuala Lumpur",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+101.69,
+3.14
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Singapur",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+103.82,
+1.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yakarta",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.85,
+-6.21
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Surabaya",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+112.75,
+-7.25
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bandung",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+107.61,
+-6.91
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Manila",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+120.98,
+14.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cebú",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+123.89,
+10.32
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bandar Seri Begawan",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+114.94,
+4.94
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dili",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+125.57,
+-8.56
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Pekín",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+116.4,
+39.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tianjin",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+117.2,
+39.13
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shanghái",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+121.47,
+31.23
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cantón",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+113.26,
+23.13
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shenzhen",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+114.06,
+22.54
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hong Kong",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+114.17,
+22.32
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Chongqing",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.55,
+29.56
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Chengdu",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+104.07,
+30.57
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Wuhan",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+114.31,
+30.59
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Xi'an",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+108.94,
+34.34
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shenyang",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+123.43,
+41.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Harbin",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+126.53,
+45.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Urumqi",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+87.62,
+43.83
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lhasa",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+91.11,
+29.65
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kunming",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+102.83,
+24.88
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lanzhou",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+103.83,
+36.06
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ulán Bator",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.91,
+47.92
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Seúl",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+126.98,
+37.57
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Pionyang",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+125.75,
+39.03
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Busan",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+129.08,
+35.18
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Taipéi",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+121.57,
+25.03
+]
+}
+}
+],
+"cuencas": [
+{
+"type": "Feature",
+"properties": {
+"n": "Mesopotamia"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+44.5,
+32.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta de Anatolia"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+33.5,
+38.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta de Irán"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+55.5,
+32.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Rub al Jali"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+50.5,
+20.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gran Nefud"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+41.8,
+28.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Llanura indogangética"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+81.5,
+26.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta del Decán"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+77.0,
+17.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Desierto del Thar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+71.3,
+27.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta del Tíbet"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+87.0,
+33.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Depresión de Tarim"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+83.0,
+39.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dzungaria"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+86.5,
+45.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Depresión de Turfán (−154 m)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+89.2,
+42.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gobi"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+105.0,
+43.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta de loess"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+108.5,
+36.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gran Llanura del Norte"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+116.0,
+36.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Llanura de Manchuria"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+125.0,
+45.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca Roja de Sichuán"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+105.3,
+30.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mesetas de Yunnan y Guizhou"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+104.0,
+25.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Yangtsé"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+120.8,
+31.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del río de las Perlas"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+113.4,
+22.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Ganges-Brahmaputra"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+89.8,
+22.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Irawadi"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+95.3,
+16.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Mekong"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+105.8,
+10.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del río Rojo (Tonkín)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.3,
+20.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mar Muerto (−430 m)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.5,
+31.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Plataforma de la Sonda"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+108.0,
+3.0
+]
+}
+}
+],
+"industria": [
+{
+"type": "Feature",
+"properties": {
+"n": "Jubail y Ras Tanura",
+"tipo": "golfo",
+"nota": "Refinerías y complejos petroquímicos de la costa saudí del Golfo; Ras Tanura es la gran terminal exportadora de Aramco."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+49.8,
+26.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yanbu",
+"tipo": "golfo",
+"nota": "Ciudad industrial del mar Rojo: refino y petroquímica al final del oleoducto Este-Oeste (Petroline)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+38.1,
+24.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ras Laffan",
+"tipo": "golfo",
+"nota": "Licuefacción y exportación del gas del North Field de Catar."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+51.55,
+25.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jebel Ali (Dubái)",
+"tipo": "golfo",
+"nota": "Zona franca y primer puerto de contenedores de Oriente Medio; aluminio (EGA)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+55.03,
+24.99
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mina al Ahmadi",
+"tipo": "golfo",
+"nota": "Refinerías y terminales del petróleo de Kuwait."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+48.13,
+29.07
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Abadán y Bandar Imán Jomeiní",
+"tipo": "golfo",
+"nota": "Refino y petroquímica del Juzestán iraní."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+48.6,
+30.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Estambul y Kocaeli (Mármara)",
+"tipo": "oriente",
+"nota": "Primera región industrial de Turquía: automóvil, textil, química y siderurgia."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.4,
+40.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bursa",
+"tipo": "oriente",
+"nota": "Automóvil y textil."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.06,
+40.19
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Haifa y Tel Aviv",
+"tipo": "oriente",
+"nota": "Refino, química y alta tecnología en Israel."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+34.9,
+32.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bombay-Pune (Maharashtra)",
+"tipo": "india",
+"nota": "Textil del algodón, química, farmacia, automóvil y astilleros; primer centro financiero de la India (figura 5.9)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+73.3,
+18.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ahmedabad-Vadodara-Surat (Guyarat)",
+"tipo": "india",
+"nota": "Textil, petroquímica (Jamnagar, la mayor refinería del mundo) y diamantes."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+72.8,
+22.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Calcuta y el Hugli",
+"tipo": "india",
+"nota": "Yute, algodón, mecánica, química y alimentaria; antiguo primer puerto de la India."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+88.3,
+22.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuadrilátero del Damodar (Jamshedpur, Durgapur, Asansol)",
+"tipo": "india",
+"nota": "Siderurgia sobre el carbón del Damodar y el hierro de Jharkhand y Odisha: la primera acería del grupo Tata se fundó en Jamshedpur a comienzos del siglo XX (manual, 5.3)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+86.4,
+23.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bangalore (Bengaluru)",
+"tipo": "india",
+"nota": "Informática, aeroespacial y electrónica: el «Silicon Valley» indio."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+77.59,
+12.97
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Madrás (Chennai)",
+"tipo": "india",
+"nota": "Automóvil, mecánica, textil y servicios informáticos."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+80.2,
+13.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Coimbatore",
+"tipo": "india",
+"nota": "Textil del algodón y maquinaria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+76.96,
+11.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delhi-Gurgaon-Noida",
+"tipo": "india",
+"nota": "Automóvil (Maruti Suzuki), electrónica y servicios."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+77.2,
+28.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kanpur-Lucknow",
+"tipo": "india",
+"nota": "Industrias tradicionales del valle del Ganges: cuero, textil, alimentaria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+80.6,
+26.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ludhiana-Amritsar (Punyab)",
+"tipo": "india",
+"nota": "Bicicletas, maquinaria agrícola y textil de lana."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+75.4,
+31.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hyderabad",
+"tipo": "india",
+"nota": "Farmacia, informática y aeronáutica."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+78.47,
+17.39
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bhilai",
+"tipo": "india",
+"nota": "Siderurgia construida con ayuda soviética (1959)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+81.38,
+21.21
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Karachi",
+"tipo": "india",
+"nota": "Primer puerto e industria de Pakistán: textil, refino, acero."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+67.0,
+24.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lahore-Faisalabad",
+"tipo": "india",
+"nota": "Textil del algodón del Punyab pakistaní."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+73.6,
+31.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dacca-Chittagong",
+"tipo": "india",
+"nota": "Confección textil para la exportación: Bangladés es uno de los primeros exportadores mundiales de ropa."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+90.4,
+23.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Singapur-Jurong",
+"tipo": "sureste",
+"nota": "Refino, petroquímica, electrónica, farmacia e ingeniería naval; primer puerto de transbordo del mundo."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+103.7,
+1.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Johor Bahru-Batam (triángulo de crecimiento)",
+"tipo": "sureste",
+"nota": "Zonas francas que aprovechan la mano de obra de Malasia e Indonesia junto a Singapur."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+104.0,
+1.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Valle del Klang (Kuala Lumpur-Port Klang)",
+"tipo": "sureste",
+"nota": "Electrónica, automóvil (Proton) y servicios."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+101.5,
+3.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Penang",
+"tipo": "sureste",
+"nota": "Zona franca de la electrónica y los semiconductores."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+100.3,
+5.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bangkok y Eastern Seaboard",
+"tipo": "sureste",
+"nota": "Automóvil (la «Detroit de Asia»), petroquímica de Map Ta Phut y puerto de Laem Chabang."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+100.9,
+13.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yakarta-Bekasi-Karawang",
+"tipo": "sureste",
+"nota": "Automóvil, electrónica, textil y calzado."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+107.0,
+-6.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Surabaya",
+"tipo": "sureste",
+"nota": "Siderurgia, astilleros y alimentaria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+112.75,
+-7.25
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hanói-Haiphong",
+"tipo": "sureste",
+"nota": "Electrónica (Samsung) y siderurgia; puerto de Haiphong."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.3,
+20.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ciudad Ho Chi Minh-Binh Duong-Dong Nai",
+"tipo": "sureste",
+"nota": "Confección, calzado, muebles y electrónica."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.8,
+10.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Manila-Calabarzon",
+"tipo": "sureste",
+"nota": "Electrónica, semiconductores y servicios externalizados."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+121.1,
+14.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Manchuria (Shenyang, Anshan, Fushun, Benxi)",
+"tipo": "china_noreste",
+"nota": "La región industrial más antigua: siderurgia, mecánica pesada y química, hoy en declive (Rust Belt chino)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+123.3,
+41.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Harbin-Changchun-Daqing",
+"tipo": "china_noreste",
+"nota": "Material ferroviario, automóvil (FAW en Changchun), petróleo de Daqing."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+125.6,
+45.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dalian",
+"tipo": "china_noreste",
+"nota": "Astilleros, refino y puerto."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+121.6,
+38.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Pekín-Tianjin-Tangshan",
+"tipo": "china_noreste",
+"nota": "Siderurgia de Tangshan, química y mecánica de Tianjin, alta tecnología en Pekín."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+117.4,
+39.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shandong (Qingdao, Jinan, Zibo)",
+"tipo": "china_noreste",
+"nota": "Electrodomésticos (Haier), química, textil y petróleo de Shengli."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+118.5,
+36.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Yangtsé (Shanghái, Suzhou, Wuxi, Nanjing, Hangzhou, Ningbo)",
+"tipo": "china_noreste",
+"nota": "Primera región industrial de China: acero, petroquímica, automóvil, electrónica, textil."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+120.6,
+31.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del río de las Perlas (Cantón, Shenzhen, Dongguan, Foshan)",
+"tipo": "china_sur",
+"nota": "La «fábrica del mundo»: electrónica, juguetes, confección, electrodomésticos, coche eléctrico (BYD)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+113.6,
+22.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Fujian (Xiamen, Fuzhou)",
+"tipo": "china_sur",
+"nota": "Industria ligera, electrónica y calzado, ligada a Taiwán."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+118.6,
+25.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Chongqing-Chengdu",
+"tipo": "china_sur",
+"nota": "Automóvil, mecánica, electrónica (ordenadores portátiles) y armamento."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+105.3,
+30.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Wuhan",
+"tipo": "china_sur",
+"nota": "Siderurgia, automóvil y optoelectrónica en el curso medio del Yangtsé."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+114.3,
+30.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Baotou",
+"tipo": "china_oeste",
+"nota": "Enclave siderúrgico del primer plan quinquenal, sobre el hierro de Bayan Obo."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+109.84,
+40.66
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lanzhou",
+"tipo": "china_oeste",
+"nota": "Antiguo núcleo caravanero: refino y química."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+103.83,
+36.06
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Urumqi",
+"tipo": "china_oeste",
+"nota": "Antiguo centro de caravanas: industria diversificada y petroquímica de Xinjiang."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+87.62,
+43.83
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shenzhen (ZEE 1980)",
+"tipo": "zee",
+"nota": "Zona Económica Especial de 1980 junto a Hong Kong: de pueblo de pescadores a metrópoli de casi 14 millones de habitantes (ONU, WUP 2025)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+114.06,
+22.54
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Zhuhai (ZEE 1980)",
+"tipo": "zee",
+"nota": "Zona Económica Especial junto a Macao."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+113.55,
+22.27
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shantou (ZEE 1980)",
+"tipo": "zee",
+"nota": "Zona Económica Especial."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+116.68,
+23.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Xiamen (ZEE 1980)",
+"tipo": "zee",
+"nota": "Zona Económica Especial frente a Taiwán."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+118.09,
+24.48
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hainan (ZEE 1988)",
+"tipo": "zee",
+"nota": "La isla entera fue declarada ZEE en 1988."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+110.33,
+20.02
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Pudong (Shanghái, 1990)",
+"tipo": "zee",
+"nota": "Nueva área de desarrollo abierta en 1990."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+121.54,
+31.22
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Seúl-Incheon",
+"tipo": "dragones",
+"nota": "Electrónica (Samsung, LG), semiconductores y servicios: Corea del Sur, uno de los cuatro «dragones»."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+126.9,
+37.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ulsan-Pohang-Busan",
+"tipo": "dragones",
+"nota": "Automóvil (Hyundai en Ulsan), astilleros y siderurgia (POSCO en Pohang)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+129.2,
+35.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Taipéi-Hsinchu",
+"tipo": "dragones",
+"nota": "Semiconductores (TSMC en Hsinchu) y electrónica: Taiwán, otro de los «dragones»."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+121.2,
+24.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kaohsiung",
+"tipo": "dragones",
+"nota": "Puerto, petroquímica, siderurgia y astilleros del sur de Taiwán."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+120.31,
+22.62
+]
+}
+}
+],
+"recursos": [
+{
+"type": "Feature",
+"properties": {
+"n": "Ghawar",
+"tipo": "petroleo",
+"nota": "El mayor campo petrolífero continental del planeta, de unos 200 km de norte a sur según el manual (4.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+49.2,
+25.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Safaniya",
+"tipo": "petroleo",
+"nota": "El mayor yacimiento submarino de petróleo del mundo, descubierto en 1951."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+48.8,
+28.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Burgan (Kuwait)",
+"tipo": "petroleo",
+"nota": "Principal campo de Kuwait, sobre areniscas cretácicas."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+47.95,
+28.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Rumaila y Qurna (Basora)",
+"tipo": "petroleo",
+"nota": "Los grandes campos del sur de Irak: hoy dan la mayor parte de su producción."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+47.35,
+30.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kirkuk",
+"tipo": "petroleo",
+"nota": "Primer yacimiento de Irak (1927), en un anticlinal de unos 90 km."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+44.4,
+35.45
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Juzestán (Ahvaz, Marun, Gachsaran)",
+"tipo": "petroleo",
+"nota": "Anticlinales al pie de los Zagros: el corazón petrolero de Irán."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+49.6,
+30.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Masjed Soleyman",
+"tipo": "petroleo",
+"nota": "Primer yacimiento de Oriente Medio (1908)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+49.3,
+31.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Abu Dabi (Zakum, Murban)",
+"tipo": "petroleo",
+"nota": "Yacimientos terrestres y marinos de los Emiratos."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+53.5,
+24.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Omán (Fahud)",
+"tipo": "petroleo",
+"nota": "Yacimientos del interior de Omán."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+56.5,
+22.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Daqing",
+"tipo": "petroleo",
+"nota": "Explotado desde 1960; llegó a dar la mitad del petróleo chino."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+125.0,
+46.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shengli",
+"tipo": "petroleo",
+"nota": "Segundo yacimiento de China, en el delta del Huang He."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+118.5,
+37.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Liaohe",
+"tipo": "petroleo",
+"nota": "Yacimiento de Liaoning."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+122.1,
+41.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Golfo de Bohai",
+"tipo": "petroleo",
+"nota": "Petróleo marino del norte de China."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+119.5,
+38.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Changqing (Ordos)",
+"tipo": "petroleo",
+"nota": "Hoy el mayor campo de petróleo y gas de China."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+108.0,
+37.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tarim",
+"tipo": "petroleo",
+"nota": "Petróleo y gas del Xinjiang."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+84.0,
+41.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bombay High",
+"tipo": "petroleo",
+"nota": "Principal yacimiento marino de la India."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+71.3,
+19.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Assam (Digboi)",
+"tipo": "petroleo",
+"nota": "Uno de los yacimientos más antiguos de Asia (1889)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+95.6,
+27.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sumatra (Duri, Minas)",
+"tipo": "petroleo",
+"nota": "El petróleo de Indonesia, en la cuenca de Sumatra central."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+101.2,
+1.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Brunéi y Sarawak",
+"tipo": "petroleo",
+"nota": "Petróleo y gas que sostienen la economía de Brunéi."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+114.5,
+4.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bach Ho (Vietnam)",
+"tipo": "petroleo",
+"nota": "Petróleo marino del sur de Vietnam."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+108.0,
+9.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "North Field / South Pars",
+"tipo": "gas",
+"nota": "El mayor yacimiento de gas del mundo, compartido por Catar e Irán."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+51.9,
+26.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gas de Sichuán",
+"tipo": "gas",
+"nota": "Primera región gasista histórica de China."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.0,
+30.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gas de Ordos (Sulige)",
+"tipo": "gas",
+"nota": "Gran yacimiento de gas de Mongolia Interior y Shaanxi."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+108.8,
+38.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Natuna",
+"tipo": "gas",
+"nota": "Gran reserva de gas del mar de la China Meridional."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+108.5,
+4.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bintulu (Sarawak)",
+"tipo": "gas",
+"nota": "Licuefacción y exportación de gas de Malasia."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+113.1,
+3.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gas de Bangladés (Titas)",
+"tipo": "gas",
+"nota": "Gas del golfo de Bengala y de Sylhet."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+91.1,
+24.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Shanxi (Datong)",
+"tipo": "carbon",
+"nota": "Primera cuenca hullera de China; las cinco provincias del norte dan casi la mitad del carbón chino."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+113.3,
+39.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ordos (Shendong)",
+"tipo": "carbon",
+"nota": "Hoy la mayor cuenca carbonífera de China, en Mongolia Interior y Shaanxi."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+110.2,
+39.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Damodar (Jharia, Raniganj)",
+"tipo": "carbon",
+"nota": "Carbón de coque de la siderurgia india (Jharkhand y Bengala Occidental)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+86.4,
+23.75
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Korba y Talcher",
+"tipo": "carbon",
+"nota": "Grandes minas a cielo abierto del carbón térmico indio."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+82.7,
+22.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kalimantan",
+"tipo": "carbon",
+"nota": "Indonesia es el primer exportador mundial de carbón térmico."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+116.5,
+-0.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Quang Ninh (Tonkín)",
+"tipo": "carbon",
+"nota": "Carbón del norte de Vietnam."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+107.1,
+21.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tavan Tolgoi (Gobi)",
+"tipo": "carbon",
+"nota": "Carbón de coque de Mongolia para la siderurgia china."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+105.5,
+43.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Anshan-Benxi",
+"tipo": "hierro",
+"nota": "Hierro de Liaoning que alimentó la siderurgia de Manchuria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+123.2,
+41.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bayan Obo",
+"tipo": "hierro",
+"nota": "Hierro y el mayor yacimiento de tierras raras del mundo."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+109.97,
+41.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Odisha y Jharkhand (Noamundi, Keonjhar)",
+"tipo": "hierro",
+"nota": "La gran región del hierro de la India."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+85.5,
+22.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bailadila",
+"tipo": "hierro",
+"nota": "Hierro de Chhattisgarh."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+81.2,
+18.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Goa",
+"tipo": "hierro",
+"nota": "Hierro exportado por Mormugao."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+74.1,
+15.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bangka-Belitung",
+"tipo": "estano",
+"nota": "Islas del estaño: Indonesia es uno de los primeros productores mundiales."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.1,
+-2.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kinta (Perak)",
+"tipo": "estano",
+"nota": "El antiguo distrito del estaño de Malasia, hoy casi agotado."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+101.1,
+4.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gejiu (Yunnan)",
+"tipo": "estano",
+"nota": "La «capital del estaño» de China."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+103.15,
+23.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Man Maw (estado Wa, Myanmar)",
+"tipo": "estano",
+"nota": "Mina de estaño del estado Wa. Myanmar produjo unas 20.000 t de estaño en 2024 y 12.000 en 2025 según el USGS."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+99.3,
+22.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Grasberg (Papúa)",
+"tipo": "otros",
+"nota": "Una de las mayores minas de cobre y oro del mundo."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+137.1,
+-4.05
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Morowali (Célebes)",
+"tipo": "otros",
+"nota": "Níquel: Indonesia produce hoy más de la mitad del níquel mundial."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+122.2,
+-2.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bauxita de Odisha (Panchpatmali)",
+"tipo": "otros",
+"nota": "Bauxita y alúmina de la India."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+82.9,
+18.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Oyu Tolgoi",
+"tipo": "otros",
+"nota": "Cobre y oro del Gobi mongol."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+106.85,
+43.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mica de Koderma",
+"tipo": "otros",
+"nota": "La India fue el primer productor de mica (el manual le atribuye el 75 %)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+85.6,
+24.5
+]
+}
+}
+]
+}

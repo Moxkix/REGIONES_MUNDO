@@ -1,0 +1,440 @@
+{
+ "titulo": "Producciones y recursos de Asia meridional y oriental",
+ "preguntas": [
+  {
+   "id": "arroz",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "arroz"
+   },
+   "enunciado": "La región produce el 87 % del arroz mundial. ¿Qué país es hoy el primer productor?",
+   "opciones": [
+    {
+     "t": "La India (26,6 % en 2024), que ha adelantado a China (25,3 %)",
+     "r": "Bangladés, Indonesia, Vietnam y Tailandia la siguen.",
+     "ok": true
+    },
+    {
+     "t": "Tailandia",
+     "r": "Es un gran exportador, pero produce el 4 %."
+    },
+    {
+     "t": "Japón",
+     "r": "Produce algo más del 1 %."
+    },
+    {
+     "t": "Indonesia",
+     "r": "Es la cuarta (6,5 %)."
+    }
+   ],
+   "explicacion": [
+    "El arrozal inundado sostiene las altísimas densidades del Asia monzónica."
+   ],
+   "manual": "Apartado 2.2"
+  },
+  {
+   "id": "trigo",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "trigo"
+   },
+   "enunciado": "China produce el 17,5 % del trigo mundial y la India el 14,2 % (2024). ¿Qué ha cambiado desde el manual?",
+   "opciones": [
+    {
+     "t": "Poco en los dos primeros puestos, pero Rusia ha desplazado a Estados Unidos y la India se acerca a China",
+     "r": "El manual daba un 18 % a China, un 12 % a la India y un 8 % a Estados Unidos (2014).",
+     "ok": true
+    },
+    {
+     "t": "La India ya es el primer productor",
+     "r": "Sigue segunda."
+    },
+    {
+     "t": "China ha dejado de producir trigo",
+     "r": "Produce 140 millones de t."
+    },
+    {
+     "t": "Pakistán es el primer productor",
+     "r": "Es el séptimo."
+    }
+   ],
+   "explicacion": [
+    "El trigo de la India y de Pakistán se cultiva en invierno, con regadío, en la llanura del Indo y del Ganges."
+   ],
+   "manual": "Apartados 2.2 y 2.3.1"
+  },
+  {
+   "id": "te",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "te"
+   },
+   "enunciado": "¿Qué países encabezan hoy la producción de té?",
+   "opciones": [
+    {
+     "t": "China (casi la mitad del total), India, Kenia, Sri Lanka y Turquía",
+     "r": "Vietnam, que el manual cita entre los cinco grandes, es hoy el sexto.",
+     "ok": true
+    },
+    {
+     "t": "India, Sri Lanka y Vietnam, por este orden",
+     "r": "China produce mucho más que la India."
+    },
+    {
+     "t": "Japón y Corea",
+     "r": "Producen muy poco."
+    },
+    {
+     "t": "Brasil y Colombia",
+     "r": "Son grandes productores de café, no de té."
+    }
+   ],
+   "explicacion": [
+    "FAOSTAT da hoy el té como hoja fresca: las toneladas no se pueden comparar con las del manual."
+   ],
+   "manual": "Apartados 2.2 y 2.3.1"
+  },
+  {
+   "id": "caucho",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "caucho"
+   },
+   "enunciado": "Según el manual, Tailandia, Indonesia, Vietnam, India y Malasia producían el 80 % del caucho natural. ¿Y hoy?",
+   "opciones": [
+    {
+     "t": "En torno al 65 %: Tailandia sigue primera (32 %), pero Malasia ha caído al 2,6 % y Costa de Marfil es ya la tercera (11 %)",
+     "r": "Es una de las plantaciones que más ha cambiado de sitio.",
+     "ok": true
+    },
+    {
+     "t": "El 100 %",
+     "r": "Costa de Marfil y otros países africanos producen ya una parte importante."
+    },
+    {
+     "t": "Malasia sigue siendo la primera",
+     "r": "Hoy es la octava."
+    },
+    {
+     "t": "Brasil, cuna del caucho, es el primero",
+     "r": "Brasil produce hoy menos del 2 %."
+    }
+   ],
+   "explicacion": [
+    "En Malasia muchas plantaciones de caucho se han sustituido por palma aceitera."
+   ],
+   "manual": "Apartado 2.2"
+  },
+  {
+   "id": "yute",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "yute"
+   },
+   "enunciado": "¿Quién produce el yute del mundo?",
+   "opciones": [
+    {
+     "t": "Bangladés (56 %) y la India (38 %): entre los dos, casi el 95 %",
+     "r": "Bangladés ha pasado a ser el primer productor.",
+     "ok": true
+    },
+    {
+     "t": "China",
+     "r": "Produce muy poco yute."
+    },
+    {
+     "t": "Egipto",
+     "r": "Egipto es productor de algodón."
+    },
+    {
+     "t": "Tailandia y Malasia",
+     "r": "Producen cantidades mínimas."
+    }
+   ],
+   "explicacion": [
+    "El manual recuerda que el yute fue durante mucho tiempo la gran exportación de Bangladés y la base de la industria de Calcuta."
+   ],
+   "manual": "Apartados 2.2 y 5.3"
+  },
+  {
+   "id": "palma",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "palma"
+   },
+   "enunciado": "Indonesia (59 %) y Malasia (23 %) producen más de cuatro quintas partes del aceite de palma del mundo (2023). ¿Qué problema plantea su expansión?",
+   "opciones": [
+    {
+     "t": "Que las plantaciones se han extendido a costa de la selva ecuatorial de Sumatra y Borneo",
+     "r": "Es una agricultura de plantación de exportación, como la que describe el manual.",
+     "ok": true
+    },
+    {
+     "t": "Que necesita climas fríos",
+     "r": "Necesita calor y lluvia todo el año."
+    },
+    {
+     "t": "Que se cultiva en desiertos irrigados",
+     "r": "Se cultiva en las tierras ecuatoriales."
+    },
+    {
+     "t": "Ninguno: ocupa tierras abandonadas",
+     "r": "Ocupa sobre todo tierras de bosque."
+    }
+   ],
+   "explicacion": [
+    "El aceite de palma es el aceite vegetal más producido del mundo."
+   ],
+   "manual": "Apartado 2.2"
+  },
+  {
+   "id": "avellana",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "avellana"
+   },
+   "enunciado": "Turquía produjo el 59 % de la avellana mundial en 2024. ¿Dónde se cultiva?",
+   "opciones": [
+    {
+     "t": "En las laderas húmedas de la costa del mar Negro, entre Ordu y Trabzon",
+     "r": "El manual dice que aporta el 70 % del mercado mundial (se refiere a la exportación).",
+     "ok": true
+    },
+    {
+     "t": "En la meseta de Anatolia",
+     "r": "La meseta es seca y fría: es tierra de cereal y ganadería."
+    },
+    {
+     "t": "En la costa mediterránea de Antalya",
+     "r": "Allí dominan los invernaderos, los cítricos y el turismo."
+    },
+    {
+     "t": "En Mesopotamia",
+     "r": "Mesopotamia es tierra de dátiles y cereales de regadío."
+    }
+   ],
+   "explicacion": [
+    "El clima húmedo de la costa del mar Negro (Cfa) también permite el té de Rize."
+   ],
+   "manual": "Apartado 2.1"
+  },
+  {
+   "id": "petroleo",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "petroleo"
+   },
+   "enunciado": "Asia suroccidental produjo el 31 % del petróleo mundial en 2024. ¿Qué puesto ocupa Arabia Saudí?",
+   "opciones": [
+    {
+     "t": "El tercero (11,2 %), por detrás de Estados Unidos (18,9 %) y Rusia (11,6 %)",
+     "r": "En 2014, según el manual, era la segunda, tras Rusia; el petróleo de esquisto ha llevado a Estados Unidos al primer puesto.",
+     "ok": true
+    },
+    {
+     "t": "El primero, con la mitad del petróleo mundial",
+     "r": "La mitad era la proporción de las reservas que da el manual para toda la región."
+    },
+    {
+     "t": "El décimo",
+     "r": "Es uno de los tres grandes."
+    },
+    {
+     "t": "No produce petróleo",
+     "r": "Es el primer exportador de crudo."
+    }
+   ],
+   "explicacion": [
+    "Los datos son de 2024: la crisis de Ormuz de 2026 ha alterado mucho la producción y la exportación del Golfo."
+   ],
+   "manual": "Apartados 4 y 4.2"
+  },
+  {
+   "id": "gas",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "gas"
+   },
+   "enunciado": "¿Qué país de Oriente Medio produce más gas natural?",
+   "opciones": [
+    {
+     "t": "Irán, tercer productor mundial (6,4 %), seguido de Catar (4,4 %), que es sobre todo un gran exportador de gas licuado",
+     "r": "El manual ya situaba a Irán y Catar a la cabeza de la región.",
+     "ok": true
+    },
+    {
+     "t": "Arabia Saudí",
+     "r": "Es el octavo productor mundial (2,9 %)."
+    },
+    {
+     "t": "Turquía",
+     "r": "Turquía importa casi todo su gas."
+    },
+    {
+     "t": "Israel",
+     "r": "Produce gas en el Mediterráneo, pero muy por detrás."
+    }
+   ],
+   "explicacion": [
+    "Irán y Catar comparten el mayor yacimiento de gas del mundo: North Field / South Pars."
+   ],
+   "manual": "Apartado 4.2"
+  },
+  {
+   "id": "carbon",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "carbon"
+   },
+   "enunciado": "China extrae más de la mitad del carbón mundial (51,8 % en 2024). ¿Qué otros países asiáticos le siguen?",
+   "opciones": [
+    {
+     "t": "La India (9,9 %) e Indonesia (9,3 %), segunda y tercera",
+     "r": "Indonesia es el primer exportador mundial de carbón térmico.",
+     "ok": true
+    },
+    {
+     "t": "Japón y Corea",
+     "r": "No tienen carbón: lo importan."
+    },
+    {
+     "t": "Arabia Saudí",
+     "r": "No produce carbón."
+    },
+    {
+     "t": "Tailandia y Malasia",
+     "r": "Producen muy poco."
+    }
+   ],
+   "explicacion": [
+    "El manual situaba a la India como tercer productor (8 %); hoy es la segunda."
+   ],
+   "manual": "Apartados 5.1 y 6.1.2"
+  },
+  {
+   "id": "estano",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "estano"
+   },
+   "enunciado": "El manual dice que el primer productor de estaño es hoy Indonesia. ¿Y en 2025?",
+   "opciones": [
+    {
+     "t": "China (24,5 %), seguida de Indonesia (21 %) y Perú; Malasia ya no llega al 2 %",
+     "r": "El estaño del Sureste asiático ha perdido peso; Myanmar, que llegó a ser un gran productor, ha recortado mucho su extracción.",
+     "ok": true
+    },
+    {
+     "t": "Malasia sigue siendo la primera",
+     "r": "Su antiguo distrito minero de Kinta está casi agotado."
+    },
+    {
+     "t": "Tailandia",
+     "r": "Hoy apenas produce."
+    },
+    {
+     "t": "Bolivia",
+     "r": "Es un productor importante, pero no el primero."
+    }
+   ],
+   "explicacion": [
+    "Datos del Servicio Geológico de Estados Unidos (USGS, Mineral Commodity Summaries 2026)."
+   ],
+   "manual": "Apartado 5.1"
+  },
+  {
+   "id": "acero",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "acero"
+   },
+   "enunciado": "La India produjo 165 millones de t de acero en 2025. ¿Qué puesto ocupa?",
+   "opciones": [
+    {
+     "t": "El segundo (8,9 %), aunque muy lejos de China (52 %)",
+     "r": "En 2014 era la cuarta, con 86 millones de t (manual).",
+     "ok": true
+    },
+    {
+     "t": "El primero",
+     "r": "China produce casi seis veces más."
+    },
+    {
+     "t": "El décimo",
+     "r": "Ha adelantado a Japón y a Estados Unidos."
+    },
+    {
+     "t": "No produce acero",
+     "r": "Tiene una gran siderurgia desde la fábrica de Tata en Jamshedpur."
+    }
+   ],
+   "explicacion": [
+    "ArcelorMittal, el grupo del indio Lakshmi Mittal, es hoy el segundo grupo siderúrgico del mundo, tras el chino Baowu."
+   ],
+   "manual": "Apartado 5.3"
+  },
+  {
+   "id": "energia-china",
+   "vista": {
+    "pestana": "energia",
+    "paisA": "CHN",
+    "paisB": "IND"
+   },
+   "enunciado": "Abrid el balance energético de China. ¿Qué fuente domina su consumo?",
+   "opciones": [
+    {
+     "t": "El carbón (53 % en 2024), aunque China es también el primer productor mundial de electricidad hidráulica (31 %), eólica y solar (42 %)",
+     "r": "China depende del exterior para el petróleo: produce menos de un tercio del que consume.",
+     "ok": true
+    },
+    {
+     "t": "El petróleo",
+     "r": "Es la segunda fuente (18,5 %)."
+    },
+    {
+     "t": "La energía nuclear",
+     "r": "Supone poco más del 2 %."
+    },
+    {
+     "t": "El gas natural",
+     "r": "Supone el 9 %."
+    }
+   ],
+   "explicacion": [
+    "Comparad con la India: también depende del carbón (57 %), y aún más del petróleo importado."
+   ],
+   "manual": "Apartado 6.1.2 (cuadro 5.3)"
+  },
+  {
+   "id": "empleo-agrario",
+   "vista": {
+    "pestana": "agrario",
+    "indicador": "empleo_agrario"
+   },
+   "enunciado": "Con el indicador de empleo agrario, comparad 2000 y 2025. ¿Qué ha ocurrido en China?",
+   "opciones": [
+    {
+     "t": "Ha bajado del 50 % al 22 %: el éxodo rural y la industrialización han vaciado el campo de trabajadores",
+     "r": "En la India la agricultura todavía emplea al 42 % de los ocupados.",
+     "ok": true
+    },
+    {
+     "t": "Ha subido",
+     "r": "Ha bajado a menos de la mitad."
+    },
+    {
+     "t": "Sigue igual que en 2000",
+     "r": "El cambio es enorme."
+    },
+    {
+     "t": "Ya es como en Japón (3 %)",
+     "r": "Todavía es mucho más alto."
+    }
+   ],
+   "explicacion": [
+    "El manual subraya que la trascendencia social del sector agrario sigue siendo mucho mayor que su peso económico: comparad con el indicador de PIB agrario."
+   ],
+   "manual": "Apartado 2"
+  }
+ ]
+}

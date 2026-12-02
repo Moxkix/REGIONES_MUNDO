@@ -14,6 +14,9 @@
    Después: python3 herramientas/ciudades_wup.py */
 (async () => {
   const PAISES = "ALB,AND,AUT,BEL,BGR,BIH,CHE,CYP,CYN,CZE,DEU,DNK,ESP,EST,FIN,FRA,GBR,GRC,HRV,HUN,IRL,ISL,ITA,LIE,LTU,LUX,LVA,MCO,MKD,MLT,MNE,NLD,NOR,POL,PRT,ROU,SMR,SRB,SVK,SVN,SWE,VAT,XKX,RUS,UKR,BLR,MDA,GEO,ARM,AZE,KAZ,TKM,UZB,KGZ,TJK,JPN,AUS".split(",");
+  // Asia meridional y oriental (capítulo 5): solo ciudades de 500.000 hab. o más, capitales y las tres mayores de cada país,
+  // agrupadas por el código de ciudad de la ONU (City_Code) porque en China hay muchos nombres repetidos.
+  const ASIA = "TUR,SYR,LBN,ISR,PSE,JOR,IRQ,IRN,SAU,KWT,BHR,QAT,ARE,OMN,YEM,AFG,PAK,IND,NPL,BTN,BGD,LKA,MDV,MMR,THA,LAO,KHM,VNM,MYS,SGP,IDN,PHL,BRN,TLS,CHN,HKG,MAC,MNG,PRK,KOR,TWN".split(",");
   const COMPARAR = "USA,CAN,JPN,CHN,IND,BRA,NGA,TUR,AUS,MEX,EGY,KOR,NZL".split(",");
   const BASE = "https://population.un.org/wup/assets/Download/";
 

@@ -19,7 +19,8 @@
     "Central America": "América Central", "Oceania": "Oceanía", "Eastern Asia": "Asia oriental", "Southern Asia": "Asia meridional",
     "South-eastern Asia": "Sudeste asiático", "Western Asia": "Asia occidental",
   };
-  const ANTIGUOS = { SUN: "URSS", YUG: "Yugoslavia", CSK: "Checoslovaquia", ETP: "Etiopía (con Eritrea)", ETH_PDR: "Etiopía (con Eritrea)", BLX: "Bélgica-Luxemburgo", SCG: "Serbia y Montenegro", SDN_ANTIGUO: "Sudán (antes de 2011)", UE27: "Unión Europea (27)", MUNDO: "Mundo", EUU: "Unión Europea", WLD: "Mundo" };
+  const ANTIGUOS = { SUN: "URSS", YUG: "Yugoslavia", CSK: "Checoslovaquia", ETP: "Etiopía (con Eritrea)", ETH_PDR: "Etiopía (con Eritrea)", BLX: "Bélgica-Luxemburgo", SCG: "Serbia y Montenegro", SDN_ANTIGUO: "Sudán (antes de 2011)", UE27: "Unión Europea (27)", MUNDO: "Mundo", EUU: "Unión Europea", WLD: "Mundo",
+    SAS: "Asia meridional (Banco Mundial)", EAS: "Asia oriental y Pacífico (Banco Mundial)", MEA: "Oriente Medio y Norte de África (Banco Mundial)" };
   const PALETA = ["#2f5d8a", "#c9973f", "#3f8f86", "#8a6aa8", "#b5533c", "#6f9a4a"];
   const f1 = (n) => RM.formato(n, 1), f0 = (n) => RM.formato(n, 0);
 
@@ -192,9 +193,14 @@
       const a = String(p.anios[p.anios.length - 1]);
       const W = p.mundo[a];
       if (m2.tipo === "cuota") {
-        const q = valorAgregado(p, a);
+        // "paises": [...] suma una lista propia (por ejemplo, un conjunto de la región); si no, el agregado de la región
+        let q;
+        if (Array.isArray(m2.paises)) {
+          const vals = m2.paises.map((id) => p.paises[id] ? p.paises[id][a] : null).filter((x) => x != null);
+          q = vals.length ? { v: d3.sum(vals), aprox: true } : null;
+        } else q = valorAgregado(p, a);
         if (!q) return "Sin datos para comprobarlo.";
-        return "Hoy (" + a + "): " + f0((q.v / W) * 100) + " % del total mundial" + (q.aprox ? " (suma de los países con más del 0,5 %)" : "") + ".";
+        return "Hoy (" + a + "): " + (m2.grupo ? RM.esc(m2.grupo) + ", " : "") + f0((q.v / W) * 100) + " % del total mundial" + (q.aprox ? " (suma de los países con más del 0,5 %)" : "") + ".";
       }
       if (m2.tipo === "posicion") {
         const q = valorAgregado(p, a);

@@ -141,8 +141,14 @@
       "capitulo": 5,
       "titulo": "Asia meridional y oriental",
       "subtitulo": "Un gran espacio en desarrollo y con países emergentes",
-      "disponible": false,
-      "motores": [],
+      "disponible": true,
+      "motores": [
+        "atlas",
+        "climas",
+        "recursos",
+        "poblacion",
+        "ciudades"
+      ],
       "color": "#e3a52a",
       "paises": [
         "TUR",
@@ -184,7 +190,9 @@
         "PRK",
         "KOR",
         "TWN",
-        "KAS"
+        "KAS",
+        "HKG",
+        "MAC"
       ]
     },
     {

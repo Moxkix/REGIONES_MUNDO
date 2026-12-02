@@ -1,0 +1,2690 @@
+{
+ "id": "asia-meridional-oriental",
+ "proyeccion": {
+  "tipo": "conica",
+  "paralelos": [
+   5,
+   40
+  ],
+  "rotar": [
+   -88,
+   0
+  ]
+ },
+ "ventana": [
+  25,
+  -11,
+  150,
+  55
+ ],
+ "vistas": [
+  {
+   "id": "toda",
+   "nombre": "Toda la región",
+   "todas": true,
+   "proyeccion": {
+    "tipo": "conica",
+    "paralelos": [
+     5,
+     40
+    ],
+    "rotar": [
+     -88,
+     0
+    ]
+   },
+   "ventana": [
+    25,
+    -11,
+    150,
+    55
+   ]
+  },
+  {
+   "id": "proximo",
+   "nombre": "Próximo y Medio Oriente",
+   "proyeccion": {
+    "tipo": "laea",
+    "rotar": [
+     -48,
+     -29
+    ]
+   },
+   "ventana": [
+    25,
+    11,
+    76,
+    43
+   ],
+   "secciones": {
+    "climas": {
+     "dominios": [
+      {
+       "id": "med",
+       "nombre": "Mediterráneo: costas de Turquía, Siria, Líbano e Israel",
+       "color": "#d9822b"
+      },
+      {
+       "id": "desierto_calido",
+       "nombre": "Desierto cálido: Arabia, Mesopotamia, el Golfo y el Sind",
+       "color": "#e3c25a"
+      },
+      {
+       "id": "desierto_frio",
+       "nombre": "Desierto y estepa de invierno frío: mesetas de Anatolia e Irán, Xinjiang y Mongolia",
+       "color": "#b8a06a"
+      },
+      {
+       "id": "montana",
+       "nombre": "Alta montaña: Himalaya, Tíbet, Zagros y Elburz",
+       "color": "#8a7d9c"
+      }
+     ],
+     "centros": {
+      "fuente": "Esquema según los apartados 1.2.1 y 1.2.3 del manual. Posiciones medias aproximadas.",
+      "leyenda": "A: anticiclón (altas presiones). B: bajas presiones o borrascas.",
+      "ventana": [
+       -12,
+       8,
+       90,
+       58
+      ],
+      "proyeccion": {
+       "tipo": "laea",
+       "rotar": [
+        -38,
+        -35
+       ]
+      },
+      "estaciones": {
+       "invierno": {
+        "nombre": "Invierno",
+        "texto": [
+         "Las altas presiones subtropicales se retiran hacia el sur y los vientos del oeste empujan borrascas por el Mediterráneo: llueve en las costas de Turquía, Siria, Líbano e Israel, y nieva en las montañas de Anatolia, los Zagros y el Elburz.",
+         "Las mesetas interiores de Anatolia e Irán, encerradas por montañas, quedan bajo la influencia del anticiclón siberiano: inviernos fríos y secos, de desierto o estepa de invierno frío."
+        ],
+        "centros": [
+         {
+          "tipo": "A",
+          "nombre": "Anticiclón siberiano",
+          "lon": 75,
+          "lat": 50
+         },
+         {
+          "tipo": "B",
+          "nombre": "Borrascas del Mediterráneo oriental",
+          "lon": 30,
+          "lat": 35
+         },
+         {
+          "tipo": "A",
+          "nombre": "Altas presiones de Arabia",
+          "lon": 47,
+          "lat": 22
+         }
+        ],
+        "flujos": [
+         {
+          "nombre": "Vientos del oeste con borrascas",
+          "coords": [
+           [
+            0,
+            40
+           ],
+           [
+            12,
+            38
+           ],
+           [
+            24,
+            36.5
+           ],
+           [
+            34,
+            35
+           ]
+          ]
+         },
+         {
+          "nombre": "Vientos fríos y secos del noreste",
+          "coords": [
+           [
+            68,
+            45
+           ],
+           [
+            60,
+            39
+           ],
+           [
+            53,
+            34
+           ]
+          ]
+         }
+        ]
+       },
+       "verano": {
+        "nombre": "Verano",
+        "texto": [
+         "Las altas presiones subtropicales se desplazan hacia el norte y cubren todo el Próximo y Medio Oriente: verano muy caluroso y seco, también en las costas mediterráneas. Riad tiene una media de casi 37 °C en julio y agosto.",
+         "Sobre el golfo Pérsico, el sur de Irán y el noroeste de la India se forma una baja térmica que atrae vientos secos del norte. La lluvia del monzón no pasa del valle del Indo, que separa los desiertos vacíos del Asia de las lluvias (manual, apartado 1.2)."
+        ],
+        "centros": [
+         {
+          "tipo": "A",
+          "nombre": "Altas presiones subtropicales",
+          "lon": 15,
+          "lat": 33
+         },
+         {
+          "tipo": "B",
+          "nombre": "Baja térmica del Golfo y del noroeste de la India",
+          "lon": 62,
+          "lat": 28
+         }
+        ],
+        "flujos": [
+         {
+          "nombre": "Vientos secos del norte sobre el Mediterráneo oriental",
+          "coords": [
+           [
+            28,
+            42
+           ],
+           [
+            31,
+            37
+           ],
+           [
+            34,
+            33
+           ]
+          ]
+         },
+         {
+          "nombre": "Vientos secos del noroeste sobre Mesopotamia y el Golfo",
+          "coords": [
+           [
+            43,
+            37
+           ],
+           [
+            47,
+            32
+           ],
+           [
+            51,
+            27
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "india",
+   "nombre": "Subcontinente indio y Sureste asiático",
+   "proyeccion": {
+    "tipo": "laea",
+    "rotar": [
+     -100,
+     -12
+    ]
+   },
+   "ventana": [
+    60,
+    -11,
+    142,
+    37
+   ],
+   "secciones": {
+    "climas": {
+     "dominios": [
+      {
+       "id": "desierto_calido",
+       "nombre": "Desierto cálido: Arabia, Mesopotamia, el Golfo y el Sind",
+       "color": "#e3c25a"
+      },
+      {
+       "id": "montana",
+       "nombre": "Alta montaña: Himalaya, Tíbet, Zagros y Elburz",
+       "color": "#8a7d9c"
+      },
+      {
+       "id": "monzon",
+       "nombre": "Tropical monzónico: Subcontinente indio e Indochina",
+       "color": "#2f8f5a"
+      },
+      {
+       "id": "ecuatorial",
+       "nombre": "Ecuatorial: Malaca, Sumatra, Borneo y Célebes",
+       "color": "#1f6f78"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "china",
+   "nombre": "China y Asia oriental",
+   "proyeccion": {
+    "tipo": "laea",
+    "rotar": [
+     -105,
+     -35
+    ]
+   },
+   "ventana": [
+    73,
+    17,
+    135,
+    54
+   ],
+   "secciones": {
+    "climas": {
+     "dominios": [
+      {
+       "id": "desierto_frio",
+       "nombre": "Desierto y estepa de invierno frío: mesetas de Anatolia e Irán, Xinjiang y Mongolia",
+       "color": "#b8a06a"
+      },
+      {
+       "id": "montana",
+       "nombre": "Alta montaña: Himalaya, Tíbet, Zagros y Elburz",
+       "color": "#8a7d9c"
+      },
+      {
+       "id": "monzon",
+       "nombre": "Tropical monzónico: Subcontinente indio e Indochina",
+       "color": "#2f8f5a"
+      },
+      {
+       "id": "chino",
+       "nombre": "Subtropical «chino»: cuenca del Yangtsé y China meridional",
+       "color": "#5aa0c8"
+      },
+      {
+       "id": "continental",
+       "nombre": "Continental de fachada oriental: China del Norte, Manchuria y Corea",
+       "color": "#3f6fae"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presentacion": {
+  "resumen": [
+   "Asia meridional y oriental ocupa la mitad del continente, desde el Mediterráneo hasta el Pacífico, y reúne a más de la mitad de la humanidad. El manual la estudia en tres conjuntos muy distintos: el Próximo y Medio Oriente árido y petrolero, el Asia monzónica del Subcontinente indio y del Sureste asiático, y China.",
+   "Las herramientas permiten cruzar el relieve, el clima del monzón, la agricultura, la densidad y la renta; comprobar con datos de hoy las cifras del manual (que son de 2014-2015); y practicar los ejercicios de la PEC con climogramas, pirámides y ciudades. Usad el selector de vista para centrar los mapas en cada uno de los tres conjuntos."
+  ],
+  "indice": [
+   "1. Unidades de relieve y dominios climáticos",
+   "2. Tradición y modernidad en un espacio rural",
+   "3. Vacíos demográficos, grandes concentraciones humanas y explosión del crecimiento urbano",
+   "4. La riqueza de petróleo en Oriente Medio y las grandes áreas petrolíferas",
+   "5. Procesos industriales y países emergentes",
+   "6. China, la gran potencia emergente, en plena transformación",
+   "Conclusión: Asia meridional y oriental, un espacio en desarrollo con fuertes desigualdades sociales y territoriales"
+  ],
+  "actualizacion": "datos/actualizacion.json"
+ },
+ "atlas": {
+  "cuestionario": "cuestionarios/atlas.json",
+  "referencia": {
+   "rios": {
+    "archivo": "capas/rios.json",
+    "objeto": "rios"
+   },
+   "lagos": {
+    "archivo": "capas/lagos.json",
+    "objeto": "lagos"
+   },
+   "puntos": "capas/puntos.json",
+   "principales": [
+    "Estambul",
+    "Teherán",
+    "Riad",
+    "Bagdad",
+    "Karachi",
+    "Lahore",
+    "Nueva Delhi",
+    "Bombay",
+    "Calcuta",
+    "Dacca",
+    "Bangkok",
+    "Yakarta",
+    "Manila",
+    "Singapur",
+    "Pekín",
+    "Shanghái",
+    "Cantón",
+    "Chongqing",
+    "Seúl"
+   ]
+  },
+  "capas": [
+   {
+    "id": "relieve",
+    "nombre": "Relieve: grandes unidades morfoestructurales",
+    "tipo": "poligonos",
+    "archivo": "capas/relieve.json",
+    "objeto": "relieve",
+    "campo": "u",
+    "etiqueta": "n",
+    "puntos": [
+     "picos",
+     "cuencas"
+    ],
+    "categorias": {
+     "alpino": {
+      "color": "#7d4a33",
+      "nombre": "Cordilleras alpinas y arcos insulares"
+     },
+     "altiplano": {
+      "color": "#b98a63",
+      "nombre": "Altiplanos y mesetas encerrados por cordilleras alpinas"
+     },
+     "paleozoico": {
+      "color": "#9aa86a",
+      "nombre": "Macizos y cordilleras paleozoicos rejuvenecidos (China y Mongolia)"
+     },
+     "zocalo": {
+      "color": "#e9a97b",
+      "nombre": "Fragmentos de zócalo precámbrico y plataformas"
+     },
+     "cuencas": {
+      "color": "#efe0a8",
+      "nombre": "Cuencas sedimentarias interiores"
+     },
+     "loess": {
+      "color": "#e3c77a",
+      "nombre": "Mesetas de loess"
+     },
+     "llanuras": {
+      "color": "#cfe0b0",
+      "nombre": "Llanuras aluviales, deltas y llanuras costeras"
+     }
+    },
+    "lineas": [
+     {
+      "nombre": "Frente del Himalaya",
+      "estilo": "falla",
+      "leyenda": "Frente del Himalaya: contacto entre las placas índica y euroasiática",
+      "nota": "La placa índica se hunde bajo la euroasiática (apartado 1.1.1).",
+      "coords": [
+       [
+        72.6,
+        33.6
+       ],
+       [
+        74.0,
+        33.0
+       ],
+       [
+        75.6,
+        32.3
+       ],
+       [
+        77.8,
+        30.5
+       ],
+       [
+        80.0,
+        28.9
+       ],
+       [
+        83.0,
+        27.6
+       ],
+       [
+        85.5,
+        27.0
+       ],
+       [
+        88.0,
+        26.8
+       ],
+       [
+        90.5,
+        26.8
+       ],
+       [
+        92.5,
+        26.9
+       ],
+       [
+        94.5,
+        27.6
+       ],
+       [
+        95.8,
+        28.2
+       ]
+      ]
+     },
+     {
+      "nombre": "Fosa de la Sonda",
+      "estilo": "fosa",
+      "leyenda": "Fosas oceánicas (subducción)",
+      "nota": "Las placas índica y australiana se hunden bajo el arco de Sumatra y Java.",
+      "coords": [
+       [
+        92.8,
+        14.0
+       ],
+       [
+        93.3,
+        10.0
+       ],
+       [
+        94.6,
+        5.5
+       ],
+       [
+        96.5,
+        2.0
+       ],
+       [
+        99.0,
+        -2.0
+       ],
+       [
+        102.0,
+        -5.5
+       ],
+       [
+        106.0,
+        -8.3
+       ],
+       [
+        110.0,
+        -9.9
+       ],
+       [
+        115.0,
+        -10.9
+       ],
+       [
+        119.0,
+        -11.2
+       ]
+      ]
+     },
+     {
+      "nombre": "Fosa de Filipinas",
+      "estilo": "fosa",
+      "leyenda": "Fosas oceánicas (subducción)",
+      "coords": [
+       [
+        126.4,
+        15.0
+       ],
+       [
+        127.0,
+        12.0
+       ],
+       [
+        126.9,
+        9.0
+       ],
+       [
+        127.0,
+        6.5
+       ],
+       [
+        127.6,
+        3.5
+       ]
+      ]
+     },
+     {
+      "nombre": "Fosa de Manila",
+      "estilo": "fosa",
+      "leyenda": "Fosas oceánicas (subducción)",
+      "coords": [
+       [
+        120.2,
+        21.5
+       ],
+       [
+        119.4,
+        19.0
+       ],
+       [
+        119.4,
+        16.5
+       ],
+       [
+        119.6,
+        14.3
+       ]
+      ]
+     }
+    ],
+    "fuente": "Regiones físicas de Natural Earth 1:10 m agrupadas según el apartado 1.1 del manual y, para China, según la figura 5.1 (Azcárate, B.; Azcárate, M. V. y Sánchez, J. (2006): Atlas Histórico y Geográfico Universitario, UNED, mapa IX.28, p. 336). Las tierras de menos de 150 m que no están en una cordillera pasan a llanuras, según la rejilla de altitudes ETOPO1 de 10' (NOAA, remuestreada por Fatiando a Terra). Frente del Himalaya y fosas: posición aproximada. La clasificación es nuestra y simplificada.",
+    "manual": "Apartado 1.1: montañas alpinas (1.1.1), fragmentos de zócalo (1.1.2) y grandes llanuras aluviales y cuencas sedimentarias (1.1.3); figura 5.1 para China."
+   },
+   {
+    "id": "altitud",
+    "nombre": "Altitud: pisos hipsométricos",
+    "tipo": "poligonos",
+    "archivo": "capas/altitud.json",
+    "objeto": "altitud",
+    "campo": "u",
+    "puntos": [
+     "picos"
+    ],
+    "categorias": {
+     "alt1": {
+      "color": "#b5d3a0",
+      "nombre": "Menos de 200 m"
+     },
+     "alt2": {
+      "color": "#e6e0a3",
+      "nombre": "200-500 m"
+     },
+     "alt3": {
+      "color": "#d8b878",
+      "nombre": "500-1.500 m"
+     },
+     "alt4": {
+      "color": "#b78553",
+      "nombre": "1.500-3.000 m"
+     },
+     "alt5": {
+      "color": "#8c5a3c",
+      "nombre": "3.000-4.500 m"
+     },
+     "alt6": {
+      "color": "#efe9e4",
+      "nombre": "Más de 4.500 m"
+     }
+    },
+    "fuente": "ETOPO1 de la NOAA remuestreado a 10' (unos 18 km) por el proyecto Fatiando a Terra (dominio público), clasificado en seis pisos. A esa resolución las cumbres quedan rebajadas: el Everest mide 8.848,86 m.",
+    "manual": "Apartado 1.1. Comparad el Himalaya y el Tíbet (más de 4.500 m) con las llanuras del Indo, del Ganges y de China oriental, y después con la capa de densidad."
+   },
+   {
+    "id": "clima",
+    "nombre": "Clima: tipos de Köppen-Geiger",
+    "tipo": "koppen",
+    "archivo": "capas/clima.json",
+    "objeto": "clima",
+    "campo": "k",
+    "fuente": "Köppen-Geiger 1986-2010 (Rubel et al., 2017), ráster de 100\" agregado a unos 25 km. En la península india, unas pocas celdas del interior clasificadas como Cs (mediterráneo) se han pasado a Cw: su aparente verano seco se debe al calendario del monzón, no a un clima mediterráneo.",
+    "manual": "Apartado 1.2: dominio desértico (1.2.1), monzón (1.2.2) y otros dominios (1.2.3); figuras 5.2 y 5.3. Comparad la mancha de climas B (secos) al oeste del Indo con los climas A y Cw del Asia monzónica."
+   },
+   {
+    "id": "agro",
+    "nombre": "Sistemas agrarios (esquema)",
+    "tipo": "poligonos",
+    "archivo": "capas/agro.json",
+    "objeto": "agro",
+    "campo": "u",
+    "categorias": {
+     "desierto": {
+      "color": "#f6efc8",
+      "nombre": "Desiertos: oasis (palmera datilera) y pastoreo nómada"
+     },
+     "estepa": {
+      "color": "#e2d08a",
+      "nombre": "Estepas y mesetas: ganadería extensiva y cereal de secano con barbecho"
+     },
+     "mediterranea": {
+      "color": "#b9c46b",
+      "nombre": "Agricultura mediterránea: cereal, olivo, vid, frutales y algodón de regadío"
+     },
+     "pontica": {
+      "color": "#7fb58f",
+      "nombre": "Costas húmedas del mar Negro y del Caspio: té, avellana y arroz"
+     },
+     "regadio": {
+      "color": "#3d8fc4",
+      "nombre": "Regadío del Indo y del Punyab: trigo, arroz y algodón"
+     },
+     "secano": {
+      "color": "#e6b35a",
+      "nombre": "Secano monzónico: mijo, sorgo, algodón, cacahuete y legumbres"
+     },
+     "arroz": {
+      "color": "#4fa79a",
+      "nombre": "Arrozal inundado del Asia monzónica (doble o triple cosecha)"
+     },
+     "plantacion": {
+      "color": "#2f7d4f",
+      "nombre": "Ecuatorial: plantaciones (caucho, palma) y arroz"
+     },
+     "trigo": {
+      "color": "#f2b32e",
+      "nombre": "China del Norte, Manchuria y norte de Corea: trigo, maíz, soja y gaoliang"
+     },
+     "montana": {
+      "color": "#b9a99a",
+      "nombre": "Alta montaña y mesetas frías: pastoreo y cultivos de altura"
+     }
+    },
+    "lineas": [
+     {
+      "nombre": "Línea Qinling-Huai He (isoyeta de unos 900 mm)",
+      "estilo": "falla",
+      "leyenda": "Línea Qinling-Huai He: China del trigo al norte, China del arroz al sur",
+      "nota": "Durante siglos la isoyeta de 900 mm separó la China del arroz de las regiones trigueras del norte (apartado 2.3.1).",
+      "coords": [
+       [
+        104.0,
+        34.0
+       ],
+       [
+        106.0,
+        33.8
+       ],
+       [
+        108.0,
+        33.8
+       ],
+       [
+        110.0,
+        33.7
+       ],
+       [
+        112.0,
+        33.5
+       ],
+       [
+        114.0,
+        33.0
+       ],
+       [
+        116.0,
+        32.8
+       ],
+       [
+        118.0,
+        33.0
+       ],
+       [
+        119.5,
+        33.4
+       ],
+       [
+        120.4,
+        33.6
+       ]
+      ],
+      "parte": "china"
+     }
+    ],
+    "fuente": "Esquema propio: cada tipo de clima de Köppen, la altitud y la posición se asignan al sistema agrario dominante que describe el apartado 2 del manual. El regadío del Indo y del Punyab y la línea Qinling-Huai He están trazados a mano. Los límites reales no coinciden exactamente: es un mapa para razonar, no un mapa de usos del suelo.",
+    "manual": "Apartados 2.1 (Asia suroccidental), 2.2 (agriculturas tradicionales y modernas del Asia monzónica) y 2.3.1 (regiones agrícolas de China: la China del arroz y la del trigo)."
+   },
+   {
+    "id": "densidad",
+    "nombre": "Densidad de población por país (2025)",
+    "tipo": "coropleta",
+    "datos": "datos/paises.json",
+    "clave": "paises",
+    "campo": "densidad",
+    "unidad": "hab./km²",
+    "decimales": 0,
+    "clases": [
+     10,
+     50,
+     150,
+     400,
+     1000
+    ],
+    "colores": [
+     "#f7efdc",
+     "#ecd3a5",
+     "#dcab6f",
+     "#c27a45",
+     "#9a4c2b",
+     "#5e2618"
+    ],
+    "lineas": [
+     {
+      "nombre": "Línea Heihe-Tengchong (Hu Huanyong, 1935)",
+      "estilo": "falla",
+      "parte": "china",
+      "leyenda": "Línea Heihe-Tengchong: China oriental poblada y China occidental casi vacía",
+      "nota": "El geógrafo Hu Huanyong la trazó en 1935; al este vive la inmensa mayoría de la población. El manual habla de una China oriental donde vive el 90 % de los chinos (apartado 3.2, figura 5.7).",
+      "coords": [
+       [
+        127.5,
+        50.25
+       ],
+       [
+        123.0,
+        46.5
+       ],
+       [
+        118.0,
+        42.2
+       ],
+       [
+        113.0,
+        38.0
+       ],
+       [
+        108.0,
+        33.6
+       ],
+       [
+        103.0,
+        29.2
+       ],
+       [
+        98.5,
+        25.0
+       ]
+      ]
+     }
+    ],
+    "fuente": "Naciones Unidas, World Population Prospects 2024 (población de 2025) y Banco Mundial (superficie de tierra). Singapur, Hong Kong y Macao superan los 7.000 hab./km²; Mongolia no llega a 3.",
+    "manual": "Apartado 3.2 y cuadro 5.1 (2014): 162 hab./km² en el conjunto de la región, 50 en el Próximo y Medio Oriente, 386 en el Subcontinente indio, 141 en el Sureste asiático y 145 en China. Activad después la capa por provincias y estados."
+   },
+   {
+    "id": "densidad_prov",
+    "nombre": "Densidad por provincia (China) y estado (India)",
+    "tipo": "coropleta",
+    "datos": "datos/estados.json",
+    "clave": "unidades",
+    "geometria": {
+     "archivo": "capas/estados.json",
+     "objeto": "estados"
+    },
+    "campo": "densidad",
+    "anio": "campo:anio",
+    "unidad": "hab./km²",
+    "decimales": 0,
+    "clases": [
+     10,
+     50,
+     150,
+     400,
+     1000
+    ],
+    "colores": [
+     "#f7efdc",
+     "#ecd3a5",
+     "#dcab6f",
+     "#c27a45",
+     "#9a4c2b",
+     "#5e2618"
+    ],
+    "lineas": [
+     {
+      "nombre": "Línea Heihe-Tengchong (Hu Huanyong, 1935)",
+      "estilo": "falla",
+      "parte": "china",
+      "leyenda": "Línea Heihe-Tengchong: China oriental poblada y China occidental casi vacía",
+      "nota": "El geógrafo Hu Huanyong la trazó en 1935; al este vive la inmensa mayoría de la población. El manual habla de una China oriental donde vive el 90 % de los chinos (apartado 3.2, figura 5.7).",
+      "coords": [
+       [
+        127.5,
+        50.25
+       ],
+       [
+        123.0,
+        46.5
+       ],
+       [
+        118.0,
+        42.2
+       ],
+       [
+        113.0,
+        38.0
+       ],
+       [
+        108.0,
+        33.6
+       ],
+       [
+        103.0,
+        29.2
+       ],
+       [
+        98.5,
+        25.0
+       ]
+      ]
+     }
+    ],
+    "fuente": "China: población a fin de 2024 (China Statistical Yearbook 2025, Oficina Nacional de Estadística). India: proyección de población de 2023 (Ministerio de Sanidad, Technical Group on Population Projections), porque no hay censo desde 2011. Superficies calculadas sobre los límites de Natural Earth (Cachemira: territorio administrado por la India).",
+    "manual": "Apartado 3.2 y figura 5.7 (Distribución de la población en China; Azcárate, B.; Azcárate, M. V. y Sánchez, J. (2006): Atlas Histórico y Geográfico Universitario, UNED, mapa IX.33, p. 341). Superponed esta capa a la de países para ver toda la región."
+   },
+   {
+    "id": "var_pob",
+    "nombre": "Variación de la población 2000-2025 (%)",
+    "tipo": "coropleta",
+    "datos": "datos/paises.json",
+    "clave": "paises",
+    "campo": "var_pob",
+    "unidad": "%",
+    "decimales": 1,
+    "clases": [
+     10,
+     25,
+     40,
+     60,
+     100
+    ],
+    "colores": [
+     "#f7fcf5",
+     "#d5efcf",
+     "#a5db9f",
+     "#64bc6e",
+     "#2b8d4a",
+     "#00592b"
+    ],
+    "fuente": "Naciones Unidas, World Population Prospects 2024. Los países del Golfo crecen sobre todo por la inmigración de trabajadores extranjeros.",
+    "manual": "Apartado 3.1 y cuadro 5.1: crecimiento natural fuerte en el Próximo Oriente y el Subcontinente, débil en China."
+   },
+   {
+    "id": "var_prov",
+    "nombre": "Variación de la población por provincia y estado (%)",
+    "tipo": "coropleta",
+    "datos": "datos/estados.json",
+    "clave": "unidades",
+    "geometria": {
+     "archivo": "capas/estados.json",
+     "objeto": "estados"
+    },
+    "campo": "var_pob",
+    "anio": "campo:anio_var",
+    "unidad": "%",
+    "decimales": 1,
+    "clases": [
+     -10,
+     0,
+     10,
+     20,
+     30
+    ],
+    "colores": [
+     "#8c510a",
+     "#d8b365",
+     "#f3e6c4",
+     "#c7e4e0",
+     "#5ab4ac",
+     "#01665e"
+    ],
+    "fuente": "China: 2010-2024 (censo de 2010 y población a fin de 2024, NBS). India: 2001-2011 (censos). Los periodos no son iguales: leed cada país por separado.",
+    "manual": "Apartados 3.1 y 3.2: el noreste chino y las provincias del interior pierden población; ganan las costeras."
+   },
+   {
+    "id": "fecundidad",
+    "nombre": "Fecundidad por país (hijos por mujer, 2024)",
+    "tipo": "coropleta",
+    "datos": "datos/paises.json",
+    "clave": "paises",
+    "campo": "fecundidad",
+    "unidad": "hijos por mujer",
+    "decimales": 2,
+    "clases": [
+     1.3,
+     1.6,
+     2.1,
+     3,
+     4
+    ],
+    "colores": [
+     "#fef0d9",
+     "#fdd49e",
+     "#fdbb84",
+     "#fc8d59",
+     "#e34a33",
+     "#b30000"
+    ],
+    "fuente": "Naciones Unidas, World Population Prospects 2024 (estimación de 2024). El nivel de reemplazo es de unos 2,1 hijos por mujer.",
+    "manual": "Apartado 3.1 y cuadro 5.1 (2014): fases de la transición demográfica en la región."
+   },
+   {
+    "id": "fecundidad_prov",
+    "nombre": "India: fecundidad por estado (hijos por mujer)",
+    "tipo": "coropleta",
+    "parte": "india",
+    "datos": "datos/estados.json",
+    "clave": "unidades",
+    "geometria": {
+     "archivo": "capas/estados.json",
+     "objeto": "estados"
+    },
+    "campo": "fecundidad",
+    "anio": "campo:anio_fec",
+    "unidad": "hijos por mujer",
+    "decimales": 2,
+    "clases": [
+     1.3,
+     1.6,
+     2.1,
+     3,
+     4
+    ],
+    "colores": [
+     "#fef0d9",
+     "#fdd49e",
+     "#fdbb84",
+     "#fc8d59",
+     "#e34a33",
+     "#b30000"
+    ],
+    "fuente": "Encuesta Nacional de Salud Familiar de la India (NFHS-5, 2019-2021).",
+    "manual": "Apartado 3.1 (figura 5.5, pirámides de la India): el sur ya está por debajo del reemplazo; el valle del Ganges (Bihar, Uttar Pradesh) va por detrás."
+   },
+   {
+    "id": "mayores65_prov",
+    "nombre": "China: población de 65 años y más por provincia (%)",
+    "tipo": "coropleta",
+    "parte": "china",
+    "datos": "datos/estados.json",
+    "clave": "unidades",
+    "geometria": {
+     "archivo": "capas/estados.json",
+     "objeto": "estados"
+    },
+    "campo": "mayores65",
+    "anio": "2024",
+    "unidad": "%",
+    "decimales": 1,
+    "clases": [
+     8,
+     12,
+     15,
+     18,
+     21
+    ],
+    "colores": [
+     "#f2f0f7",
+     "#dadaeb",
+     "#bcbddc",
+     "#9e9ac8",
+     "#756bb1",
+     "#54278f"
+    ],
+    "fuente": "Encuesta por muestreo de población de 2024 (China Statistical Yearbook 2025, tabla 2-11).",
+    "manual": "Apartado 3.1 (figuras 5.4 y 5.6): la política del hijo único y el envejecimiento de China. El noreste y las grandes ciudades son las regiones más envejecidas."
+   },
+   {
+    "id": "urbana",
+    "nombre": "Población urbana por país (%, 2025)",
+    "tipo": "coropleta",
+    "datos": "datos/paises.json",
+    "clave": "paises",
+    "campo": "urbana",
+    "unidad": "%",
+    "decimales": 1,
+    "clases": [
+     30,
+     45,
+     60,
+     75,
+     90
+    ],
+    "colores": [
+     "#f1eef6",
+     "#d0d1e6",
+     "#a6bddb",
+     "#74a9cf",
+     "#2b8cbe",
+     "#045a8d"
+    ],
+    "fuente": "Naciones Unidas, World Urbanization Prospects 2025 (definiciones nacionales de lo urbano, que varían de un país a otro).",
+    "manual": "Apartado 3.3.2: el Próximo Oriente muy urbanizado frente al Subcontinente indio, todavía rural."
+   },
+   {
+    "id": "urbano_prov",
+    "nombre": "Población urbana por provincia y estado (%)",
+    "tipo": "coropleta",
+    "datos": "datos/estados.json",
+    "clave": "unidades",
+    "geometria": {
+     "archivo": "capas/estados.json",
+     "objeto": "estados"
+    },
+    "campo": "urbano",
+    "anio": "campo:anio_urb",
+    "unidad": "%",
+    "decimales": 1,
+    "clases": [
+     30,
+     45,
+     60,
+     75,
+     90
+    ],
+    "colores": [
+     "#f1eef6",
+     "#d0d1e6",
+     "#a6bddb",
+     "#74a9cf",
+     "#2b8cbe",
+     "#045a8d"
+    ],
+    "fuente": "China: 2024 (NBS). India: censo de 2011 (Ladakh, sin dato separado).",
+    "manual": "Apartado 3.3.2."
+   },
+   {
+    "id": "pib_pc",
+    "nombre": "PIB por habitante (dólares PPA, 2024)",
+    "tipo": "coropleta",
+    "datos": "datos/paises.json",
+    "clave": "paises",
+    "campo": "pib_pc",
+    "unidad": "$ PPA",
+    "decimales": 0,
+    "clases": [
+     5000,
+     10000,
+     20000,
+     40000,
+     80000
+    ],
+    "colores": [
+     "#edf8e9",
+     "#c7e9c0",
+     "#a1d99b",
+     "#74c476",
+     "#31a354",
+     "#006d2c"
+    ],
+    "fuente": "Banco Mundial, World Development Indicators: PIB por habitante en paridad de poder adquisitivo (dólares internacionales de 2021), 2024.",
+    "manual": "Conclusión: solo Singapur y Brunéi se acercan a los países desarrollados; los Estados petroleros del Golfo tienen rentas altas sin una economía diversificada."
+   },
+   {
+    "id": "pib_prov",
+    "nombre": "Renta por provincia y estado (índice, media del país = 100)",
+    "tipo": "coropleta",
+    "datos": "datos/estados.json",
+    "clave": "unidades",
+    "geometria": {
+     "archivo": "capas/estados.json",
+     "objeto": "estados"
+    },
+    "campo": "pib_ind",
+    "anio": "campo:anio_pib",
+    "unidad": "",
+    "decimales": 0,
+    "clases": [
+     50,
+     75,
+     100,
+     150,
+     200
+    ],
+    "colores": [
+     "#edf8e9",
+     "#c7e9c0",
+     "#a1d99b",
+     "#74c476",
+     "#31a354",
+     "#006d2c"
+    ],
+    "fuente": "China: PIB regional por habitante de 2024 (NBS); media de las 31 provincias = 100. India: producto neto estatal por habitante de 2022-23 (MoSPI); media ponderada = 100. Cada país tiene su propia base: no comparéis una provincia china con un estado indio.",
+    "manual": "Conclusión (desigualdades regionales de China) y apartado 5.3 (India)."
+   },
+   {
+    "id": "industria_prov",
+    "nombre": "China: peso de la industria y la construcción en el PIB provincial (%)",
+    "tipo": "coropleta",
+    "parte": "china",
+    "datos": "datos/estados.json",
+    "clave": "unidades",
+    "geometria": {
+     "archivo": "capas/estados.json",
+     "objeto": "estados"
+    },
+    "campo": "industria",
+    "anio": "2024",
+    "unidad": "%",
+    "decimales": 1,
+    "clases": [
+     25,
+     32,
+     36,
+     40,
+     43
+    ],
+    "colores": [
+     "#feebe2",
+     "#fcc5c0",
+     "#fa9fb5",
+     "#f768a1",
+     "#c51b8a",
+     "#7a0177"
+    ],
+    "fuente": "PIB regional por sectores de 2024 (China Statistical Yearbook 2025, tabla 3-9).",
+    "manual": "Apartados 6.1.1 y 6.1.3 y cuadro 5.2. Las grandes ciudades (Pekín, Shanghái) ya son economías de servicios."
+   },
+   {
+    "id": "industria",
+    "nombre": "Regiones y centros industriales",
+    "tipo": "puntos",
+    "archivo": "capas/puntos.json",
+    "clave": "industria",
+    "campo": "tipo",
+    "categorias": {
+     "golfo": {
+      "color": "#c98a2b",
+      "nombre": "Golfo Pérsico: refino, petroquímica, gas licuado y zonas francas",
+      "parte": "proximo"
+     },
+     "oriente": {
+      "color": "#8c6239",
+      "nombre": "Turquía e Israel",
+      "parte": "proximo"
+     },
+     "india": {
+      "color": "#a3245c",
+      "nombre": "Subcontinente indio (figura 5.9)",
+      "parte": "india"
+     },
+     "sureste": {
+      "color": "#d1609a",
+      "nombre": "Sureste asiático: Singapur y los nuevos países industriales",
+      "parte": "india"
+     },
+     "china_noreste": {
+      "color": "#2f5d8a",
+      "nombre": "China: el noreste y la costa septentrional hasta Shanghái",
+      "parte": "china"
+     },
+     "china_sur": {
+      "color": "#3f8f86",
+      "nombre": "China meridional y cuenca del Yangtsé",
+      "parte": "china"
+     },
+     "china_oeste": {
+      "color": "#8a6aa8",
+      "nombre": "China occidental",
+      "parte": "china"
+     },
+     "zee": {
+      "color": "#e3a52a",
+      "nombre": "China: zonas económicas especiales y áreas abiertas",
+      "parte": "china"
+     },
+     "dragones": {
+      "color": "#6f9a4a",
+      "nombre": "Corea del Sur y Taiwán, dos de los «dragones»",
+      "parte": "china"
+     }
+    },
+    "fuente": "Elaboración propia a partir de los apartados 5 y 6 del manual y de la figura 5.9 (Regiones y centros industriales en la India). Posición aproximada.",
+    "manual": "Apartados 5.2, 5.3 (India), 5.4 (Singapur y los «pequeños dragones») y 6.1.3 (localización de la industria china)."
+   },
+   {
+    "id": "recursos",
+    "nombre": "Minería y energía",
+    "tipo": "puntos",
+    "archivo": "capas/puntos.json",
+    "clave": "recursos",
+    "campo": "tipo",
+    "categorias": {
+     "petroleo": {
+      "color": "#1d2a30",
+      "nombre": "Petróleo"
+     },
+     "gas": {
+      "color": "#2f6c8f",
+      "nombre": "Gas natural"
+     },
+     "carbon": {
+      "color": "#6b6b6b",
+      "nombre": "Carbón"
+     },
+     "hierro": {
+      "color": "#9c3a1f",
+      "nombre": "Hierro"
+     },
+     "estano": {
+      "color": "#8fb3c4",
+      "nombre": "Estaño"
+     },
+     "otros": {
+      "color": "#a3245c",
+      "nombre": "Cobre, oro, níquel, bauxita, tierras raras y mica"
+     }
+    },
+    "fuente": "Elaboración propia a partir de los apartados 4, 5.1 y 6.1.2 del manual, actualizada con los grandes yacimientos actuales (Changqing, níquel de Célebes); producción de estaño de Myanmar según el USGS (Mineral Commodity Summaries 2026). Posición aproximada.",
+    "manual": "Apartados 4.1 y 4.2 (petróleo y gas de Oriente Medio), 5.1 (Subcontinente y Sureste) y 6.1.2 (China)."
+   }
+  ]
+ },
+ "climas": {
+  "estaciones": "datos/estaciones.json",
+  "cuestionario": "cuestionarios/climas.json",
+  "dominios": [
+   {
+    "id": "med",
+    "nombre": "Mediterráneo: costas de Turquía, Siria, Líbano e Israel",
+    "color": "#d9822b"
+   },
+   {
+    "id": "desierto_calido",
+    "nombre": "Desierto cálido: Arabia, Mesopotamia, el Golfo y el Sind",
+    "color": "#e3c25a"
+   },
+   {
+    "id": "desierto_frio",
+    "nombre": "Desierto y estepa de invierno frío: mesetas de Anatolia e Irán, Xinjiang y Mongolia",
+    "color": "#b8a06a"
+   },
+   {
+    "id": "montana",
+    "nombre": "Alta montaña: Himalaya, Tíbet, Zagros y Elburz",
+    "color": "#8a7d9c"
+   },
+   {
+    "id": "monzon",
+    "nombre": "Tropical monzónico: Subcontinente indio e Indochina",
+    "color": "#2f8f5a"
+   },
+   {
+    "id": "ecuatorial",
+    "nombre": "Ecuatorial: Malaca, Sumatra, Borneo y Célebes",
+    "color": "#1f6f78"
+   },
+   {
+    "id": "chino",
+    "nombre": "Subtropical «chino»: cuenca del Yangtsé y China meridional",
+    "color": "#5aa0c8"
+   },
+   {
+    "id": "continental",
+    "nombre": "Continental de fachada oriental: China del Norte, Manchuria y Corea",
+    "color": "#3f6fae"
+   }
+  ],
+  "centros": {
+   "fuente": "Esquema según el apartado 1.2.2 y la figura 5.2 del manual (El monzón de invierno y de verano. Posición de la CIT). Posiciones medias aproximadas; el otoño se ha añadido a partir del texto del mismo apartado.",
+   "leyenda": "A: anticiclón (altas presiones). B: bajas presiones. Las flechas son los vientos dominantes.",
+   "ventana": [
+    30,
+    -35,
+    160,
+    60
+   ],
+   "proyeccion": {
+    "tipo": "laea",
+    "rotar": [
+     -95,
+     -12
+    ]
+   },
+   "estaciones": {
+    "invierno": {
+     "nombre": "Invierno",
+     "texto": [
+      "Todo el sistema de circulación se desplaza hacia el sur. Sobre el centro de Asia se instala un anticiclón térmico frío y seco (el siberiano), y en el norte de la India se forma otro cinturón de altas presiones. La corriente en chorro (jet stream) se divide en dos ramas y una de ellas pasa al sur del Himalaya.",
+      "De esas altas presiones salen hacia el ecuador vientos frescos y secos del noreste: es el monzón de invierno. En casi todo el Subcontinente indio e Indochina no llueve, y el norte de China tiene inviernos muy fríos y secos.",
+      "La convergencia intertropical (CIT) queda al sur del ecuador, sobre Java y el norte de Australia, donde es verano y llueve. Al cruzar el ecuador, el viento del noreste gira y llega a esas tierras como monzón del noroeste.",
+      "En marzo los días se alargan, pero los anticiclones se mantienen: es la estación seca y calurosa, con hasta 40-45 °C antes de las lluvias."
+     ],
+     "centros": [
+      {
+       "tipo": "A",
+       "nombre": "Anticiclón siberiano",
+       "lon": 100,
+       "lat": 50
+      },
+      {
+       "tipo": "A",
+       "nombre": "Altas presiones del norte de la India",
+       "lon": 72,
+       "lat": 30
+      },
+      {
+       "tipo": "A",
+       "nombre": "Anticiclón del Índico sur",
+       "lon": 80,
+       "lat": -28
+      },
+      {
+       "tipo": "B",
+       "nombre": "Bajas presiones de Australia",
+       "lon": 132,
+       "lat": -18
+      }
+     ],
+     "flujos": [
+      {
+       "nombre": "Monzón de invierno del noreste en la India",
+       "coords": [
+        [
+         86,
+         27
+        ],
+        [
+         82,
+         20
+        ],
+        [
+         78,
+         13
+        ],
+        [
+         75,
+         7
+        ]
+       ]
+      },
+      {
+       "nombre": "Vientos del noreste en el mar Arábigo",
+       "coords": [
+        [
+         66,
+         22
+        ],
+        [
+         62,
+         15
+        ],
+        [
+         57,
+         8
+        ],
+        [
+         52,
+         2
+        ]
+       ]
+      },
+      {
+       "nombre": "Monzón de invierno en Indochina",
+       "coords": [
+        [
+         104,
+         28
+        ],
+        [
+         106,
+         20
+        ],
+        [
+         106,
+         13
+        ],
+        [
+         104,
+         6
+        ]
+       ]
+      },
+      {
+       "nombre": "Vientos fríos del norte sobre China",
+       "coords": [
+        [
+         112,
+         45
+        ],
+        [
+         115,
+         37
+        ],
+        [
+         116,
+         30
+        ],
+        [
+         114,
+         24
+        ]
+       ]
+      },
+      {
+       "nombre": "Monzón del noroeste al sur del ecuador",
+       "coords": [
+        [
+         108,
+         4
+        ],
+        [
+         110,
+         -3
+        ],
+        [
+         118,
+         -8
+        ],
+        [
+         128,
+         -12
+        ]
+       ]
+      }
+     ],
+     "lineas": [
+      {
+       "nombre": "Convergencia intertropical (CIT), al sur del ecuador",
+       "corto": "CIT",
+       "clase": "cit",
+       "rotulo": [
+        62,
+        -11
+       ],
+       "coords": [
+        [
+         35,
+         -8
+        ],
+        [
+         50,
+         -9
+        ],
+        [
+         65,
+         -8
+        ],
+        [
+         80,
+         -6
+        ],
+        [
+         95,
+         -5
+        ],
+        [
+         105,
+         -7
+        ],
+        [
+         115,
+         -9
+        ],
+        [
+         125,
+         -11
+        ],
+        [
+         135,
+         -13
+        ],
+        [
+         150,
+         -13
+        ],
+        [
+         160,
+         -12
+        ]
+       ]
+      },
+      {
+       "nombre": "Rama sur de la corriente en chorro, al sur del Himalaya",
+       "corto": "Corriente en chorro",
+       "clase": "jet",
+       "rotulo": [
+        58,
+        31.5
+       ],
+       "coords": [
+        [
+         35,
+         30
+        ],
+        [
+         50,
+         29
+        ],
+        [
+         65,
+         28
+        ],
+        [
+         78,
+         27.5
+        ],
+        [
+         90,
+         27
+        ],
+        [
+         100,
+         28
+        ],
+        [
+         112,
+         30
+        ],
+        [
+         125,
+         32
+        ],
+        [
+         140,
+         34
+        ],
+        [
+         158,
+         35
+        ]
+       ]
+      }
+     ]
+    },
+    "verano": {
+     "nombre": "Verano",
+     "texto": [
+      "En junio se recalienta la meseta del Tíbet y la rama sur de la corriente en chorro salta al norte del Himalaya. Sobre el norte de la India, del Punyab a Bengala, se instalan bajas presiones.",
+      "La CIT y el aire ecuatorial húmedo suben bruscamente hasta latitudes muy superiores a las normales, y los alisios del hemisferio sur, al cruzar el ecuador, giran y llegan del suroeste: es el monzón de verano, cálido y cargado de humedad.",
+      "Llueve sobre todo a barlovento de las montañas: Ghats occidentales, costa de Birmania y Bengala-Assam, donde Cherrapunji recibe más de 11.000 mm al año (normales 1991-2020). A sotavento, al este de los Ghats, llueve mucho menos (efecto föhn). En China el monzón llega del sureste y las lluvias disminuyen hacia el interior (figura 5.3).",
+      "La «explosión» del monzón puede adelantarse a primeros de junio o retrasarse hasta julio. De ella depende la vida agrícola del Asia monzónica, y su irregularidad trae inundaciones o sequías."
+     ],
+     "centros": [
+      {
+       "tipo": "B",
+       "nombre": "Bajas presiones del norte de la India",
+       "lon": 75,
+       "lat": 29
+      },
+      {
+       "tipo": "A",
+       "nombre": "Anticiclón del Pacífico norte",
+       "lon": 150,
+       "lat": 32
+      },
+      {
+       "tipo": "A",
+       "nombre": "Anticiclón del Índico sur",
+       "lon": 72,
+       "lat": -28
+      },
+      {
+       "tipo": "A",
+       "nombre": "Anticiclón de Australia",
+       "lon": 135,
+       "lat": -26
+      }
+     ],
+     "flujos": [
+      {
+       "nombre": "Monzón del suroeste en el mar Arábigo",
+       "coords": [
+        [
+         52,
+         -8
+        ],
+        [
+         50,
+         2
+        ],
+        [
+         56,
+         10
+        ],
+        [
+         66,
+         14
+        ],
+        [
+         74,
+         16
+        ]
+       ]
+      },
+      {
+       "nombre": "Monzón del suroeste en el golfo de Bengala y el Ganges",
+       "coords": [
+        [
+         85,
+         -6
+        ],
+        [
+         86,
+         4
+        ],
+        [
+         88,
+         13
+        ],
+        [
+         91,
+         21
+        ],
+        [
+         89,
+         25.5
+        ],
+        [
+         84,
+         26.5
+        ]
+       ]
+      },
+      {
+       "nombre": "Monzón del suroeste en Indochina",
+       "coords": [
+        [
+         95,
+         -3
+        ],
+        [
+         94,
+         6
+        ],
+        [
+         97,
+         13
+        ],
+        [
+         101,
+         19
+        ]
+       ]
+      },
+      {
+       "nombre": "Monzón del sureste en China",
+       "coords": [
+        [
+         140,
+         22
+        ],
+        [
+         130,
+         24
+        ],
+        [
+         121,
+         27
+        ],
+        [
+         114,
+         31
+        ],
+        [
+         110,
+         36
+        ]
+       ]
+      }
+     ],
+     "lineas": [
+      {
+       "nombre": "Convergencia intertropical (CIT), desplazada muy al norte",
+       "corto": "CIT",
+       "clase": "cit",
+       "rotulo": [
+        56,
+        25
+       ],
+       "coords": [
+        [
+         35,
+         16
+        ],
+        [
+         45,
+         18
+        ],
+        [
+         55,
+         22
+        ],
+        [
+         63,
+         26
+        ],
+        [
+         70,
+         29
+        ],
+        [
+         78,
+         30
+        ],
+        [
+         86,
+         28
+        ],
+        [
+         95,
+         29
+        ],
+        [
+         105,
+         33
+        ],
+        [
+         113,
+         38
+        ],
+        [
+         120,
+         38
+        ],
+        [
+         126,
+         33
+        ],
+        [
+         132,
+         26
+        ],
+        [
+         140,
+         20
+        ],
+        [
+         150,
+         15
+        ],
+        [
+         160,
+         12
+        ]
+       ]
+      },
+      {
+       "nombre": "Rama sur de la corriente en chorro, al norte del Himalaya",
+       "corto": "Corriente en chorro",
+       "clase": "jet",
+       "rotulo": [
+        62,
+        44.5
+       ],
+       "coords": [
+        [
+         35,
+         42
+        ],
+        [
+         50,
+         42
+        ],
+        [
+         65,
+         41
+        ],
+        [
+         80,
+         41
+        ],
+        [
+         95,
+         41
+        ],
+        [
+         110,
+         43
+        ],
+        [
+         125,
+         45
+        ],
+        [
+         140,
+         46
+        ],
+        [
+         158,
+         46
+        ]
+       ]
+      }
+     ]
+    },
+    "otono": {
+     "nombre": "Otoño",
+     "texto": [
+      "Desde octubre la rama sur de la corriente en chorro vuelve al sur del Himalaya y se restablecen poco a poco los anticiclones del noroeste de la India y del centro y sur de China. El monzón del noreste vuelve a soplar.",
+      "Pero sobre el golfo de Bengala y el mar de la China meridional siguen actuando depresiones móviles, a veces tan fuertes como ciclones. Son las que dan las lluvias de otoño-invierno de la costa oriental del Decán (Madrás) y de Vietnam: por eso el climograma de Madrás tiene el máximo en octubre-noviembre."
+     ],
+     "centros": [
+      {
+       "tipo": "A",
+       "nombre": "Anticiclón siberiano",
+       "lon": 100,
+       "lat": 48
+      },
+      {
+       "tipo": "A",
+       "nombre": "Altas presiones del noroeste de la India",
+       "lon": 71,
+       "lat": 29
+      },
+      {
+       "tipo": "B",
+       "nombre": "Depresiones del golfo de Bengala",
+       "lon": 88,
+       "lat": 14
+      },
+      {
+       "tipo": "B",
+       "nombre": "Depresiones del mar de la China meridional",
+       "lon": 115,
+       "lat": 13
+      }
+     ],
+     "flujos": [
+      {
+       "nombre": "Monzón del noreste hacia la costa de Coromandel",
+       "coords": [
+        [
+         93,
+         20
+        ],
+        [
+         87,
+         16
+        ],
+        [
+         81.5,
+         12.5
+        ]
+       ]
+      },
+      {
+       "nombre": "Vientos del noreste hacia Vietnam",
+       "coords": [
+        [
+         124,
+         23
+        ],
+        [
+         116,
+         18
+        ],
+        [
+         110,
+         14.5
+        ]
+       ]
+      }
+     ],
+     "lineas": [
+      {
+       "nombre": "Convergencia intertropical (CIT), de vuelta hacia el sur",
+       "corto": "CIT",
+       "clase": "cit",
+       "rotulo": [
+        60,
+        0.5
+       ],
+       "coords": [
+        [
+         40,
+         0
+        ],
+        [
+         55,
+         2
+        ],
+        [
+         70,
+         4
+        ],
+        [
+         85,
+         6
+        ],
+        [
+         95,
+         5
+        ],
+        [
+         105,
+         3
+        ],
+        [
+         115,
+         2
+        ],
+        [
+         130,
+         0
+        ],
+        [
+         145,
+         -2
+        ],
+        [
+         160,
+         -3
+        ]
+       ]
+      },
+      {
+       "nombre": "Rama sur de la corriente en chorro, otra vez al sur del Himalaya",
+       "corto": "Corriente en chorro",
+       "clase": "jet",
+       "rotulo": [
+        58,
+        31.5
+       ],
+       "coords": [
+        [
+         35,
+         30
+        ],
+        [
+         50,
+         29
+        ],
+        [
+         65,
+         28
+        ],
+        [
+         78,
+         27.5
+        ],
+        [
+         90,
+         27
+        ],
+        [
+         100,
+         28
+        ],
+        [
+         112,
+         30
+        ],
+        [
+         125,
+         32
+        ],
+        [
+         140,
+         34
+        ],
+        [
+         158,
+         35
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "recursos": {
+  "cuestionario": "cuestionarios/recursos.json",
+  "agregado": {
+   "clave": "asia-meridional-oriental",
+   "nombre": "Asia meridional y oriental (42 países y territorios)",
+   "nombreCorto": "Asia merid. y oriental",
+   "paises": [
+    "TUR",
+    "SYR",
+    "LBN",
+    "ISR",
+    "PSE",
+    "JOR",
+    "IRQ",
+    "IRN",
+    "SAU",
+    "KWT",
+    "BHR",
+    "QAT",
+    "ARE",
+    "OMN",
+    "YEM",
+    "AFG",
+    "PAK",
+    "IND",
+    "NPL",
+    "BTN",
+    "BGD",
+    "LKA",
+    "MDV",
+    "MMR",
+    "THA",
+    "LAO",
+    "KHM",
+    "VNM",
+    "MYS",
+    "SGP",
+    "IDN",
+    "PHL",
+    "BRN",
+    "TLS",
+    "CHN",
+    "MNG",
+    "PRK",
+    "KOR",
+    "TWN",
+    "KAS",
+    "HKG",
+    "MAC"
+   ]
+  },
+  "productos": [
+   "arroz",
+   "trigo",
+   "mijo",
+   "sorgo",
+   "soja",
+   "te",
+   "caucho",
+   "yute",
+   "algodon",
+   "palma",
+   "cana",
+   "avellana",
+   "datiles",
+   "porcino",
+   "pesca",
+   "petroleo",
+   "gas",
+   "carbon",
+   "hidraulica",
+   "eolica_solar",
+   "nuclear",
+   "hierro",
+   "bauxita",
+   "estano",
+   "cobre",
+   "niquel",
+   "tierras_raras",
+   "acero",
+   "aluminio",
+   "automoviles"
+  ],
+  "manual": [
+   {
+    "producto": "arroz",
+    "tipo": "pais",
+    "pais": [
+     "IND",
+     "IDN",
+     "BGD",
+     "VNM",
+     "THA"
+    ],
+    "apartado": "2.2",
+    "texto": "Aquí se sitúan varios de los grandes productores mundiales de arroz: India (1/4 parte de la superficie agrícola útil y 150 millones de t en el 2014), Indonesia (70 millones de t), Vietnam, Bangladés, Tailandia",
+    "nota": "La caída de Indonesia se debe en gran parte a un cambio de método estadístico en 2018."
+   },
+   {
+    "producto": "arroz",
+    "tipo": "cuota",
+    "apartado": "2.2",
+    "texto": "El arroz [...] está presente en toda Asia Meridional",
+    "nota": "El manual no da la cuota; aquí se ve el peso de la región en el arroz mundial."
+   },
+   {
+    "producto": "trigo",
+    "tipo": "ranking",
+    "paises": "mundo",
+    "n": 4,
+    "apartado": "2.3.1",
+    "texto": "China es el primer productor mundial de trigo con el 18% de la cosecha mundial en 2014, seguido de la India (12%) y Estados Unidos (8%)"
+   },
+   {
+    "producto": "trigo",
+    "tipo": "pais",
+    "pais": [
+     "IND",
+     "PAK",
+     "TUR"
+    ],
+    "apartado": "2.2 y 2.1",
+    "texto": "[La India es el] 2.º productor mundial con más de 90 millones de t en el año 2015 y Pakistán [...] 8.º productor mundial; Turquía, undécimo país productor mundial de trigo en el año 2015"
+   },
+   {
+    "producto": "soja",
+    "tipo": "pais",
+    "pais": [
+     "CHN"
+    ],
+    "apartado": "2.3.1",
+    "texto": "[China] es el cuarto productor mundial de soja, con una producción de 15 millones de t en el año 2014 y, a la vez, primer importador mundial",
+    "nota": "Aquí se mide la producción; China importa más de cinco veces lo que produce (véase la presentación de la región)."
+   },
+   {
+    "producto": "te",
+    "tipo": "ranking",
+    "paises": "mundo",
+    "n": 6,
+    "apartado": "2.2 y 2.3.1",
+    "texto": "El té, con tres de los cinco grandes productores mundiales (India, Sri Lanka y Vietnam); con más de dos millones de toneladas anuales de té en el año 2015, China es la primera productora del mundo",
+    "nota": "FAOSTAT da hoy el té como hoja fresca: las toneladas no se pueden comparar con las de té elaborado."
+   },
+   {
+    "producto": "caucho",
+    "tipo": "cuota",
+    "paises": [
+     "THA",
+     "IDN",
+     "VNM",
+     "IND",
+     "MYS"
+    ],
+    "grupo": "Tailandia, Indonesia, Vietnam, India y Malasia",
+    "apartado": "2.2",
+    "texto": "Caucho natural en Tailandia, Indonesia, Vietnam, India y Malasia (80% de la producción mundial)"
+   },
+   {
+    "producto": "yute",
+    "tipo": "ranking",
+    "paises": "mundo",
+    "n": 3,
+    "apartado": "2.2",
+    "texto": "El yute en la India y Bangladés (primeros productores mundiales)"
+   },
+   {
+    "producto": "avellana",
+    "tipo": "pais",
+    "pais": [
+     "TUR"
+    ],
+    "apartado": "2.1",
+    "texto": "El cultivo de la avellana en Turquía, entre Ordu y Trabzon, [...] aporta el 70% del mercado mundial de este producto",
+    "nota": "El manual habla del mercado (la exportación); aquí se mide la producción."
+   },
+   {
+    "producto": "datiles",
+    "tipo": "ranking",
+    "paises": "mundo",
+    "n": 6,
+    "apartado": "2.1",
+    "texto": "En los oasis de los grandes desiertos y en Mesopotamia, la palmera datilera es el cultivo más característico"
+   },
+   {
+    "producto": "porcino",
+    "tipo": "pais",
+    "pais": [
+     "CHN"
+    ],
+    "apartado": "2.3.2",
+    "texto": "China cuenta con más de la mitad de la cabaña porcina mundial (casi 500 millones de cabezas en el año 2015 [...]), pero la producción de carne de cerdo apenas llega al 30%",
+    "nota": "Aquí se mide la producción de carne, no la cabaña (429,7 millones de cerdos a fin de 2025 según el NBS)."
+   },
+   {
+    "producto": "pesca",
+    "tipo": "ranking",
+    "paises": "mundo",
+    "n": 5,
+    "apartado": "2.3.2",
+    "texto": "La piscicultura [china] [...] cuya producción ha aumentado espectacularmente en los últimos años, alcanzando el primer puesto en el ranking mundial",
+    "nota": "Aquí solo está la pesca de captura; la acuicultura, en la que China produce más de la mitad del total mundial, no se incluye."
+   },
+   {
+    "producto": "petroleo",
+    "tipo": "cuota",
+    "paises": [
+     "TUR",
+     "SYR",
+     "LBN",
+     "ISR",
+     "PSE",
+     "JOR",
+     "IRQ",
+     "IRN",
+     "SAU",
+     "KWT",
+     "BHR",
+     "QAT",
+     "ARE",
+     "OMN",
+     "YEM"
+    ],
+    "grupo": "Asia suroccidental",
+    "apartado": "4",
+    "texto": "Los países de Asia Suroccidental extraen cada año entre 1.000 y 1.300 millones de t de petróleo, es decir, casi la tercera parte de la producción mundial"
+   },
+   {
+    "producto": "petroleo",
+    "tipo": "pais",
+    "pais": [
+     "SAU",
+     "IRN",
+     "IRQ",
+     "ARE",
+     "KWT"
+    ],
+    "apartado": "4.2",
+    "texto": "Arabia Saudí es el segundo productor mundial de petróleo bruto (con el 13% del total mundial, por detrás de Rusia, en el año 2014); Irak, 160 mill. de t, que representan el 3,8%; los Emiratos Árabes Unidos, con una producción de petróleo que supone el 4% del mundo",
+    "nota": "Datos de 2024, antes de la crisis de Ormuz de 2026."
+   },
+   {
+    "producto": "petroleo",
+    "tipo": "pais",
+    "pais": [
+     "CHN"
+    ],
+    "apartado": "6.1.2",
+    "texto": "[China era] en 2014 el cuarto mayor productor de petróleo del planeta"
+   },
+   {
+    "producto": "gas",
+    "tipo": "cuota",
+    "paises": [
+     "TUR",
+     "SYR",
+     "LBN",
+     "ISR",
+     "PSE",
+     "JOR",
+     "IRQ",
+     "IRN",
+     "SAU",
+     "KWT",
+     "BHR",
+     "QAT",
+     "ARE",
+     "OMN",
+     "YEM"
+    ],
+    "grupo": "Asia suroccidental",
+    "apartado": "4.2",
+    "texto": "La producción de todo el conjunto regional supone el 15% del total mundial en el año 2014"
+   },
+   {
+    "producto": "gas",
+    "tipo": "ranking",
+    "paises": [
+     "TUR",
+     "SYR",
+     "LBN",
+     "ISR",
+     "PSE",
+     "JOR",
+     "IRQ",
+     "IRN",
+     "SAU",
+     "KWT",
+     "BHR",
+     "QAT",
+     "ARE",
+     "OMN",
+     "YEM"
+    ],
+    "n": 4,
+    "apartado": "4.2",
+    "texto": "Irán, Qatar, Arabia Saudí y EAU son, por este orden, los principales productores de gas natural en el Oriente Medio"
+   },
+   {
+    "producto": "gas",
+    "tipo": "cuota",
+    "paises": [
+     "IDN",
+     "MYS",
+     "IND",
+     "BGD"
+    ],
+    "grupo": "Indonesia, Malasia, India y Bangladés",
+    "apartado": "5.1",
+    "texto": "Entre los cuatro principales productores de gas natural en Asia Meridional, Indonesia, Malasia, India y Bangladés, extraen en conjunto el 7% de la producción mundial"
+   },
+   {
+    "producto": "carbon",
+    "tipo": "pais",
+    "pais": [
+     "CHN",
+     "IND",
+     "IDN"
+    ],
+    "apartado": "5.1 y 6.1.2",
+    "texto": "La India produce el 8% del total mundial (3.º productor); [en China] la hulla es la principal fuente de energía y el país es el primer productor mundial, muy por delante de Estados Unidos"
+   },
+   {
+    "producto": "hidraulica",
+    "tipo": "pais",
+    "pais": [
+     "CHN"
+    ],
+    "apartado": "6.1.2 (cuadro 5.3)",
+    "texto": "Cuadro 5.3 (2014): electricidad hidráulica, 1.064 TWh, 1.er productor mundial (27,4 %)"
+   },
+   {
+    "producto": "hierro",
+    "tipo": "pais",
+    "pais": [
+     "CHN",
+     "IND"
+    ],
+    "apartado": "5.1 y 6.1.2",
+    "texto": "China pasó de producir 800 millones de t en 2007 al 1.500 mill. en 2014, lo que la sitúa en el primer país del mundo con el 47% de la producción mundial; la India produce 150 millones de t en 2014 (4.º productor mundial)",
+    "nota": "El USGS mide hoy el mineral utilizable; las cifras chinas de mineral bruto no son comparables."
+   },
+   {
+    "producto": "bauxita",
+    "tipo": "pais",
+    "pais": [
+     "IND",
+     "IDN",
+     "MYS"
+    ],
+    "apartado": "5.1",
+    "texto": "[La India produce] bauxita (19 millones de t y 4.º productor mundial); [destaca] la bauxita en Malasia [...] e Indonesia"
+   },
+   {
+    "producto": "estano",
+    "tipo": "cuota",
+    "paises": [
+     "IND",
+     "PAK",
+     "BGD",
+     "NPL",
+     "BTN",
+     "LKA",
+     "MMR",
+     "THA",
+     "LAO",
+     "KHM",
+     "VNM",
+     "MYS",
+     "SGP",
+     "IDN",
+     "PHL",
+     "BRN",
+     "TLS"
+    ],
+    "grupo": "Subcontinente indio y Sureste asiático",
+    "apartado": "5.1",
+    "texto": "En todo Subcontinente Indio y el Sureste Asiático [...] estaño, que representa el 26% del total mundial"
+   },
+   {
+    "producto": "estano",
+    "tipo": "ranking",
+    "paises": "mundo",
+    "n": 6,
+    "apartado": "5.1",
+    "texto": "Malasia ha sido durante años el primer productor mundial y uno de los grandes exportadores, aunque hoy el primer puesto lo ocupa Indonesia"
+   },
+   {
+    "producto": "cobre",
+    "tipo": "pais",
+    "pais": [
+     "IDN"
+    ],
+    "apartado": "5.1",
+    "texto": "Destaca el cobre en Indonesia (6.ª producción en 2014 y 7.ª reserva)"
+   },
+   {
+    "producto": "acero",
+    "tipo": "pais",
+    "pais": [
+     "IND",
+     "CHN"
+    ],
+    "apartado": "5.3",
+    "texto": "[La India alcanzó] en 2014 los 86 millones de t [de acero], siendo 4.º productor mundial"
+   },
+   {
+    "producto": "automoviles",
+    "tipo": "pais",
+    "pais": [
+     "IND",
+     "CHN",
+     "KOR"
+    ],
+    "apartado": "5.3",
+    "texto": "[India:] 3,9 millones de vehículos y 6.º productor mundial en 2014"
+   }
+  ],
+  "energia": {
+   "datos": "datos/energia.json",
+   "desde": 1990,
+   "porDefecto": "CHN",
+   "comparar": "IND",
+   "paises": [
+    "CHN",
+    "IND",
+    "IDN",
+    "SAU",
+    "IRN",
+    "IRQ",
+    "ARE",
+    "KWT",
+    "QAT",
+    "TUR",
+    "PAK",
+    "BGD",
+    "THA",
+    "VNM",
+    "MYS",
+    "PHL",
+    "KOR",
+    "TWN",
+    "SGP",
+    "JPN",
+    "USA",
+    "UE27",
+    "MUNDO"
+   ]
+  },
+  "agrario": {
+   "datos": "datos/agrario.json",
+   "comparadores": [
+    "JPN",
+    "USA",
+    "EUU",
+    "SAS",
+    "EAS",
+    "MEA",
+    "WLD"
+   ]
+  }
+ },
+ "poblacion": {
+  "cuestionario": "cuestionarios/poblacion.json",
+  "porDefecto": "CHN",
+  "comparar": "IND",
+  "transicionComparar": "IND",
+  "comparadores": [
+   "JPN",
+   "USA",
+   "ESP",
+   "ASI",
+   "EUR",
+   "AFR",
+   "MUNDO"
+  ],
+  "explorador": {
+   "x": "fecundidad",
+   "y": "esperanza_vida",
+   "anio": 2024
+  }
+ },
+ "ciudades": {
+  "cuestionario": "cuestionarios/ciudades.json",
+  "datos": "datos/ciudades.json",
+  "porDefecto": "CHN",
+  "comparar": "IND",
+  "etiquetas": 5000,
+  "trazados": [
+   {
+    "nombre": "Delta del río de las Perlas",
+    "tipo": "area",
+    "parte": "china",
+    "coords": [
+     [
+      112.8,
+      23.45
+     ],
+     [
+      113.6,
+      23.65
+     ],
+     [
+      114.55,
+      22.95
+     ],
+     [
+      114.35,
+      22.15
+     ],
+     [
+      113.55,
+      22.05
+     ],
+     [
+      112.9,
+      22.45
+     ]
+    ],
+    "rotulo": [
+     113.7,
+     23.9
+    ],
+    "nota": "Cantón, Shenzhen, Dongguan, Foshan, Hong Kong y Macao: la «fábrica del mundo» (apartado 6.1.3.2).",
+    "visible": true
+   },
+   {
+    "nombre": "Delta del Yangtsé",
+    "tipo": "area",
+    "parte": "china",
+    "coords": [
+     [
+      118.7,
+      32.15
+     ],
+     [
+      120.3,
+      32.05
+     ],
+     [
+      121.95,
+      31.5
+     ],
+     [
+      121.9,
+      30.6
+     ],
+     [
+      120.2,
+      29.9
+     ],
+     [
+      119.0,
+      31.0
+     ]
+    ],
+    "rotulo": [
+     119.9,
+     32.5
+    ],
+    "nota": "Shanghái, Suzhou, Wuxi, Nanjing, Hangzhou y Ningbo: primera región industrial de China (apartado 6.1.3.1).",
+    "visible": true
+   },
+   {
+    "nombre": "Eje del Ganges (Delhi-Calcuta)",
+    "tipo": "linea",
+    "parte": "india",
+    "coords": [
+     [
+      77.2,
+      28.6
+     ],
+     [
+      80.3,
+      26.45
+     ],
+     [
+      81.85,
+      25.45
+     ],
+     [
+      82.98,
+      25.3
+     ],
+     [
+      85.1,
+      25.6
+     ],
+     [
+      87.0,
+      24.0
+     ],
+     [
+      88.36,
+      22.57
+     ]
+    ],
+    "rotulo": [
+     82.5,
+     26.6
+    ],
+    "nota": "Las ciudades del valle del Ganges, de Delhi a Calcuta (apartado 3.3.2 y figura 5.9).",
+    "visible": false
+   },
+   {
+    "nombre": "Línea Heihe-Tengchong (Hu Huanyong, 1935)",
+    "estilo": "falla",
+    "parte": "china",
+    "leyenda": "Línea Heihe-Tengchong: China oriental poblada y China occidental casi vacía",
+    "nota": "El geógrafo Hu Huanyong la trazó en 1935; al este vive la inmensa mayoría de la población. El manual habla de una China oriental donde vive el 90 % de los chinos (apartado 3.2, figura 5.7).",
+    "coords": [
+     [
+      127.5,
+      50.25
+     ],
+     [
+      123.0,
+      46.5
+     ],
+     [
+      118.0,
+      42.2
+     ],
+     [
+      113.0,
+      38.0
+     ],
+     [
+      108.0,
+      33.6
+     ],
+     [
+      103.0,
+      29.2
+     ],
+     [
+      98.5,
+      25.0
+     ]
+    ],
+    "tipo": "linea",
+    "rotulo": [
+     110.5,
+     36.8
+    ],
+    "visible": false
+   }
+  ],
+  "urbanizacion": {
+   "agregados": [
+    "asia-meridional-oriental",
+    "EAS",
+    "SEA",
+    "SAS",
+    "WAS",
+    "WLD"
+   ],
+   "porDefecto": [
+    "CHN",
+    "IND",
+    "IDN",
+    "WLD"
+   ],
+   "comparadores": [
+    "JPN",
+    "USA",
+    "BRA",
+    "NGA",
+    "EGY"
+   ]
+  },
+  "tamano": {
+   "comparadores": [
+    "JPN",
+    "USA",
+    "BRA",
+    "NGA",
+    "EGY",
+    "WLD"
+   ]
+  }
+ }
+}

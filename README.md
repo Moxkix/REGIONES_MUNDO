@@ -33,7 +33,7 @@ comun/
 datos/
   regiones.json   catálogo de regiones (capítulo, países, estado, motores)
   koppen.json     colores y nombres de los tipos de Köppen
-  produccion/     producción mundial por país de 25 productos (compartida por todas las regiones)
+  produccion/     producción mundial por país de 49 productos (compartida por todas las regiones)
                   e indice.json con los disponibles
   poblacion/      pirámides y series demográficas de Naciones Unidas por país y agregado
   indicadores/    wpp.json (demografía) y wdi.json (economía, Banco Mundial) para el explorador
@@ -58,13 +58,14 @@ Algunos detalles opcionales:
 
 - En `datos/paises.json`, `columnas` define las columnas de la tabla de países de la presentación (por defecto, las de Europa).
 - En `datos/actualizacion.json`, cada fila puede citar una fuente (`fuente`, `url`) o varias (`fuentes: [{"titulo", "url"}]`).
-- En `datos/estaciones.json`, si alguna estación lleva `ordenEjercicio`, el ejercicio de clasificación usa solo esas, en ese orden; las demás quedan para explorar. `nota` explica cualquier particularidad de la serie (periodo distinto, estación sustituta).
+- En `datos/estaciones.json`, si alguna estación lleva `ordenEjercicio`, el ejercicio de clasificación usa solo esas, en ese orden; las demás quedan para explorar. `nota` explica cualquier particularidad de la serie (periodo distinto, estación sustituta). Con más de 30 estaciones, el mapa solo rotula las del ejercicio y las elegidas.
+- En `climas.centros`, cada estación del año (`invierno`, `verano`, `otono`...) lleva `centros`, `flujos` y, si hace falta, `lineas`: `[{ "nombre", "corto", "clase": "cit" | "jet" | "frente", "coords", "rotulo": [lon, lat] }]` para la convergencia intertropical, la corriente en chorro o el frente polar (Asia meridional y oriental, figura 5.2 del manual).
 
 Los motores leen todo de la configuración: no hay que tocar el código.
 
 ### Regiones con varias vistas
 
-Cuando una región reúne espacios separados (Japón y Australia), `config.json` puede declarar `vistas`. La cabecera muestra entonces un selector y todas las páginas reciben `&v=<id>`:
+Cuando una región reúne espacios separados (Japón y Australia) o conjuntos muy distintos (Asia meridional y oriental: Próximo y Medio Oriente, Subcontinente indio y Sureste asiático, China), `config.json` puede declarar `vistas`. La cabecera muestra entonces un selector y todas las páginas reciben `&v=<id>`:
 
 ```json
 "vistas": [
@@ -99,7 +100,7 @@ Cada afirmación del manual se comprueba automáticamente con los datos más rec
 
 | `tipo` | Qué calcula |
 |---|---|
-| `cuota` | Porcentaje del agregado regional en el total mundial |
+| `cuota` | Porcentaje del agregado regional en el total mundial; con `"paises": [...]` (y `"grupo"` como nombre), el de esa lista de países |
 | `posicion` | Puesto del agregado frente al resto de países |
 | `ranking` | Primeros productores dentro de una lista de países (o del mundo) |
 | `pais` | Puesto y cuota mundial de un país (o de varios: `"pais": ["RUS", "KAZ"]`) |

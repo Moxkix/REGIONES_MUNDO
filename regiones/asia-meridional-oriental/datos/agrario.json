@@ -1,0 +1,1017 @@
+{
+"fuente": "Banco Mundial, World Development Indicators (actualización del 11 de noviembre de 2026)",
+"indicadores": {
+"empleo_agrario": {
+"nombre": "Empleo en agricultura (% del empleo total)",
+"codigo": "SL.AGR.EMPL.ZS",
+"fuente": "Banco Mundial, WDI (estimación modelizada de la OIT)",
+"explicacion": "Peso de la agricultura en el empleo. El manual subraya que la agricultura sigue empleando a gran parte de la población activa: en 2025 todavía supera el 40 % en la India, Bangladés, Myanmar o Laos, mientras que en China ha bajado del 50 % de 2000 a algo más del 20 %.",
+"decimales": 1
+},
+"pib_agrario": {
+"nombre": "Agricultura, silvicultura y pesca, valor añadido (% del PIB)",
+"codigo": "NV.AGR.TOTL.ZS",
+"fuente": "Banco Mundial, WDI (cuentas nacionales)",
+"explicacion": "Peso del sector agrario en el PIB. Compáralo con el empleo: «la trascendencia social del sector agrario sigue siendo mucho mayor que su peso económico» (apartado 2).",
+"decimales": 1
+},
+"rendimiento_cereales": {
+"nombre": "Rendimiento de los cereales (kg por hectárea)",
+"codigo": "AG.YLD.CREL.KG",
+"fuente": "Banco Mundial, WDI (FAO)",
+"explicacion": "Kilos de cereal por hectárea. China y Vietnam superan los 6.000 kg/ha gracias al regadío y a la revolución verde; los secanos de Siria, Afganistán o Yemen se quedan muy por debajo. En los Emiratos y Omán el cultivo hidropónico y los invernaderos dan cifras desorbitadas sobre superficies diminutas.",
+"decimales": 0
+},
+"tierra_cultivable": {
+"nombre": "Tierra cultivable (hectáreas por persona)",
+"codigo": "AG.LND.ARBL.HA.PC",
+"fuente": "Banco Mundial, WDI (FAO)",
+"explicacion": "Hectáreas de tierra cultivable por habitante: el reto de «alimentar al 22 % de la población mundial con el 7 % de las tierras cultivadas» (apartado 2.3). China dispone de menos de 0,08 ha por persona, menos de la mitad de la media mundial.",
+"decimales": 2
+},
+"bosque": {
+"nombre": "Superficie forestal (% de la superficie de tierra)",
+"codigo": "AG.LND.FRST.ZS",
+"fuente": "Banco Mundial, WDI (FAO)",
+"explicacion": "Porcentaje de bosque. Camboya, Myanmar e Indonesia han perdido mucho bosque desde 1990 (plantaciones de palma y caucho, talas); China y Vietnam lo han aumentado con reforestaciones masivas.",
+"decimales": 1
+}
+},
+"paises": {
+"TUR": {
+"empleo_agrario": {
+"2000": 34.5627,
+"2025": 14.22
+},
+"pib_agrario": {
+"2000": 10.0184,
+"2025": 5.2095
+},
+"rendimiento_cereales": {
+"2000": 2370.6,
+"2024": 3428.7
+},
+"tierra_cultivable": {
+"2000": 0.3642,
+"2024": 0.2365
+},
+"bosque": {
+"2000": 26.1793,
+"2024": 29.48
+}
+},
+"SYR": {
+"empleo_agrario": {
+"2000": 32.8933,
+"2025": 16.2968
+},
+"pib_agrario": {
+"2000": 24.734,
+"2022": 42.8517
+},
+"rendimiento_cereales": {
+"2000": 1148.6,
+"2024": 1606.8
+},
+"tierra_cultivable": {
+"2000": 0.273,
+"2024": 0.1783
+},
+"bosque": {
+"2000": 2.5072,
+"2024": 2.8741
+}
+},
+"LBN": {
+"empleo_agrario": {
+"2000": 5.4318,
+"2023": 3.513
+},
+"pib_agrario": {
+"2000": 6.2375,
+"2024": 1.0451
+},
+"rendimiento_cereales": {
+"2000": 2414.9,
+"2024": 2661
+},
+"tierra_cultivable": {
+"2000": 0.0298,
+"2024": 0.019
+},
+"bosque": {
+"2000": 13.5767,
+"2024": 13.8045
+}
+},
+"ISR": {
+"empleo_agrario": {
+"2000": 1.7484,
+"2025": 0.7597
+},
+"pib_agrario": {
+"2000": 1.5395,
+"2024": 1.2851
+},
+"rendimiento_cereales": {
+"2000": 2443.3,
+"2024": 2619.4
+},
+"tierra_cultivable": {
+"2000": 0.0537,
+"2024": 0.0257
+},
+"bosque": {
+"2000": 7.0702,
+"2024": 6.8392
+}
+},
+"PSE": {
+"empleo_agrario": {
+"2000": 12.4818,
+"2022": 6.3434
+},
+"pib_agrario": {
+"2000": 9.681,
+"2024": 5.5204
+},
+"rendimiento_cereales": {
+"2000": 2184.6,
+"2023": 2464.7
+},
+"tierra_cultivable": {
+"2000": 0.0244,
+"2024": 0.0079
+},
+"bosque": {
+"2000": 1.5083,
+"2024": 1.8423
+}
+},
+"JOR": {
+"empleo_agrario": {
+"2000": 4.1471,
+"2025": 3.1157
+},
+"pib_agrario": {
+"2000": 2.0154,
+"2025": 5.5617
+},
+"rendimiento_cereales": {
+"2000": 1205.8,
+"2024": 1611.4
+},
+"tierra_cultivable": {
+"2000": 0.0353,
+"2024": 0.0174
+},
+"bosque": {
+"2000": 0.8012,
+"2024": 0.7962
+}
+},
+"IRQ": {
+"empleo_agrario": {
+"2000": 13.3974,
+"2025": 8.1687
+},
+"pib_agrario": {
+"2000": 4.6347,
+"2025": 3.4137
+},
+"rendimiento_cereales": {
+"2000": 363.2,
+"2024": 2651
+},
+"tierra_cultivable": {
+"2000": 0.1761,
+"2024": 0.1065
+},
+"bosque": {
+"2000": 1.8694,
+"2024": 1.6105
+}
+},
+"IRN": {
+"empleo_agrario": {
+"2000": 20.3242,
+"2025": 13.6239
+},
+"pib_agrario": {
+"2000": 9.0684,
+"2025": 10.5944
+},
+"rendimiento_cereales": {
+"2000": 1835.1,
+"2024": 2724.8
+},
+"tierra_cultivable": {
+"2000": 0.2247,
+"2024": 0.1714
+},
+"bosque": {
+"2000": 6.6007,
+"2024": 6.6262
+}
+},
+"SAU": {
+"empleo_agrario": {
+"2000": 6.5265,
+"2025": 2.4987
+},
+"pib_agrario": {
+"2000": 4.9009,
+"2025": 2.59
+},
+"rendimiento_cereales": {
+"2000": 3516.4,
+"2024": 5105.2
+},
+"tierra_cultivable": {
+"2000": 0.223,
+"2024": 0.1218
+},
+"bosque": {
+"2000": 1.2877,
+"2024": 1.2904
+}
+},
+"KWT": {
+"empleo_agrario": {
+"2000": 2.3661,
+"2025": 1.8913
+},
+"pib_agrario": {
+"2000": 0.3552,
+"2025": 0.5305
+},
+"rendimiento_cereales": {
+"2000": 5611.2,
+"2024": 14196
+},
+"tierra_cultivable": {
+"2000": 0.0051,
+"2024": 0.0016
+},
+"bosque": {
+"2000": 0.28,
+"2024": 0.3535
+}
+},
+"BHR": {
+"empleo_agrario": {
+"2000": 1.6395,
+"2025": 0.8344
+},
+"pib_agrario": {
+"2025": 0.2406
+},
+"tierra_cultivable": {
+"2000": 0.0032,
+"2024": 0.0013
+},
+"bosque": {
+"2000": 1.9296,
+"2024": 4.8625
+}
+},
+"QAT": {
+"empleo_agrario": {
+"2000": 2.6007,
+"2025": 1.6204
+},
+"pib_agrario": {
+"2000": 0.3728,
+"2025": 0.306
+},
+"rendimiento_cereales": {
+"2000": 4099.4,
+"2024": 14976.5
+},
+"tierra_cultivable": {
+"2000": 0.0202,
+"2024": 0.0073
+},
+"bosque": {
+"2000": 0.1206,
+"2024": 0.1218
+}
+},
+"ARE": {
+"empleo_agrario": {
+"2000": 5.7531,
+"2025": 1.4379
+},
+"pib_agrario": {
+"2000": 2.2625,
+"2024": 0.7694
+},
+"rendimiento_cereales": {
+"2000": 17504.7,
+"2024": 22474.3
+},
+"tierra_cultivable": {
+"2000": 0.0172,
+"2024": 0.0051
+},
+"bosque": {
+"2000": 4.4349,
+"2024": 4.5655
+}
+},
+"OMN": {
+"empleo_agrario": {
+"2000": 6.3931,
+"2025": 5.9478
+},
+"pib_agrario": {
+"2000": 1.9652,
+"2025": 2.8083
+},
+"rendimiento_cereales": {
+"2000": 5154.3,
+"2024": 27671.8
+},
+"tierra_cultivable": {
+"2000": 0.0136,
+"2024": 0.0177
+},
+"bosque": {
+"2000": 0.0052,
+"2024": 0.0052
+}
+},
+"YEM": {
+"empleo_agrario": {
+"2000": 54.7694,
+"2025": 31.6169
+},
+"pib_agrario": {
+"2000": 14.4669,
+"2018": 28.7451
+},
+"rendimiento_cereales": {
+"2000": 1085,
+"2024": 768.7
+},
+"tierra_cultivable": {
+"2000": 0.0787,
+"2024": 0.0281
+},
+"bosque": {
+"2000": 1.0398,
+"2024": 1.0398
+}
+},
+"AFG": {
+"empleo_agrario": {
+"2000": 63.4508,
+"2025": 51.629
+},
+"pib_agrario": {
+"2024": 34.2931
+},
+"rendimiento_cereales": {
+"2000": 806.3,
+"2024": 2358.6
+},
+"tierra_cultivable": {
+"2000": 0.3817,
+"2024": 0.1832
+},
+"bosque": {
+"2000": 1.8543,
+"2024": 1.8543
+}
+},
+"PAK": {
+"empleo_agrario": {
+"2000": 41.6742,
+"2025": 36.2295
+},
+"pib_agrario": {
+"2000": 25.3871,
+"2025": 23.0213
+},
+"rendimiento_cereales": {
+"2000": 2404.5,
+"2024": 3620.6
+},
+"tierra_cultivable": {
+"2000": 0.2004,
+"2024": 0.1221
+},
+"bosque": {
+"2000": 4.3028,
+"2024": 4.1143
+}
+},
+"IND": {
+"empleo_agrario": {
+"2000": 59.6073,
+"2025": 41.6251
+},
+"pib_agrario": {
+"2000": 21.6111,
+"2025": 16.2342
+},
+"rendimiento_cereales": {
+"2000": 2287,
+"2024": 3632.5
+},
+"tierra_cultivable": {
+"2000": 0.1526,
+"2024": 0.106
+},
+"bosque": {
+"2000": 22.7335,
+"2024": 24.436
+}
+},
+"NPL": {
+"empleo_agrario": {
+"2000": 35.3417,
+"2025": 22.912
+},
+"pib_agrario": {
+"2000": 38.2439,
+"2025": 21.5578
+},
+"rendimiento_cereales": {
+"2000": 2148.6,
+"2024": 3521
+},
+"tierra_cultivable": {
+"2000": 0.0959,
+"2024": 0.0608
+},
+"bosque": {
+"2000": 41.2663,
+"2024": 43.5973
+}
+},
+"BTN": {
+"empleo_agrario": {
+"2000": 64.2642,
+"2025": 42.37
+},
+"pib_agrario": {
+"2000": 21.6206,
+"2025": 13.6807
+},
+"rendimiento_cereales": {
+"2000": 1437.9,
+"2024": 3552.3
+},
+"tierra_cultivable": {
+"2000": 0.2584,
+"2024": 0.1263
+},
+"bosque": {
+"2000": 65.4774,
+"2024": 70.3519
+}
+},
+"BGD": {
+"empleo_agrario": {
+"2000": 67.5957,
+"2025": 44.2601
+},
+"pib_agrario": {
+"2000": 22.7181,
+"2025": 11.424
+},
+"rendimiento_cereales": {
+"2000": 3302.2,
+"2024": 5408
+},
+"tierra_cultivable": {
+"2000": 0.0621,
+"2024": 0.0454
+},
+"bosque": {
+"2000": 14.7525,
+"2024": 14.3997
+}
+},
+"LKA": {
+"empleo_agrario": {
+"2000": 37.6534,
+"2025": 25.8568
+},
+"pib_agrario": {
+"2000": 19.9273,
+"2025": 8.3625
+},
+"rendimiento_cereales": {
+"2000": 3338.2,
+"2024": 4067.5
+},
+"tierra_cultivable": {
+"2000": 0.0467,
+"2024": 0.0626
+},
+"bosque": {
+"2000": 35.5787,
+"2024": 34.3619
+}
+},
+"MDV": {
+"empleo_agrario": {
+"2000": 18.8148,
+"2025": 11.3051
+},
+"pib_agrario": {
+"2025": 4.5908
+},
+"rendimiento_cereales": {
+"2000": 1476.6,
+"2024": 2441.6
+},
+"tierra_cultivable": {
+"2000": 0.0106,
+"2024": 0.0074
+},
+"bosque": {
+"2000": 12.4,
+"2024": 12.4832
+}
+},
+"MMR": {
+"empleo_agrario": {
+"2000": 60.7271,
+"2025": 44.9546
+},
+"pib_agrario": {
+"2000": 57.2386,
+"2025": 25.3
+},
+"rendimiento_cereales": {
+"2000": 3100.4,
+"2024": 3779.1
+},
+"tierra_cultivable": {
+"2000": 0.2188,
+"2024": 0.2023
+},
+"bosque": {
+"2000": 53.3527,
+"2024": 41.9585
+}
+},
+"THA": {
+"empleo_agrario": {
+"2000": 44.4203,
+"2025": 28.5567
+},
+"pib_agrario": {
+"2000": 8.4998,
+"2025": 8.7469
+},
+"rendimiento_cereales": {
+"2000": 2680.9,
+"2024": 3084.8
+},
+"tierra_cultivable": {
+"2000": 0.2788,
+"2024": 0.2195
+},
+"bosque": {
+"2000": 39.4703,
+"2024": 38.7275
+}
+},
+"LAO": {
+"empleo_agrario": {
+"2000": 86.8502,
+"2025": 68.597
+},
+"pib_agrario": {
+"2000": 33.6303,
+"2025": 16.6176
+},
+"rendimiento_cereales": {
+"2000": 3017.7,
+"2024": 4196.4
+},
+"tierra_cultivable": {
+"2000": 0.1699,
+"2024": 0.1575
+},
+"bosque": {
+"2000": 60.8754,
+"2024": 56.6351
+}
+},
+"KHM": {
+"empleo_agrario": {
+"2000": 73.4763,
+"2025": 33.4047
+},
+"pib_agrario": {
+"2000": 35.5277,
+"2025": 16.1107
+},
+"rendimiento_cereales": {
+"2000": 2133.6,
+"2024": 3778
+},
+"tierra_cultivable": {
+"2000": 0.2969,
+"2024": 0.2336
+},
+"bosque": {
+"2000": 61.0752,
+"2024": 37.6269
+}
+},
+"VNM": {
+"empleo_agrario": {
+"2000": 64.2068,
+"2025": 25.0434
+},
+"pib_agrario": {
+"2000": 24.5346,
+"2025": 11.644
+},
+"rendimiento_cereales": {
+"2000": 4112.4,
+"2024": 6037.8
+},
+"tierra_cultivable": {
+"2000": 0.0824,
+"2024": 0.0666
+},
+"bosque": {
+"2000": 37.8837,
+"2024": 47.116
+}
+},
+"MYS": {
+"empleo_agrario": {
+"2000": 15.2692,
+"2025": 9.1823
+},
+"pib_agrario": {
+"2000": 8.599,
+"2025": 8.2159
+},
+"rendimiento_cereales": {
+"2000": 3064,
+"2024": 3543.6
+},
+"tierra_cultivable": {
+"2000": 0.0378,
+"2024": 0.0239
+},
+"bosque": {
+"2000": 59.9341,
+"2024": 57.6617
+}
+},
+"SGP": {
+"empleo_agrario": {
+"2000": 0.1769,
+"2025": 0.0954
+},
+"pib_agrario": {
+"2000": 0.0921,
+"2025": 0.0246
+},
+"tierra_cultivable": {
+"2000": 0.0002,
+"2024": 0.0001
+},
+"bosque": {
+"2000": 25.3881,
+"2024": 21.7991
+}
+},
+"IDN": {
+"empleo_agrario": {
+"2000": 45.3481,
+"2025": 27.2969
+},
+"pib_agrario": {
+"2000": 15.6787,
+"2025": 13.0995
+},
+"rendimiento_cereales": {
+"2000": 4026.4,
+"2024": 5421.4
+},
+"tierra_cultivable": {
+"2000": 0.083,
+"2024": 0.0624
+},
+"bosque": {
+"2000": 48.9788,
+"2024": 50.6697
+}
+},
+"PHL": {
+"empleo_agrario": {
+"2000": 35.7809,
+"2025": 20.4879
+},
+"pib_agrario": {
+"2000": 13.9411,
+"2025": 8.5917
+},
+"rendimiento_cereales": {
+"2000": 2580.8,
+"2024": 3833.3
+},
+"tierra_cultivable": {
+"2000": 0.0632,
+"2024": 0.0483
+},
+"bosque": {
+"2000": 24.5137,
+"2024": 24.8053
+}
+},
+"BRN": {
+"empleo_agrario": {
+"2000": 1.913,
+"2025": 1.2011
+},
+"pib_agrario": {
+"2000": 1.0688,
+"2025": 1.1814
+},
+"rendimiento_cereales": {
+"2000": 1006.5,
+"2024": 2417.5
+},
+"tierra_cultivable": {
+"2000": 0.0123,
+"2024": 0.0086
+},
+"bosque": {
+"2000": 75.3321,
+"2024": 72.1063
+}
+},
+"TLS": {
+"empleo_agrario": {
+"2000": 54.5049,
+"2025": 46.0186
+},
+"pib_agrario": {
+"2000": 28.4273,
+"2024": 20.1605
+},
+"rendimiento_cereales": {
+"2000": 1936.8,
+"2024": 2112.2
+},
+"tierra_cultivable": {
+"2000": 0.1611,
+"2024": 0.0796
+},
+"bosque": {
+"2000": 73.0713,
+"2024": 70.9603
+}
+},
+"CHN": {
+"empleo_agrario": {
+"2000": 50.0396,
+"2025": 21.6769
+},
+"pib_agrario": {
+"2000": 14.5273,
+"2025": 6.6587
+},
+"rendimiento_cereales": {
+"2000": 4752.6,
+"2024": 6494.7
+},
+"tierra_cultivable": {
+"2000": 0.0936,
+"2024": 0.077
+},
+"bosque": {
+"2000": 18.8535,
+"2024": 24.024
+}
+},
+"MNG": {
+"empleo_agrario": {
+"2000": 54.5746,
+"2025": 27.0039
+},
+"pib_agrario": {
+"2000": 27.4225,
+"2025": 8.9388
+},
+"rendimiento_cereales": {
+"2000": 770.1,
+"2024": 1250.6
+},
+"tierra_cultivable": {
+"2000": 0.4919,
+"2024": 0.3186
+},
+"bosque": {
+"2000": 9.2177,
+"2024": 9.0974
+}
+},
+"PRK": {
+"empleo_agrario": {
+"2000": 55.7609,
+"2025": 54.0793
+},
+"rendimiento_cereales": {
+"2000": 2375.4,
+"2024": 3609.8
+},
+"tierra_cultivable": {
+"2000": 0.0972,
+"2024": 0.0866
+},
+"bosque": {
+"2000": 61.917,
+"2024": 64.0858
+}
+},
+"KOR": {
+"empleo_agrario": {
+"2000": 10.4366,
+"2025": 5.1038
+},
+"pib_agrario": {
+"2000": 3.7063,
+"2025": 1.4643
+},
+"rendimiento_cereales": {
+"2000": 6379.5,
+"2024": 6544.4
+},
+"tierra_cultivable": {
+"2000": 0.0365,
+"2024": 0.0252
+},
+"bosque": {
+"2000": 67.1366,
+"2024": 64.374
+}
+},
+"JPN": {
+"empleo_agrario": {
+"2000": 5.4506,
+"2025": 2.8137
+},
+"pib_agrario": {
+"2000": 1.3872,
+"2024": 0.9583
+},
+"rendimiento_cereales": {
+"2000": 6256.6,
+"2024": 6247.7
+},
+"tierra_cultivable": {
+"2000": 0.0353,
+"2024": 0.0324
+},
+"bosque": {
+"2000": 68.2469,
+"2024": 68.3407
+}
+},
+"USA": {
+"empleo_agrario": {
+"2000": 2.3965,
+"2025": 1.5249
+},
+"pib_agrario": {
+"2000": 1.1506,
+"2021": 0.943
+},
+"rendimiento_cereales": {
+"2000": 5854.3,
+"2024": 8413.5
+},
+"tierra_cultivable": {
+"2000": 0.6219,
+"2024": 0.4457
+},
+"bosque": {
+"2000": 33.1302,
+"2024": 33.7764
+}
+},
+"EUU": {
+"empleo_agrario": {
+"2000": 7.7671,
+"2025": 3.2311
+},
+"pib_agrario": {
+"2000": 2.176,
+"2025": 1.6307
+},
+"rendimiento_cereales": {
+"2000": 4397.7485,
+"2023": 5329.184
+},
+"tierra_cultivable": {
+"2000": 0.2549,
+"2024": 0.2151
+},
+"bosque": {
+"2000": 38.068,
+"2023": 40.0585
+}
+},
+"SAS": {
+"empleo_agrario": {
+"2000": 59.8073,
+"2025": 41.5025
+},
+"pib_agrario": {
+"2000": 21.8201,
+"2025": 15.5989
+},
+"rendimiento_cereales": {
+"2000": 2388.9476,
+"2024": 3814.0621
+},
+"tierra_cultivable": {
+"2000": 0.14,
+"2024": 0.0983
+},
+"bosque": {
+"2000": 23.9035,
+"2023": 25.5885
+}
+},
+"EAS": {
+"empleo_agrario": {
+"2000": 45.0099,
+"2025": 21.6511
+},
+"pib_agrario": {
+"2000": 4.3413,
+"2025": 5.5286
+},
+"rendimiento_cereales": {
+"2000": 4002.3608,
+"2023": 5429.6744
+},
+"tierra_cultivable": {
+"2000": 0.105,
+"2024": 0.0899
+},
+"bosque": {
+"2000": 26.0484,
+"2023": 27.2572
+}
+},
+"MEA": {
+"empleo_agrario": {
+"2000": 31.4151,
+"2025": 21.7015
+},
+"pib_agrario": {
+"2000": 8.1169,
+"2025": 6.7727
+},
+"rendimiento_cereales": {
+"2000": 1943.1512,
+"2023": 3026.6013
+},
+"tierra_cultivable": {
+"2000": 0.1867,
+"2024": 0.1133
+},
+"bosque": {
+"2000": 2.1007,
+"2023": 2.2087
+}
+},
+"WLD": {
+"empleo_agrario": {
+"2000": 39.3475,
+"2025": 25.7636
+},
+"pib_agrario": {
+"2000": 3.3661,
+"2025": 4.01
+},
+"rendimiento_cereales": {
+"2000": 3061.0347,
+"2023": 4229.2831
+},
+"tierra_cultivable": {
+"2000": 0.2193,
+"2024": 0.1717
+},
+"bosque": {
+"2000": 32.376,
+"2023": 31.0952
+}
+}
+}
+}

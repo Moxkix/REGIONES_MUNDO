@@ -56,6 +56,9 @@
     puntos.append("circle").attr("class", "estacion").attr("r", 7).attr("fill", (d) => colorK(d.k.codigo))
       .on("click", (ev, d) => seleccionar(d.id));
     puntos.append("text").attr("class", "etiqueta").attr("x", 10).attr("y", 5).attr("font-size", 15).text((d) => d.nombreCorto || d.nombre);
+    // con muchas estaciones en el mapa, solo se rotulan las del ejercicio y las elegidas (el resto, al pasar el puntero y en la lista)
+    const muchas = est.length > 30;
+    const rotular = () => puntos.select("text.etiqueta").style("display", (d) => !muchas || d.ordenEjercicio != null || d.id === actual || d.id === comparada ? null : "none");
     puntos.append("title").text((d) => d.nombre + " (" + d.k.codigo + ")");
     document.getElementById("ver-koppen").addEventListener("change", (ev) => gK.style("display", ev.target.checked ? null : "none"));
 
@@ -77,6 +80,7 @@
     function pintarFicha() {
       const e = porId.get(actual), I = e.k.ind;
       puntos.select("circle").classed("activa", (d) => d.id === actual).classed("comparada", (d) => d.id === comparada);
+      rotular();
       lista.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", b.dataset.id === actual ? "true" : "false"));
       const secos = I.mesesSecos.map((i) => MES[i]);
       const estLluvia = (() => {
@@ -136,6 +140,13 @@
       function pintarCentros() {
         const S = C.centros.estaciones[temporada];
         gC.selectAll("*").remove();
+        // líneas opcionales: convergencia intertropical, corriente en chorro, frente polar ("clase": cit, jet o frente)
+        (S.lineas || []).forEach((l) => {
+          gC.append("path").attr("class", "linea-din " + (l.clase || "")).attr("d", m2.ruta({ type: "LineString", coordinates: l.coords }))
+            .append("title").text(l.nombre);
+          if (l.rotulo) gC.append("text").attr("class", "rotulo-din " + (l.clase || "")).attr("transform", "translate(" + m2.proy(l.rotulo) + ")")
+            .attr("text-anchor", "middle").text(l.corto || l.nombre);
+        });
         S.flujos.forEach((f) => gC.append("path").attr("class", "flujo").attr("d", m2.ruta({ type: "LineString", coordinates: f.coords })));
         const g = gC.selectAll("g.centro").data(S.centros).join("g").attr("class", (d) => "centro " + (d.clase || d.tipo))
           .attr("transform", (d) => "translate(" + m2.proy([d.lon, d.lat]) + ")");
@@ -145,6 +156,7 @@
         g.append("text").attr("class", "nombre").attr("text-anchor", "middle").attr("y", 34).text((d) => d.nombre);
         document.getElementById("texto-centros").innerHTML =
           "<h2>" + RM.esc(S.nombre) + "</h2>" + S.texto.map((t) => "<p>" + RM.esc(t) + "</p>").join("") +
+          ((S.lineas || []).length ? '<ul class="leyenda-din">' + S.lineas.map((l) => '<li><span class="muestra ' + RM.esc(l.clase || "") + '"></span>' + RM.esc(l.nombre) + "</li>").join("") + "</ul>" : "") +
           '<p class="nota">' + RM.esc(C.centros.leyenda || "A: anticiclón (altas presiones). B: borrasca o baja presión.") + " " + RM.esc(C.centros.fuente) + "</p>";
       }
       pintarCentros();

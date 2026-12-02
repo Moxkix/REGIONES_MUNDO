@@ -69,6 +69,18 @@
    ]
   },
   {
+   "id": "avellana",
+   "nombre": "Avellana (con cáscara)",
+   "grupo": "agricultura",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2024
+   ]
+  },
+  {
    "id": "bauxita",
    "nombre": "Bauxita",
    "grupo": "mineria",
@@ -114,9 +126,33 @@
    ]
   },
   {
+   "id": "cana",
+   "nombre": "Caña de azúcar",
+   "grupo": "agricultura",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2024
+   ]
+  },
+  {
    "id": "carbon",
    "nombre": "Carbón",
    "grupo": "energia",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2024
+   ]
+  },
+  {
+   "id": "caucho",
+   "nombre": "Caucho natural",
+   "grupo": "agricultura",
    "anios": [
     1990,
     2000,
@@ -169,6 +205,18 @@
    ]
   },
   {
+   "id": "datiles",
+   "nombre": "Dátiles",
+   "grupo": "agricultura",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2024
+   ]
+  },
+  {
    "id": "eolica_solar",
    "nombre": "Electricidad eólica y solar",
    "grupo": "energia",
@@ -177,6 +225,15 @@
     2000,
     2010,
     2020,
+    2025
+   ]
+  },
+  {
+   "id": "estano",
+   "nombre": "Estaño (producción minera)",
+   "grupo": "mineria",
+   "anios": [
+    2024,
     2025
    ]
   },
@@ -271,6 +328,18 @@
    ]
   },
   {
+   "id": "mijo",
+   "nombre": "Mijo",
+   "grupo": "agricultura",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2024
+   ]
+  },
+  {
    "id": "niquel",
    "nombre": "Níquel (minería)",
    "grupo": "mineria",
@@ -319,6 +388,18 @@
    "anios": [
     2015,
     2025
+   ]
+  },
+  {
+   "id": "palma",
+   "nombre": "Aceite de palma",
+   "grupo": "agricultura",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2023
    ]
   },
   {
@@ -382,6 +463,29 @@
    ]
   },
   {
+   "id": "sorgo",
+   "nombre": "Sorgo",
+   "grupo": "agricultura",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2024
+   ]
+  },
+  {
+   "id": "te",
+   "nombre": "Té (hojas frescas)",
+   "grupo": "agricultura",
+   "anios": [
+    2000,
+    2010,
+    2020,
+    2024
+   ]
+  },
+  {
    "id": "tierras_raras",
    "nombre": "Tierras raras",
    "grupo": "mineria",
@@ -430,6 +534,18 @@
    "anios": [
     2015,
     2025
+   ]
+  },
+  {
+   "id": "yute",
+   "nombre": "Yute",
+   "grupo": "agricultura",
+   "anios": [
+    1990,
+    2000,
+    2010,
+    2020,
+    2024
    ]
   }
  ]

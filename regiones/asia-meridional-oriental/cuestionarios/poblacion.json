@@ -1,0 +1,262 @@
+{
+ "titulo": "Población de Asia meridional y oriental",
+ "preguntas": [
+  {
+   "id": "china-piramide",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "CHN",
+    "anio": 2025
+   },
+   "enunciado": "Observad la pirámide de China en 2025. ¿Qué rasgos tiene?",
+   "opciones": [
+    {
+     "t": "Una base estrecha y cada vez más pequeña, grandes generaciones adultas de 30 a 60 años y un envejecimiento rápido: es la huella de la política del hijo único",
+     "r": "El manual explica las campañas antinatalistas y la política del hijo único de 1979.",
+     "ok": true
+    },
+    {
+     "t": "Una base ancha y una cima estrecha",
+     "r": "Es la pirámide de una población joven, no la china."
+    },
+    {
+     "t": "Una pirámide rectangular estable desde hace un siglo",
+     "r": "Ha cambiado muchísimo en pocas décadas."
+    },
+    {
+     "t": "Muchos más hombres que mujeres en todas las edades",
+     "r": "Hay un exceso de varones en las generaciones jóvenes, pero no en todas."
+    }
+   ],
+   "explicacion": [
+    "La ONU estima una fecundidad de 1,0 hijos por mujer en 2024. En 2025 nacieron 7,92 millones de niños, menos de la mitad que en 2016."
+   ],
+   "manual": "Apartado 3.1 (figura 5.6)"
+  },
+  {
+   "id": "india-china",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "IND",
+    "anio": 2025,
+    "comparar": "CHN"
+   },
+   "enunciado": "Comparad las pirámides de la India y China en 2025. ¿En qué se diferencian?",
+   "opciones": [
+    {
+     "t": "La india es todavía ancha en la base y joven, aunque los menores de 15 años ya disminuyen; la china tiene la base mucho más estrecha y más población mayor",
+     "r": "Las dos están en fases distintas de la transición demográfica.",
+     "ok": true
+    },
+    {
+     "t": "Son iguales",
+     "r": "La india es mucho más joven."
+    },
+    {
+     "t": "La china es más joven",
+     "r": "Es al revés."
+    },
+    {
+     "t": "La india tiene más ancianos",
+     "r": "Tiene un 7 % de mayores de 65 años; China, un 15 %."
+    }
+   ],
+   "explicacion": [
+    "Desde 2023 la India es el país más poblado del mundo."
+   ],
+   "manual": "Apartado 3.1 (figuras 5.5 y 5.6)"
+  },
+  {
+   "id": "india-inercia",
+   "vista": {
+    "pestana": "transicion",
+    "pais": "IND",
+    "comparar": "CHN"
+   },
+   "enunciado": "La fecundidad de la India (1,96) ya está por debajo del reemplazo. ¿Por qué sigue creciendo su población?",
+   "opciones": [
+    {
+     "t": "Por la inercia demográfica: hay muchas mujeres en edad de tener hijos, nacidas cuando la fecundidad era alta; la ONU prevé un máximo de unos 1.700 millones a comienzos de la década de 2060",
+     "r": "Una población joven sigue creciendo durante décadas aunque cada mujer tenga pocos hijos.",
+     "ok": true
+    },
+    {
+     "t": "Por la inmigración",
+     "r": "La India tiene más emigración que inmigración."
+    },
+    {
+     "t": "Porque la mortalidad está subiendo",
+     "r": "La mortalidad baja."
+    },
+    {
+     "t": "Porque la fecundidad está subiendo",
+     "r": "Baja desde hace décadas."
+    }
+   ],
+   "explicacion": [
+    "Abrid la transición demográfica de la India: la natalidad baja, pero sigue por encima de la mortalidad."
+   ],
+   "manual": "Apartado 3.1"
+  },
+  {
+   "id": "china-transicion",
+   "vista": {
+    "pestana": "transicion",
+    "pais": "CHN"
+   },
+   "enunciado": "En la transición demográfica de China, ¿qué ocurrió hacia 1959-1961?",
+   "opciones": [
+    {
+     "t": "La natalidad cayó y la mortalidad se disparó por la hambruna que siguió al Gran Salto Adelante; el crecimiento natural llegó a ser negativo",
+     "r": "El manual muestra las fuertes oscilaciones del crecimiento chino en la figura 5.4.",
+     "ok": true
+    },
+    {
+     "t": "Empezó la política del hijo único",
+     "r": "Empezó en 1979."
+    },
+    {
+     "t": "Una guerra con la India redujo la población a la mitad",
+     "r": "No hubo nada parecido."
+    },
+    {
+     "t": "La natalidad se disparó por encima del 60 ‰",
+     "r": "Ninguna población humana alcanza esa natalidad."
+    }
+   ],
+   "explicacion": [
+    "Después de la hambruna llegó un fuerte rebote de la natalidad en los años sesenta."
+   ],
+   "manual": "Apartado 3.1 (figura 5.4)"
+  },
+  {
+   "id": "china-hoy",
+   "vista": {
+    "pestana": "transicion",
+    "pais": "CHN",
+    "comparar": "IND"
+   },
+   "enunciado": "¿En qué fase de la transición está hoy China?",
+   "opciones": [
+    {
+     "t": "Ya la ha completado: la natalidad (5,6 ‰ en 2025 según la NBS) es inferior a la mortalidad (8,0 ‰) y la población disminuye desde 2022",
+     "r": "En diez años ha pasado de crecer un 0,5 % anual, como dice el manual, a perder población.",
+     "ok": true
+    },
+    {
+     "t": "En la fase de explosión demográfica",
+     "r": "Esa fase terminó hace décadas."
+    },
+    {
+     "t": "Sigue creciendo al 1,5 % anual",
+     "r": "Decrece."
+    },
+    {
+     "t": "Tiene la natalidad más alta del mundo",
+     "r": "Tiene una de las más bajas."
+    }
+   ],
+   "explicacion": [
+    "La política de tres hijos (2021) y los subsidios por hijo (2025) no han frenado la caída."
+   ],
+   "manual": "Apartado 3.1"
+  },
+  {
+   "id": "emiratos",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "ARE",
+    "anio": 2025
+   },
+   "enunciado": "Observad la pirámide de los Emiratos Árabes Unidos en 2025. ¿Por qué es tan rara?",
+   "opciones": [
+    {
+     "t": "Tiene muchos más hombres que mujeres entre los 25 y los 55 años: son trabajadores inmigrantes, sobre todo del Subcontinente indio, atraídos por la economía del petróleo",
+     "r": "Su población se ha multiplicado por más de tres desde 2000.",
+     "ok": true
+    },
+    {
+     "t": "Por una guerra reciente",
+     "r": "No ha habido guerras."
+    },
+    {
+     "t": "Por una natalidad muy alta",
+     "r": "La natalidad es baja: el ensanchamiento es de adultos, no de niños."
+    },
+    {
+     "t": "Porque mueren muchas mujeres",
+     "r": "La diferencia se debe a la inmigración masculina."
+    }
+   ],
+   "explicacion": [
+    "El manual cita los Emiratos entre los países con menos del 20 % de menores de 15 años."
+   ],
+   "manual": "Apartado 3.1"
+  },
+  {
+   "id": "explorador",
+   "vista": {
+    "pestana": "explorador",
+    "x": "fecundidad",
+    "y": "esperanza_vida",
+    "anio": 2024
+   },
+   "enunciado": "En el explorador (fecundidad frente a esperanza de vida, 2024), ¿dónde aparecen los países de la región?",
+   "opciones": [
+    {
+     "t": "Repartidos por todo el gráfico: Afganistán, Yemen y Pakistán, con fecundidad alta; Corea, Hong Kong, Macao, Taiwán, Singapur y China, con menos de 1,1 hijos por mujer y vidas muy largas",
+     "r": "La región reúne todas las fases de la transición demográfica.",
+     "ok": true
+    },
+    {
+     "t": "Todos juntos, con la misma fecundidad",
+     "r": "Van de 0,7 a casi 5 hijos por mujer."
+    },
+    {
+     "t": "Todos con más de 3 hijos por mujer",
+     "r": "La mayoría ya está por debajo de 2,1."
+    },
+    {
+     "t": "Todos con fecundidad por debajo de Europa",
+     "r": "Afganistán, Yemen o Pakistán están muy por encima."
+    }
+   ],
+   "explicacion": [
+    "Activad el rastro para ver cómo se han movido los países desde 1950."
+   ],
+   "manual": "Apartado 3.1 (cuadro 5.1)"
+  },
+  {
+   "id": "corea",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "KOR",
+    "anio": 2050
+   },
+   "enunciado": "Corea del Sur tenía en 2024 una fecundidad de 0,73 hijos por mujer, una de las más bajas del mundo. ¿Qué consecuencia tiene?",
+   "opciones": [
+    {
+     "t": "Una población que ya disminuye y un envejecimiento rapidísimo: la base de la pirámide se estrecha generación tras generación",
+     "r": "Con menos de un hijo por mujer, cada generación es casi la mitad de la de sus padres.",
+     "ok": true
+    },
+    {
+     "t": "Una explosión demográfica",
+     "r": "Es justo lo contrario."
+    },
+    {
+     "t": "Nada, porque la inmigración la compensa",
+     "r": "La inmigración en Corea es todavía pequeña."
+    },
+    {
+     "t": "Un rejuvenecimiento de la población",
+     "r": "La población envejece."
+    }
+   ],
+   "explicacion": [
+    "Comparad su pirámide de 2050 con la de 2025."
+   ],
+   "manual": "Apartado 3.1"
+  }
+ ]
+}

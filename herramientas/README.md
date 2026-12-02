@@ -89,6 +89,32 @@ python3 herramientas/koppen_region.py kgcpy/kmz_int_reshape.png k_au.geojson --b
 
 Si `k_au.geojson` está en la carpeta temporal, el script genera también las zonas agrarias. Los datos por prefectura y estado (`regiones/japon-australia/datos/estados.json`) proceden de los censos de Japón de 2000 y 2025 (Statistics Bureau) y del censo australiano de 2001 y la población estimada de 2025 (ABS); las fuentes completas están en el propio archivo.
 
+## Capas de Asia meridional y oriental
+
+`asia_capas.py` prepara las capas del capítulo 5 en una rejilla de 10' (unos 18 km) sobre la ventana 24° E-152° E, 12° S-56° N:
+
+- **Relieve (`relieve.json`):** grandes unidades morfoestructurales del apartado 1.1 del manual (cordilleras alpinas, altiplanos encerrados por ellas, fragmentos de zócalo, macizos paleozoicos de China y Mongolia, cuencas, loess y llanuras), a partir de las regiones físicas de Natural Earth 1:10 m pintadas por orden de prioridad. Las tierras de menos de 150 m que no están en una cordillera pasan a llanuras; las mesetas de Irán y del Tíbet se completan con la altitud, y los huecos toman la unidad más próxima. Las altitudes son las de ETOPO1 remuestreadas a 10' por [Fatiando a Terra](https://github.com/fatiando-data/earth-topography-10arcmin) (dominio público).
+- **Altitud (`altitud.json`):** seis pisos (menos de 200 m, 200-500, 500-1.500, 1.500-3.000, 3.000-4.500 y más de 4.500 m).
+- **Sistemas agrarios (`agro.json`):** esquema propio que asigna a cada tipo de Köppen, según la altitud y la posición, el sistema dominante del apartado 2 (desierto con oasis, estepa, agricultura mediterránea, costas húmedas del mar Negro y del Caspio, regadío del Indo, secano monzónico, arrozal, plantaciones ecuatoriales, China del trigo y alta montaña). La línea Qinling-Huai He y el regadío del Indo están trazados a mano.
+- **Provincias y estados (`estados.json`):** China e India, de Natural Earth admin-1 (10m).
+- **Puntos y líneas:** picos y volcanes, ciudades, rótulos, regiones industriales (figura 5.9 y apartados 5 y 6), recursos (apartados 4, 5.1 y 6.1.2), el frente del Himalaya, las fosas de la Sonda, Filipinas y Manila y la línea Qinling-Huai He. La línea Heihe-Tengchong (Hu Huanyong) está en `config.json`.
+
+```
+python3 herramientas/koppen_region.py kgcpy/kmz_int_reshape.png k_as.geojson --bbox 24 -12 152 56 --factor 8
+python3 herramientas/asia_capas.py ne_10m_geography_regions_polys.geojson ne_10m_admin_1_states_provinces.geojson \
+    paises_region.geojson earth-topography-10arcmin.nc k_as.geojson carpeta_temporal
+python3 herramientas/asia_capas.py --puntos carpeta_temporal      # solo puntos.json, tras corregir una nota
+```
+
+En el Köppen de la península india, las pocas celdas del interior clasificadas como Cs se pasan a Cw antes de generar las capas: su aparente verano seco se debe al calendario del monzón. Las capas que salen de la rejilla se suavizan después sin romper la topología y se vuelven a simplificar:
+
+```
+python3 herramientas/suavizar_topojson.py relieve.json relieve_suave.json 2
+mapshaper relieve_suave.json -simplify 15% keep-shapes -o format=topojson quantization=1e5 relieve.json
+```
+
+Los datos por provincia y estado (`regiones/asia-meridional-oriental/datos/estados.json`) proceden del *China Statistical Yearbook 2025* de la Oficina Nacional de Estadística de China (población a fin de 2024, población urbana, encuesta por muestreo de 2024 y PIB regional de 2024) y del censo de 2010; para la India, de los censos de 2001 y 2011, la proyección de población a 2023 del Ministerio de Sanidad, el producto neto estatal de 2022-23 (MoSPI) y la encuesta NFHS-5 (2019-2021). Las fuentes completas están en el propio archivo.
+
 ## Energía
 
 Descargad `owid-energy-data.csv` de <https://github.com/owid/energy-data> y ejecutad:
@@ -134,4 +160,4 @@ La ONU publica las ciudades solo en Excel. `wup2025/extraer.js` se pega en la co
 python3 herramientas/ciudades_wup.py
 ```
 
-Escribe `datos/ciudades/ciudades.json`, `urbanizacion.json` y `tamano.json` usando la población de `datos/poblacion/`. El guion traduce los nombres de las ciudades más citadas y da nombre a los núcleos que la ONU deja sin nombre o separa de su ciudad (por ejemplo, las dos orillas de Krasnoyarsk). Para una región nueva, añadid sus países a la lista `PAISES` de `extraer.js`.
+Escribe `datos/ciudades/ciudades.json`, `urbanizacion.json` y `tamano.json` usando la población de `datos/poblacion/`. En Asia la ONU repite muchos nombres de ciudad (hay varias Suzhou, Fuyang o Yingkou): `extraer.js` agrupa esas ciudades por su código (`City_Code`) y `ciudades_wup.py` las distingue con el diccionario `HOMONIMOS`. Para no cargar decenas de miles de ciudades chinas e indias, de los países de Asia meridional y oriental solo se guardan las de 500.000 habitantes o más, las capitales y las tres mayores de cada país. El guion traduce los nombres de las ciudades más citadas y da nombre a los núcleos que la ONU deja sin nombre o separa de su ciudad (por ejemplo, las dos orillas de Krasnoyarsk). Para una región nueva, añadid sus países a la lista `PAISES` de `extraer.js`.

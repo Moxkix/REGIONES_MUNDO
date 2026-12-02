@@ -4,7 +4,7 @@ Uso: python3 herramientas/ciudades_wup.py
 
 Lee herramientas/wup2025/*.txt (ver extraer.js) y la población total de datos/poblacion/<ID>.json
 (WPP 2024) y escribe:
-  datos/ciudades/ciudades.json      ciudades de 100 000 hab. o más, 1975-2050, con coordenadas
+  datos/ciudades/ciudades.json      ciudades de 100 000 hab. o más (500 000 en Asia meridional y oriental), 1975-2050
   datos/ciudades/urbanizacion.json  porcentaje de población urbana (definiciones nacionales), 1950-2050
   datos/ciudades/tamano.json        peso de las ciudades por tamaño en la población de cada país
 """
@@ -75,7 +75,25 @@ NOMBRES = {
     "Point Cook": "Point Cook (Melbourne oeste)", "Thuringowa Central": "Townsville", "Butler": "Butler (Perth norte)",
     "Wanneroo": "Wanneroo (Perth norte)", "North Lakes": "North Lakes (Brisbane norte)", "Redcliffe": "Redcliffe (Brisbane norte)",
     "Cleveland": "Cleveland (Brisbane este)",
+    # Asia meridional y oriental
+    "Beijing": "Pekín", "Shanghai": "Shanghái", "Guangzhou": "Cantón", "Nanjing": "Nankín", "Ürümqi": "Urumqi",
+    "Jakarta": "Yakarta", "Dhaka": "Dacca", "New Delhi": "Delhi", "Kolkata": "Calcuta", "Mumbai": "Bombay",
+    "Chennai": "Madrás (Chennai)", "Bengaluru": "Bangalore", "Seoul": "Seúl", "Krung Thep Maha Nakhon (Bangkok)": "Bangkok",
+    "Ho Chi Minh City": "Ciudad Ho Chi Minh", "Hà Nội (Hanoi)": "Hanói", "Tehrān (Tehran)": "Teherán", "Taipei": "Taipéi",
+    "Ar-Riyāḑ (Riyadh)": "Riad", "Ammān (Amman)": "Amán", "Baghdād (Baghdad)": "Bagdad", "Kābul (Kabul)": "Kabul",
+    "Yangon": "Rangún", "Nay Pyi Taw": "Naipyidó", "Singapore": "Singapur", "Dimashq (Damascus)": "Damasco",
+    "Jeddah": "Yeda", "Al Kuwayt (Kuwait City)": "Kuwait", "Şan'ā' (Sana'a)": "Saná", "Kathmandu": "Katmandú",
+    "Cebu City": "Cebú", "Aleppo": "Alepo", "P'yŏngyang (Pyongyang)": "Pionyang", "Izmir": "Esmirna", "Istanbul": "Estambul",
+    "Sri Jayawardenepura Kotte - Colombo": "Colombo", "Viangchan (Vientiane)": "Vientián", "Bayrūt (Beirut)": "Beirut",
+    "Masqąt (Muscat)": "Mascate", "Ad-Dawhah (Doha)": "Doha", "Abū Ẓabī (Abu Dhabi)": "Abu Dabi", "Dubai": "Dubái",
+    "Al-Manāmah (Manama)": "Manama", "Aden ('Adan)": "Adén", "Ulaanbaatar": "Ulán Bator", "Islāmābād": "Islamabad",
+    "Jerusalem": "Jerusalén", "Al-Quds (East Jerusalem)": "Jerusalén Este", "Makkah (Mecca)": "La Meca",
+    "Esfahan": "Isfahán", "Tamar (Hong Kong)": "Hong Kong", "Macau - Zhuhai": "Macao-Zhuhai", "Cape Town": "Cuttack",
 }
+# Ciudades con el mismo nombre en un país: se distinguen por la longitud (redondeada) del centro
+HOMONIMOS = {("CHN", "Suzhou", 117): "Suzhou (Anhui)", ("CHN", "Suzhou", 121): "Suzhou (Jiangsu)",
+             ("CHN", "Fuyang", 116): "Fuyang (Anhui)", ("CHN", "Fuyang", 120): "Fuyang (Hangzhou)",
+             ("CHN", "Yingkou", 110): "Yingkou [Hunan, según la ONU]", ("CHN", "Yingkou", 122): "Yingkou (Liaoning)"}
 
 
 def num(x):
@@ -111,7 +129,8 @@ def main():
     for c in leer("ciudades.txt"):
         iso, n, lon, lat, cap = c[:5]
         v = [num(x) for x in c[5:]]
-        ciudades.append([iso, nombre_corto(n), float(lon), float(lat), 1 if cap else 0, v])
+        nom = HOMONIMOS.get((iso, n, round(float(lon))), nombre_corto(n))
+        ciudades.append([iso, nom, float(lon), float(lat), 1 if cap else 0, v])
     ciudades.sort(key=lambda c: -(c[5][4] or 0))
     top = []
     for c in leer("top_mundo.txt"):
@@ -124,6 +143,10 @@ def main():
                 "con independencia de los límites municipales. Por eso las cifras no coinciden con las oficiales de cada ciudad: "
                 "Moscú, por ejemplo, incluye su periferia continua, y una conurbación como la del Ruhr cuenta como una sola ciudad, mientras que algunas ciudades "
                 "partidas por un río aparecen en dos núcleos. Perm (Rusia, un millón de habitantes) no figura en el archivo de la ONU. "
+                "En la llanura del Ganges y en Kerala la población rural es tan densa que la rejilla forma «ciudades» de millones de "
+                "habitantes con el nombre de una localidad pequeña (Hajipur, en Bihar, casi 10 millones): son, en realidad, campos "
+                "densísimamente poblados. En Asia meridional y oriental se incluyen las ciudades de 500.000 hab. o más en algún año, "
+                "las capitales y las tres mayores de cada país; en el resto de regiones, las de 100.000 o más. "
                 "Hasta 2025 son estimaciones; 2035 y 2050 son proyecciones. Población en miles.",
         "anios": ANIOS, "ultimoEstimado": 2025,
         "campos": ["pais", "nombre", "lon", "lat", "capital", "poblacion"],
@@ -167,6 +190,8 @@ def main():
         "agregados": {"URSS15": "Antigua URSS (15 Estados)", "UE27": "Unión Europea (27)", "EUR": "Europa", "EEU": "Europa oriental",
                       "NEU": "Europa del norte", "SEU": "Europa del sur", "WEU": "Europa occidental", "CAS": "Asia central",
                       "NAM": "América del Norte", "DEV": "Regiones desarrolladas", "WLD": "Mundo",
+                      "EAS": "Asia oriental", "SEA": "Sureste asiático", "SAS": "Asia meridional", "WAS": "Asia occidental",
+                      "LDR": "Regiones menos desarrolladas",
                       **{r["id"]: r["titulo"] for r in catalogo if r["id"] in series}},
         "series": series,
     }, open(os.path.join(SALIDA, "urbanizacion.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

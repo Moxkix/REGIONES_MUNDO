@@ -1,0 +1,341 @@
+{
+ "titulo": "Climas de Asia meridional y oriental",
+ "preguntas": [
+  {
+   "id": "antalya",
+   "parte": "proximo",
+   "enunciado": "Abrid Antalya: 1.070 mm al año, pero solo el 3 % entre junio y septiembre. ¿Qué clima es y por qué?",
+   "opciones": [
+    {
+     "t": "Mediterráneo (Csa): en verano dominan las altas presiones subtropicales, desplazadas al norte; en invierno llegan las borrascas de los vientos del oeste",
+     "r": "El manual lo sitúa en las costas de Turquía, Siria, Líbano e Israel.",
+     "ok": true
+    },
+    {
+     "t": "Monzónico, porque las lluvias se concentran en una estación",
+     "r": "En el monzón el seco es el invierno, justo al revés."
+    },
+    {
+     "t": "Desértico, porque tiene cinco meses secos",
+     "r": "Con más de 1.000 mm al año no puede ser desértico: Köppen compara la lluvia anual con la temperatura."
+    },
+    {
+     "t": "Ecuatorial",
+     "r": "La amplitud térmica es de 19 °C, imposible junto al ecuador."
+    }
+   ],
+   "explicacion": [
+    "El máximo de lluvias es en diciembre (274 mm). Comparad con Jerusalén: el mismo ritmo, pero con la mitad de lluvia."
+   ],
+   "manual": "Apartado 1.2.3"
+  },
+  {
+   "id": "riad",
+   "parte": "proximo",
+   "enunciado": "Riad recibe 100 mm al año y tiene casi 37 °C de media en julio y agosto. ¿Qué explica esta aridez?",
+   "opciones": [
+    {
+     "t": "Su situación bajo las altas presiones subtropicales, que se prolongan desde el Sáhara por Arabia y el golfo Pérsico hasta el Sind",
+     "r": "El manual lo da como causa de la enorme extensión de los desiertos cálidos de la región.",
+     "ok": true
+    },
+    {
+     "t": "La altitud",
+     "r": "Riad está a 620 m: la altitud no explica 37 °C de media."
+    },
+    {
+     "t": "Una corriente marina fría",
+     "r": "Las corrientes frías explican desiertos costeros como el de Atacama, no el de Arabia."
+    },
+    {
+     "t": "El efecto föhn de los Zagros",
+     "r": "Los Zagros están al otro lado del Golfo."
+    }
+   ],
+   "explicacion": [
+    "Es un desierto cálido (BWh). Las mesetas de Irán y Anatolia también son secas, pero con inviernos fríos."
+   ],
+   "manual": "Apartados 1.2 y 1.2.1"
+  },
+  {
+   "id": "teheran",
+   "parte": "proximo",
+   "enunciado": "Comparad Riad y Teherán. Las dos son secas; ¿en qué se diferencian?",
+   "opciones": [
+    {
+     "t": "Teherán, a 1.190 m y en una meseta encerrada por montañas, tiene 4,7 °C en enero y casi 27 °C de amplitud: es un clima seco de invierno frío",
+     "r": "El manual habla de un desierto de degradación continental en las mesetas interiores.",
+     "ok": true
+    },
+    {
+     "t": "Teherán es mucho más lluviosa, con clima mediterráneo",
+     "r": "Recibe 239 mm: sigue siendo un clima seco."
+    },
+    {
+     "t": "Riad tiene inviernos más fríos",
+     "r": "Al revés: Riad tiene 14,6 °C en enero."
+    },
+    {
+     "t": "Teherán tiene clima de tundra",
+     "r": "Su verano tiene más de 31 °C de media en julio."
+    }
+   ],
+   "explicacion": [
+    "La altitud y la continentalidad enfrían el invierno de las mesetas de Irán y Anatolia: comparad también Isfahán y Ankara."
+   ],
+   "manual": "Apartado 1.2.1"
+  },
+  {
+   "id": "bombay",
+   "parte": "india",
+   "enunciado": "Bombay recibe 2.500 mm, el 96 % entre junio y septiembre, y casi nada de diciembre a abril. ¿Qué clima es?",
+   "opciones": [
+    {
+     "t": "Tropical monzónico: el monzón del suroeste descarga a barlovento de los Ghats occidentales; en invierno soplan vientos secos del noreste",
+     "r": "Es el ritmo de dos estaciones que describe el manual: una seca en invierno y otra lluviosa en verano.",
+     "ok": true
+    },
+    {
+     "t": "Ecuatorial",
+     "r": "En el ecuatorial llueve todos los meses."
+    },
+    {
+     "t": "Mediterráneo",
+     "r": "En el mediterráneo llueve en invierno."
+    },
+    {
+     "t": "Desértico cálido",
+     "r": "Con 2.500 mm no puede serlo."
+    }
+   ],
+   "explicacion": [
+    "Abrid la dinámica atmosférica y comparad el verano con el invierno."
+   ],
+   "manual": "Apartado 1.2.2"
+  },
+  {
+   "id": "madras",
+   "parte": "india",
+   "enunciado": "Madrás, en la costa de Coromandel, tiene el máximo de lluvias en noviembre (374 mm) y solo el 32 % entre junio y septiembre. ¿Por qué es distinta de Bombay?",
+   "opciones": [
+    {
+     "t": "Está a sotavento del monzón del suroeste, que llega seco tras cruzar el Decán; su lluvia viene en otoño-invierno, con el monzón del noreste y las depresiones del golfo de Bengala",
+     "r": "El manual atribuye las lluvias de otoño-invierno de la costa oriental del Decán a las depresiones móviles, a veces ciclones, del golfo de Bengala.",
+     "ok": true
+    },
+    {
+     "t": "Porque está en el hemisferio sur",
+     "r": "Está a 13° N."
+    },
+    {
+     "t": "Porque tiene clima mediterráneo",
+     "r": "La temperatura media es de 29 °C y no hay verano seco."
+    },
+    {
+     "t": "Porque está a mucha altitud",
+     "r": "Está al nivel del mar."
+    }
+   ],
+   "explicacion": [
+    "Abrid la dinámica atmosférica y elegid el otoño."
+   ],
+   "manual": "Apartado 1.2.2 y figura 5.2"
+  },
+  {
+   "id": "cherrapunji",
+   "parte": "india",
+   "enunciado": "Cherrapunji recibe 11.176 mm al año (normales 1991-2020). ¿Por qué llueve tanto?",
+   "opciones": [
+    {
+     "t": "Está en la meseta de Shillong, frente al golfo de Bengala: el monzón cargado de humedad choca con el relieve y descarga lluvias orográficas",
+     "r": "El manual explica que en Bengala-Assam, por efecto del relieve, se superan los 10.000 mm.",
+     "ok": true
+    },
+    {
+     "t": "Porque está en el ecuador",
+     "r": "Está a 25° N."
+    },
+    {
+     "t": "Porque llueve igual todos los meses",
+     "r": "El 73 % cae entre junio y septiembre; diciembre y enero son casi secos."
+    },
+    {
+     "t": "Por la influencia del mar Mediterráneo",
+     "r": "Está a miles de kilómetros."
+    }
+   ],
+   "explicacion": [
+    "El manual le atribuye 14.000 mm y la llama «polo lluvioso de la Tierra»; la media actual es menor, pero sigue entre los lugares más lluviosos del planeta."
+   ],
+   "manual": "Apartado 1.2.2"
+  },
+  {
+   "id": "delhi-jaisalmer",
+   "parte": "india",
+   "enunciado": "Comparad Nueva Delhi (759 mm) y Jaisalmer (237 mm). ¿Qué muestra el contraste?",
+   "opciones": [
+    {
+     "t": "Que el monzón se debilita hacia el noroeste: la lluvia disminuye a lo largo del valle del Ganges y en el desierto del Thar apenas llega",
+     "r": "El manual dice que las lluvias del monzón van disminuyendo gradualmente conforme avanzan hacia el noroeste.",
+     "ok": true
+    },
+    {
+     "t": "Que Jaisalmer tiene un clima de montaña",
+     "r": "Está a 258 m."
+    },
+    {
+     "t": "Que las dos tienen el máximo en invierno",
+     "r": "Las dos tienen el máximo en julio-agosto."
+    },
+    {
+     "t": "Que Delhi es ecuatorial",
+     "r": "Tiene casi 20 °C de amplitud y ocho meses secos."
+    }
+   ],
+   "explicacion": [
+    "Antes de las lluvias, mayo y junio son los meses más cálidos (33-34 °C de media): es la estación seca y calurosa."
+   ],
+   "manual": "Apartado 1.2.2"
+  },
+  {
+   "id": "singapur",
+   "parte": "india",
+   "enunciado": "Singapur tiene una media de 27,8 °C, una amplitud de 1,8 °C y lluvia todos los meses. ¿Qué clima es?",
+   "opciones": [
+    {
+     "t": "Ecuatorial (Af): calor constante y lluvias abundantes repartidas todo el año, sin estación seca",
+     "r": "El manual lo sitúa en la franja de Malaca, Sumatra, Java, Borneo y Célebes.",
+     "ok": true
+    },
+    {
+     "t": "Tropical monzónico",
+     "r": "No tiene estación seca."
+    },
+    {
+     "t": "Subtropical «chino»",
+     "r": "Ese clima tiene inviernos frescos."
+    },
+    {
+     "t": "Mediterráneo",
+     "r": "No tiene verano seco."
+    }
+   ],
+   "explicacion": [
+    "El manual da 26 °C de media para Singapur; la media de 1991-2020 en Changi es casi 2 °C más alta. La amplitud sigue siendo la misma."
+   ],
+   "manual": "Apartado 1.2.3"
+  },
+  {
+   "id": "pekin",
+   "parte": "china",
+   "enunciado": "Pekín tiene −2,7 °C en enero y 27,2 °C en julio, con el 78 % de la lluvia en verano. ¿Qué clima es?",
+   "opciones": [
+    {
+     "t": "Continental de fachada oriental con invierno seco (Dwa): el anticiclón siberiano da inviernos fríos y secos, y el monzón, veranos calurosos y lluviosos",
+     "r": "Es el clima templado continental del norte que el manual opone al clima «chino» del Yangtsé.",
+     "ok": true
+    },
+    {
+     "t": "Mediterráneo",
+     "r": "Llueve en verano, no en invierno."
+    },
+    {
+     "t": "Oceánico",
+     "r": "La amplitud es de casi 30 °C."
+    },
+    {
+     "t": "Desértico",
+     "r": "Recibe 528 mm, casi todos en verano."
+    }
+   ],
+   "explicacion": [
+    "Comparad con Harbin, en Manchuria: el invierno es aún más duro (−17,3 °C en enero)."
+   ],
+   "manual": "Apartados 1.2.2 y 2.3.1"
+  },
+  {
+   "id": "shanghai",
+   "parte": "china",
+   "enunciado": "Shanghái: invierno suave (4,9 °C), verano de 28,8 °C y 1.236 mm, con lluvia todos los meses y máximo en verano. ¿Cómo llama el manual a este clima?",
+   "opciones": [
+    {
+     "t": "Clima «chino», subtropical de las costas orientales de los continentes (Cfa), intermedio entre el tropical monzónico del sur y el continental del norte",
+     "r": "El manual lo extiende por la cuenca media y baja del Yangtsé, desde Sichuán hasta la desembocadura.",
+     "ok": true
+    },
+    {
+     "t": "Ecuatorial",
+     "r": "Tiene casi 24 °C de amplitud."
+    },
+    {
+     "t": "Mediterráneo",
+     "r": "El verano es la estación más lluviosa."
+    },
+    {
+     "t": "Continental frío",
+     "r": "El mes más frío está por encima de 0 °C."
+    }
+   ],
+   "explicacion": [
+    "Es el clima de la doble cosecha anual: trigo en invierno y arroz en verano."
+   ],
+   "manual": "Apartado 1.2.2"
+  },
+  {
+   "id": "lhasa",
+   "parte": "china",
+   "enunciado": "Lhasa, a 3.650 m, tiene un verano fresco (16,7 °C en junio) y el 89 % de la lluvia entre junio y septiembre. ¿Por qué?",
+   "opciones": [
+    {
+     "t": "Es un clima de alta montaña: la altitud rebaja las temperaturas y las pocas lluvias son las del monzón de verano, que llega muy debilitado al Tíbet",
+     "r": "El manual describe el escalonamiento térmico de la alta montaña y la disminución de las lluvias de este a oeste.",
+     "ok": true
+    },
+    {
+     "t": "Es un clima ecuatorial de altura",
+     "r": "Está a 30° N y su amplitud es de 17 °C."
+    },
+    {
+     "t": "Es un clima mediterráneo",
+     "r": "Llueve en verano."
+    },
+    {
+     "t": "Es un desierto cálido",
+     "r": "La media anual es de solo 9 °C."
+    }
+   ],
+   "explicacion": [
+    "Comparad con Leh, en Ladakh, al otro lado del Himalaya: más seco todavía (35 mm)."
+   ],
+   "manual": "Apartado 1.2.3"
+  },
+  {
+   "id": "turfan",
+   "parte": "china",
+   "enunciado": "Turfán recibe 15 mm al año y tiene casi 40 °C de amplitud. ¿Qué lo explica?",
+   "opciones": [
+    {
+     "t": "La continentalidad extrema, en el centro de Asia y lejos del mar, y el abrigo de las montañas, en una depresión que baja a 154 m bajo el nivel del mar: es un desierto de invierno frío",
+     "r": "El manual habla del clima desértico de degradación continental del Xinjiang y de Mongolia Interior.",
+     "ok": true
+    },
+    {
+     "t": "La influencia del monzón",
+     "r": "El monzón no llega al Xinjiang."
+    },
+    {
+     "t": "La altitud",
+     "r": "Turfán está casi al nivel del mar."
+    },
+    {
+     "t": "Una corriente marina fría",
+     "r": "Está a más de 2.000 km del mar."
+    }
+   ],
+   "explicacion": [
+    "El manual da 50-100 mm y 49 °C de amplitud; las normales de 1991-2020 dan 15 mm y 39,8 °C."
+   ],
+   "manual": "Apartado 1.2.1"
+  }
+ ]
+}

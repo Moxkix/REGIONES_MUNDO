@@ -1,0 +1,479 @@
+{
+ "titulo": "Preguntas guiadas del atlas de Asia meridional y oriental",
+ "preguntas": [
+  {
+   "id": "himalaya",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "relieve"
+    ]
+   },
+   "enunciado": "Con la capa de relieve, seguid el frente del Himalaya. ¿Qué origen tiene esta cordillera según el manual?",
+   "opciones": [
+    {
+     "t": "Es una cordillera alpina joven, levantada por el choque de la placa índica, que se hunde bajo la euroasiática; detrás queda el altiplano del Tíbet",
+     "r": "El manual la incluye entre las montañas alpinas que se extienden desde Turquía hasta Indonesia.",
+     "ok": true
+    },
+    {
+     "t": "Es un macizo paleozoico arrasado por la erosión",
+     "r": "Los macizos paleozoicos rejuvenecidos están más al norte: Tian Shan, Kunlun, Qinling."
+    },
+    {
+     "t": "Es un arco volcánico, como el de Indonesia",
+     "r": "En el Himalaya no hay volcanes: es una cordillera de plegamiento por colisión."
+    },
+    {
+     "t": "Es el borde levantado del zócalo del Decán",
+     "r": "El Decán es un fragmento de zócalo al otro lado de la llanura indogangética."
+    }
+   ],
+   "explicacion": [
+    "La colisión continúa: por eso toda la cordillera es muy sísmica, como recordó el terremoto de Nepal de 2015.",
+    "Activad después la capa de altitud: el Tíbet es la meseta más alta y extensa del planeta."
+   ],
+   "manual": "Apartado 1.1.1"
+  },
+  {
+   "id": "sonda-volcanes",
+   "parte": "india",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "relieve"
+    ]
+   },
+   "enunciado": "Seguid la fosa de la Sonda y localizad el Krakatoa, el Merapi y el Tambora. ¿Por qué hay volcanes en Indonesia y no en la India?",
+   "opciones": [
+    {
+     "t": "Porque las placas índica y australiana se hunden bajo el arco de Sumatra y Java (subducción), mientras que la India es un fragmento de zócalo estable",
+     "r": "La fosa marca el lugar donde una placa se hunde bajo otra; el magma que se forma en profundidad alimenta los volcanes del arco.",
+     "ok": true
+    },
+    {
+     "t": "Porque Indonesia está en el ecuador",
+     "r": "La latitud no tiene nada que ver con el volcanismo."
+    },
+    {
+     "t": "Porque en la India no hay montañas",
+     "r": "La India tiene el Himalaya, los Ghats y otras sierras, pero no volcanes activos."
+    },
+    {
+     "t": "Porque los volcanes se forman en las islas",
+     "r": "Hay islas sin volcanes y volcanes en los continentes: depende de los límites de placas."
+    }
+   ],
+   "explicacion": [
+    "Los suelos volcánicos de Java, muy fértiles, ayudan a explicar sus densidades rurales, que el manual sitúa entre las más altas del mundo (más de 1.000 hab./km²)."
+   ],
+   "manual": "Apartados 1.1.1 y 3.2"
+  },
+  {
+   "id": "llanuras-densidad",
+   "mapa": {
+    "modo": "comparar",
+    "izq": "relieve",
+    "der": "densidad",
+    "corte": 0.5
+   },
+   "enunciado": "Comparad con la cortinilla el relieve y la densidad por países. ¿Dónde se concentra la población?",
+   "opciones": [
+    {
+     "t": "En las grandes llanuras aluviales y deltas (Ganges-Brahmaputra, Gran Llanura del Norte, Yangtsé, Java), donde el arrozal inundado sostiene densidades altísimas",
+     "r": "El manual relaciona el mapa de densidades de más de 500 hab./km² con el del arrozal inundado.",
+     "ok": true
+    },
+    {
+     "t": "En las mesetas del Tíbet y de Irán",
+     "r": "Son de los espacios más vacíos de la región."
+    },
+    {
+     "t": "En los desiertos de Arabia, junto a los yacimientos de petróleo",
+     "r": "La península arábiga es la parte menos densa del Próximo Oriente."
+    },
+    {
+     "t": "Por igual en todo el territorio",
+     "r": "La región combina hormigueros humanos y vacíos casi absolutos."
+    }
+   ],
+   "explicacion": [
+    "Bangladés, que es casi todo un delta, tiene 1.358 hab./km²; Mongolia, 2."
+   ],
+   "manual": "Apartados 1.1.3 y 3.2"
+  },
+  {
+   "id": "indo-frontera",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "clima"
+    ]
+   },
+   "enunciado": "Con la capa de clima, comparad el oeste y el este del valle del Indo. ¿Qué frontera marca?",
+   "opciones": [
+    {
+     "t": "Al oeste dominan los climas secos (BWh, BWk, BSh) de los desiertos afroasiáticos; al este, los climas húmedos del monzón (Aw, Am, Cwa)",
+     "r": "El manual dice que el valle del Indo separa los desiertos vacíos del Asia de las lluvias, con fuertes densidades humanas.",
+     "ok": true
+    },
+    {
+     "t": "Al oeste, climas ecuatoriales",
+     "r": "El clima ecuatorial está en Malaca, Sumatra, Borneo y Célebes."
+    },
+    {
+     "t": "No hay diferencia entre los dos lados",
+     "r": "Es una de las fronteras climáticas más marcadas de Asia."
+    },
+    {
+     "t": "Al este, climas fríos de tundra",
+     "r": "La tundra solo aparece en las cumbres del Himalaya y del Tíbet."
+    }
+   ],
+   "explicacion": [
+    "Comparad después con la capa de densidad: la frontera climática es también una frontera de poblamiento."
+   ],
+   "manual": "Apartado 1.2"
+  },
+  {
+   "id": "letra-w",
+   "parte": "india",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "clima"
+    ]
+   },
+   "enunciado": "En el norte de la India dominan los tipos Cwa y Aw. ¿Qué indica la letra w?",
+   "opciones": [
+    {
+     "t": "Que el invierno es seco: casi toda la lluvia cae en verano, con el monzón",
+     "r": "Es la marca del clima monzónico.",
+     "ok": true
+    },
+    {
+     "t": "Que llueve todo el año",
+     "r": "Eso lo indica la f (Af, Cfa)."
+    },
+    {
+     "t": "Que el verano es seco",
+     "r": "Eso lo indica la s, propia del clima mediterráneo (Csa)."
+    },
+    {
+     "t": "Que es un clima de alta montaña",
+     "r": "La alta montaña se marca con ET o EF, o con altitudes que rebajan la temperatura."
+    }
+   ],
+   "explicacion": [
+    "En el clima mediterráneo el seco es el verano; en el monzónico, el invierno. Abrid los climogramas de Delhi y Bombay."
+   ],
+   "manual": "Apartado 1.2.2"
+  },
+  {
+   "id": "qinling",
+   "parte": "china",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "agro"
+    ]
+   },
+   "enunciado": "Con la capa de sistemas agrarios, localizad la línea Qinling-Huai He. ¿Qué separaba tradicionalmente?",
+   "opciones": [
+    {
+     "t": "La China del arroz, al sur, de las regiones trigueras del norte (trigo, maíz y gaoliang); el manual la relaciona con la isoyeta de 900 mm",
+     "r": "Hoy la oposición es menos precisa: el regadío y las nuevas semillas han llevado los dos cultivos más allá de sus límites.",
+     "ok": true
+    },
+    {
+     "t": "La China poblada de la China casi vacía",
+     "r": "Esa es la línea Heihe-Tengchong, que va del noreste al suroeste."
+    },
+    {
+     "t": "El desierto del Gobi de la estepa",
+     "r": "El Gobi está mucho más al norte."
+    },
+    {
+     "t": "El clima ecuatorial del tropical",
+     "r": "En China no hay clima ecuatorial."
+    }
+   ],
+   "explicacion": [
+    "En la cuenca del Yangtsé, donde se mezclan los dos dominios, se cultiva trigo en invierno y arroz en verano; en el sur, dos y hasta tres cosechas de arroz."
+   ],
+   "manual": "Apartado 2.3.1"
+  },
+  {
+   "id": "linea-hu",
+   "parte": "china",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "densidad_prov"
+    ]
+   },
+   "enunciado": "Con la densidad por provincias, seguid la línea Heihe-Tengchong. ¿Qué muestra?",
+   "opciones": [
+    {
+     "t": "Que al este vive la inmensa mayoría de los chinos, y al oeste (Tíbet, Qinghai, Xinjiang, Mongolia Interior) hay espacios inmensos casi vacíos",
+     "r": "El manual opone una China oriental densamente poblada a una China occidental muy débilmente poblada (figura 5.7).",
+     "ok": true
+    },
+    {
+     "t": "Que la población está repartida por igual",
+     "r": "Los contrastes son extremos: de 3 hab./km² en el Tíbet a más de 3.600 en Shanghái."
+    },
+    {
+     "t": "Que el oeste está más poblado por su petróleo",
+     "r": "Xinjiang tiene petróleo, pero solo 16 hab./km²."
+    },
+    {
+     "t": "Que separa China de la India",
+     "r": "Es una línea interior de China."
+    }
+   ],
+   "explicacion": [
+    "Con los datos de 2024, las cuatro provincias menos densas reúnen el 4,2 % de la población en casi la mitad del territorio; las nueve de más de 400 hab./km², el 42,7 % en menos del 10 %."
+   ],
+   "manual": "Apartado 3.2 y figura 5.7"
+  },
+  {
+   "id": "fecundidad-india",
+   "parte": "india",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "fecundidad_prov"
+    ]
+   },
+   "enunciado": "Con la capa de fecundidad de la India, comparad el valle del Ganges con el sur. ¿Qué se observa?",
+   "opciones": [
+    {
+     "t": "Que Bihar (3,0) y Uttar Pradesh (2,35) siguen por encima del reemplazo, mientras que el sur y el norte montañoso tienen menos de 2 hijos por mujer",
+     "r": "La transición demográfica india avanza a distintas velocidades: va por delante el sur, más urbanizado y con mejores niveles de educación y salud.",
+     "ok": true
+    },
+    {
+     "t": "Toda la India tiene más de 4 hijos por mujer",
+     "r": "La media nacional de la encuesta NFHS-5 es de 2,0."
+    },
+    {
+     "t": "El sur tiene la fecundidad más alta",
+     "r": "Es al revés: el sur fue el primero en bajar."
+    },
+    {
+     "t": "No hay diferencias entre estados",
+     "r": "Van de 1,05 en Sikkim a 3,0 en Bihar."
+    }
+   ],
+   "explicacion": [
+    "Activad después la capa de renta: Bihar es también el estado más pobre (índice 31, frente a 100 de media)."
+   ],
+   "manual": "Apartado 3.1 (figura 5.5)"
+  },
+  {
+   "id": "envejecimiento-china",
+   "parte": "china",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "mayores65_prov"
+    ]
+   },
+   "enunciado": "Con la capa de mayores de 65 años, ¿qué provincias chinas están más envejecidas?",
+   "opciones": [
+    {
+     "t": "Las del noreste (Liaoning, 21,9 %; Jilin y Heilongjiang, 19,4 %) y Shanghái (20,3 %): fecundidad muy baja desde hace décadas y emigración de jóvenes",
+     "r": "El noreste, el viejo cinturón industrial, pierde población desde 2010 (Heilongjiang, −20,9 %; mirad la capa de variación).",
+     "ok": true
+    },
+    {
+     "t": "El Tíbet y Xinjiang",
+     "r": "Son las más jóvenes (6,3 % y 8,9 %): tienen más fecundidad."
+    },
+    {
+     "t": "Cantón, por su industria",
+     "r": "Cantón es de las más jóvenes (10,2 %) porque atrae a trabajadores jóvenes de otras provincias."
+    },
+    {
+     "t": "Todas por igual",
+     "r": "Van del 6,3 % al 21,9 %."
+    }
+   ],
+   "explicacion": [
+    "La política del hijo único (1979-2015) explica el envejecimiento rápido de toda China."
+   ],
+   "manual": "Apartado 3.1 (figuras 5.4 y 5.6)"
+  },
+  {
+   "id": "renta-provincias",
+   "parte": "china",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "pib_prov"
+    ]
+   },
+   "enunciado": "Con la capa de renta por provincias, ¿dónde están las más ricas de China?",
+   "opciones": [
+    {
+     "t": "En la costa: Pekín, Shanghái, Jiangsu, Fujian y Zhejiang; las más pobres están en el interior y el noreste (Gansu, Heilongjiang, Guangxi, Guizhou)",
+     "r": "El manual opone una China costera, dinámica y abierta al exterior, a una China interior pobre y agrícola y a una China occidental árida.",
+     "ok": true
+    },
+    {
+     "t": "En el oeste, por el petróleo de Xinjiang",
+     "r": "Xinjiang está por debajo de la media."
+    },
+    {
+     "t": "En el noreste industrial",
+     "r": "El noreste está hoy entre las provincias más pobres."
+    },
+    {
+     "t": "No hay diferencias",
+     "r": "Pekín tiene más de cuatro veces la renta por habitante de Gansu."
+    }
+   ],
+   "explicacion": [
+    "La distancia entre Pekín y Gansu es de 4,3 a 1 (2024), lejos de la proporción de 1 a 13 que da el manual."
+   ],
+   "manual": "Conclusión"
+  },
+  {
+   "id": "petroleo-golfo",
+   "parte": "proximo",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "recursos",
+     "relieve"
+    ]
+   },
+   "enunciado": "Con la capa de minería y energía, observad los grandes yacimientos de petróleo de Oriente Medio. ¿Qué tienen en común?",
+   "opciones": [
+    {
+     "t": "Se alinean en torno al golfo Pérsico, en anticlinales al pie de los Zagros y sobre la plataforma arábiga (Ghawar, Burgan, Rumaila, Juzestán)",
+     "r": "El manual explica que el zócalo arábigo amortiguó los empujes y dejó anticlinales de amplio radio, muy favorables para almacenar petróleo.",
+     "ok": true
+    },
+    {
+     "t": "Están en las montañas del Tauro",
+     "r": "El Tauro tiene muy poco petróleo."
+    },
+    {
+     "t": "Están en el mar Rojo",
+     "r": "Los grandes campos están en el Golfo y en tierra firme junto a él."
+    },
+    {
+     "t": "Están repartidos por igual por toda Asia",
+     "r": "Pocas regiones del mundo concentran tanto petróleo en tan poco espacio."
+    }
+   ],
+   "explicacion": [
+    "Asia suroccidental produjo el 31 % del petróleo mundial en 2024. En 2026 el cierre del estrecho de Ormuz, por el que pasaba una cuarta parte del comercio marítimo de petróleo, ha sido la mayor interrupción de suministro de la historia, según la Agencia Internacional de la Energía."
+   ],
+   "manual": "Apartados 4.1 y 4.2"
+  },
+  {
+   "id": "zee",
+   "parte": "china",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "industria",
+     "pib_prov"
+    ]
+   },
+   "enunciado": "Localizad en la capa de industria las zonas económicas especiales (ZEE). ¿Para qué se crearon?",
+   "opciones": [
+    {
+     "t": "Para atraer inversiones extranjeras con incentivos y privilegios: son espacios abiertos, todos costeros, convertidos en polos de crecimiento vinculados al exterior",
+     "r": "El manual añade que acentúan el tradicional desequilibrio entre la costa y el interior.",
+     "ok": true
+    },
+    {
+     "t": "Para explotar yacimientos de petróleo",
+     "r": "Son zonas industriales y comerciales, no mineras."
+    },
+    {
+     "t": "Para proteger la agricultura",
+     "r": "Su objetivo era la industria exportadora."
+    },
+    {
+     "t": "Para frenar el éxodo rural hacia la costa",
+     "r": "Han hecho justo lo contrario: atraen a cientos de millones de emigrantes del interior."
+    }
+   ],
+   "explicacion": [
+    "Shenzhen, la primera ZEE (1980), era un pueblo de pescadores junto a Hong Kong; hoy la ONU le atribuye casi 14 millones de habitantes."
+   ],
+   "manual": "Apartado 6.2 (política de puertas abiertas desde 1979)"
+  },
+  {
+   "id": "renta-paises",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "pib_pc"
+    ]
+   },
+   "enunciado": "Con la capa de PIB por habitante, ¿qué países tienen las rentas más altas de la región?",
+   "opciones": [
+    {
+     "t": "Singapur, Macao, Catar, Brunéi, los Emiratos y Hong Kong: ciudades-Estado financieras y comerciales y pequeños Estados petroleros",
+     "r": "El manual destaca que solo Singapur y Brunéi se acercan a los países desarrollados; los petroleros del Golfo tienen rentas altas, pero economías poco diversificadas.",
+     "ok": true
+    },
+    {
+     "t": "China y la India, por su tamaño",
+     "r": "El PIB total no es el PIB por habitante: China tiene unos 24.000 dólares PPA por habitante y la India unos 9.400."
+    },
+    {
+     "t": "Afganistán y Yemen",
+     "r": "Están entre los más pobres: Afganistán no llega a 2.000 dólares."
+    },
+    {
+     "t": "Todos tienen rentas parecidas",
+     "r": "La distancia entre Singapur y Afganistán es de casi 70 a 1."
+    }
+   ],
+   "explicacion": [
+    "Es una de las regiones más desiguales del mundo: conviven algunos de los países más ricos y algunos de los más pobres del planeta."
+   ],
+   "manual": "Conclusión"
+  },
+  {
+   "id": "urbanizacion-paises",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "urbana"
+    ]
+   },
+   "enunciado": "Con la capa de población urbana, comparad el Golfo con el Subcontinente indio. ¿Qué se observa?",
+   "opciones": [
+    {
+     "t": "Los países del Golfo y Jordania superan el 90 %; Bangladés, Myanmar, Afganistán o Sri Lanka no llegan al 35 %",
+     "r": "El manual sitúa al Próximo Oriente entre los espacios más urbanizados del Tercer Mundo, frente a un Subcontinente todavía rural.",
+     "ok": true
+    },
+    {
+     "t": "Todos los países tienen más del 80 %",
+     "r": "La media de Asia meridional es del 38 %."
+    },
+    {
+     "t": "El Subcontinente es más urbano que el Golfo",
+     "r": "Es justo al revés."
+    },
+    {
+     "t": "Solo China supera el 50 %",
+     "r": "Lo superan muchos más: Turquía, Irán, Malasia, Indonesia, Corea..."
+    }
+   ],
+   "explicacion": [
+    "Cada país define lo urbano a su manera: Sri Lanka (20,5 %) solo cuenta como urbana la población de los municipios y consejos urbanos, así que su cifra infravalora a la que vive en ciudades."
+   ],
+   "manual": "Apartado 3.3.2"
+  }
+ ]
+}

@@ -80,6 +80,20 @@ svg .centro.calido circle { fill: #c2456a; }
 svg .halo.frio { stroke: #4f7fb0; }
 svg .halo.calido { stroke: #c2456a; }
 svg .centro .letra.corta { font-size: 15px; }
+/* Líneas de la dinámica (Asia): convergencia intertropical, corriente en chorro y frente polar */
+svg .linea-din { fill: none; stroke-linecap: round; }
+svg .linea-din.cit { stroke: #c2456a; stroke-width: 4; stroke-dasharray: 1 7; }
+svg .linea-din.jet { stroke: #3f6fae; stroke-width: 6; stroke-opacity: .35; }
+svg .linea-din.frente { stroke: #1d2a30; stroke-width: 3; }
+svg .rotulo-din { font-family: var(--sans); font-size: 13px; font-weight: 600; paint-order: stroke; stroke: var(--tierra); stroke-width: 3px; }
+svg .rotulo-din.cit { fill: #a3244f; }
+svg .rotulo-din.jet { fill: #2f5d8a; }
+.leyenda-din { list-style: none; padding: 0; font-family: var(--sans); font-size: .9rem; }
+.leyenda-din li { display: flex; align-items: center; gap: .5rem; margin: .25rem 0; }
+.leyenda-din .muestra { display: inline-block; width: 34px; height: 0; flex: none; }
+.leyenda-din .muestra.cit { border-top: 4px dotted #c2456a; }
+.leyenda-din .muestra.jet { border-top: 6px solid rgba(63, 111, 174, .35); }
+.leyenda-din .muestra.frente { border-top: 3px solid #1d2a30; }
 .modo { display: flex; border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; margin: 0 0 1rem; padding: 0; }
 .modo label { flex: 1; text-align: center; padding: .5rem .3rem; font-family: var(--sans); font-size: .9rem; cursor: pointer; background: var(--tierra); }
 .modo input { position: absolute; opacity: 0; }
