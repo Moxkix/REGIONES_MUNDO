@@ -321,7 +321,7 @@
  "presentacion": {
   "resumen": [
    "Asia meridional y oriental ocupa la mitad del continente, desde el Mediterráneo hasta el Pacífico, y reúne a más de la mitad de la humanidad. El manual la estudia en tres conjuntos muy distintos: el Próximo y Medio Oriente árido y petrolero, el Asia monzónica del Subcontinente indio y del Sureste asiático, y China.",
-   "Las herramientas permiten cruzar el relieve, el clima del monzón, la agricultura, la densidad y la renta; comprobar con datos de hoy las cifras del manual (que son de 2014-2015); y practicar los ejercicios de la PEC con climogramas, pirámides y ciudades. Usad el selector de vista para centrar los mapas en cada uno de los tres conjuntos."
+   "Las herramientas permiten cruzar el relieve, el clima del monzón, la agricultura, la densidad y la renta; comprobar con datos de hoy las cifras del manual (que son de 2014-2015); y practicar los ejercicios de la PEC con climogramas, pirámides, ciudades y paisajes. Usad el selector de vista para centrar los mapas en cada uno de los tres conjuntos."
   ],
   "indice": [
    "1. Unidades de relieve y dominios climáticos",
@@ -2686,5 +2686,8 @@
     "WLD"
    ]
   }
+ },
+ "paisajes": {
+  "archivo": "datos/paisajes.json"
  }
 }

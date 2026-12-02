@@ -231,8 +231,8 @@
    "enunciado": "Pekín tiene −2,7 °C en enero y 27,2 °C en julio, con el 78 % de la lluvia en verano. ¿Qué clima es?",
    "opciones": [
     {
-     "t": "Continental de fachada oriental con invierno seco (Dwa): el anticiclón siberiano da inviernos fríos y secos, y el monzón, veranos calurosos y lluviosos",
-     "r": "Es el clima templado continental del norte que el manual opone al clima «chino» del Yangtsé.",
+     "t": "Un clima continental de fachada oriental: el anticiclón siberiano da inviernos fríos y secos, y el monzón, veranos calurosos y lluviosos; con 528 mm queda justo en el límite entre la estepa (BSk) y el continental de invierno seco (Dwa)",
+     "r": "Es el clima templado continental del norte que el manual opone al clima «chino» del Yangtsé. El cálculo con las normales de 1991-2020 da BSk por muy poco: con unos 20 mm más sería Dwa, el tipo que da el mapa de 1986-2010.",
      "ok": true
     },
     {

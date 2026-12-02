@@ -1,0 +1,1745 @@
+{
+ "titulo": "Paisajes de Asia meridional y oriental",
+ "nota": "Las fotografías proceden de Wikimedia Commons y se cargan desde allí con su autor y su licencia (comprobados el 2 de diciembre de 2026).",
+ "paisajes": [
+  {
+   "id": "al-ain-oasis",
+   "parte": "proximo",
+   "titulo": "Palmeral regado por un falaj en el oasis de Al Ain",
+   "lugar": "Oasis de Al Ain (emirato de Abu Dabi), al pie de los montes Hajar",
+   "pais": "Emiratos Árabes Unidos",
+   "lat": 24.2168,
+   "lon": 55.7675,
+   "tolerancia": 200,
+   "estacion": "dubai",
+   "foto": {
+    "archivo": "File:Falaj in Al Ain Oasis.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Falaj_in_Al_Ain_Oasis.jpg/1920px-Falaj_in_Al_Ain_Oasis.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Falaj_in_Al_Ain_Oasis.jpg",
+    "autor": "Flounder Lee",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Palmeras datileras con troncos escamosos y, a sus pies, canales de piedra que reparten el agua entre parcelas con hierba"
+   },
+   "mirar": [
+    "Las palmeras datileras, plantadas muy juntas, que dan sombra a todo el suelo.",
+    "Los pequeños canales de piedra a ras de suelo: son el falaj, que trae el agua desde lejos y la reparte por turnos.",
+    "La hierba y los cultivos bajo las palmeras: el oasis aprovecha varios pisos de vegetación.",
+    "Los muros de tierra que cierran las parcelas y protegen del viento y de la arena."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BSh",
+    "Csa",
+    "Aw"
+   ],
+   "clima": "Desierto cálido (BWh). En Dubái, la estación de referencia, llueven solo 79 mm al año, casi todos en invierno, con un mes más frío de 19,9 °C y un verano de casi 36 °C de media. Sin el agua del falaj, aquí no habría más que arena y roca.",
+   "notaKoppen": "Al Ain está en el interior, a unos 120 km de Dubái: los veranos son todavía más calurosos y los inviernos algo más frescos, pero el clima es el mismo desierto cálido.",
+   "localizacion": "Interior de los Emiratos Árabes Unidos, junto a la frontera de Omán, donde el agua que baja de los montes Hajar alimenta un gran oasis (patrimonio mundial de la UNESCO).",
+   "preguntas": [
+    {
+     "id": "al-ain-agua",
+     "enunciado": "¿De dónde sale el agua que permite este paisaje en pleno desierto?",
+     "opciones": [
+      {
+       "t": "De acuíferos al pie de las montañas, conducida por galerías y canales (falaj, equivalente al qanat iraní) que la reparten por turnos entre los propietarios",
+       "r": "El manual cita los qanats, las norias y los pozos entre los sistemas de regadío milenarios de Asia suroccidental.",
+       "ok": true
+      },
+      {
+       "t": "De la lluvia, que cae en abundancia en verano",
+       "r": "Llueven menos de 100 mm al año."
+      },
+      {
+       "t": "De un gran río permanente, como en Mesopotamia",
+       "r": "En la península arábiga no hay ríos permanentes, solo wadis que corren tras las lluvias."
+      },
+      {
+       "t": "Del deshielo de glaciares cercanos",
+       "r": "No hay glaciares en Arabia."
+      }
+     ],
+     "explicacion": [
+      "Hoy muchos oasis se riegan también con pozos profundos y agua desalada, lo que agota los acuíferos."
+     ]
+    },
+    {
+     "id": "al-ain-cultivo",
+     "enunciado": "¿Qué cultivo domina en los oasis de los grandes desiertos según el manual, y para qué se usa?",
+     "opciones": [
+      {
+       "t": "La palmera datilera, que da dátiles, sombra y madera, y protege otros cultivos (forrajes, frutales, hortalizas) del sol",
+       "r": "El manual dice que en los oasis y en Mesopotamia la palmera datilera es el cultivo más característico.",
+       "ok": true
+      },
+      {
+       "t": "El arroz inundado",
+       "r": "Necesita muchísima agua: es propio del Asia monzónica."
+      },
+      {
+       "t": "El trigo de secano",
+       "r": "Sin riego no hay agricultura posible con 79 mm."
+      },
+      {
+       "t": "El caucho",
+       "r": "Es una planta de plantación ecuatorial."
+      }
+     ],
+     "explicacion": [
+      "Arabia Saudí y Egipto son hoy los primeros productores mundiales de dátiles (FAOSTAT, 2024)."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Oasis de Al Ain, en el interior de los Emiratos Árabes Unidos (24° N), al pie de los montes Hajar, en el borde oriental de la península arábiga.",
+    "b": "Desierto cálido (BWh): lluvias casi nulas (menos de 100 mm) e irregulares, inviernos templados (unos 20 °C) y veranos muy calurosos (36 °C de media), bajo las altas presiones subtropicales.",
+    "c": "Oasis de palmera datilera con cultivos bajo su sombra, regado por un falaj que trae el agua subterránea de las montañas. Es la agricultura tradicional de regadío de los desiertos de Asia suroccidental; alrededor, el desierto solo permite un pastoreo nómada muy extensivo."
+   },
+   "manual": "Apartados 1.2.1 y 2.1",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=datiles",
+     "texto": "Producción de dátiles en el mundo"
+    }
+   ]
+  },
+  {
+   "id": "rub-al-jali",
+   "parte": "proximo",
+   "titulo": "Dunas del Rub al Jali",
+   "lugar": "Borde norte del Rub al Jali, cerca del oasis de Liwa (emirato de Abu Dabi)",
+   "pais": "Emiratos Árabes Unidos",
+   "lat": 22.7211,
+   "lon": 54.5487,
+   "tolerancia": 300,
+   "estacion": "dubai",
+   "foto": {
+    "archivo": "File:Rub al Khali 002.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Rub_al_Khali_002.JPG/1920px-Rub_al_Khali_002.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG",
+    "autor": "Nepenthes",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Grandes dunas de arena anaranjada con crestas afiladas y laderas lisas, sin ninguna planta, bajo un cielo despejado"
+   },
+   "mirar": [
+    "Las dunas de decenas de metros, con crestas y caras de avalancha: es un erg o mar de arena.",
+    "La ausencia total de vegetación.",
+    "Las ondulaciones (ripples) que el viento deja en la arena.",
+    "El cielo sin nubes: dominan las altas presiones subtropicales."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BWk",
+    "BSh",
+    "Csa"
+   ],
+   "clima": "Desierto cálido (BWh). Dubái, la estación de referencia, recibe 79 mm al año y tiene una media anual de 28,5 °C; en el interior del Rub al Jali la lluvia es todavía menor y muy irregular, y el calor del verano es extremo.",
+   "notaKoppen": "Dubái está en la costa, a unos 300 km; el desierto interior es todavía más seco y con más diferencia de temperatura entre el día y la noche.",
+   "localizacion": "Sur de los Emiratos Árabes Unidos, en el extremo nororiental del Rub al Jali, el gran desierto de arena que ocupa el sur de la península arábiga.",
+   "preguntas": [
+    {
+     "id": "rub-nombre",
+     "enunciado": "¿Cómo describe el manual el Rub al Jali?",
+     "opciones": [
+      {
+       "t": "Como la «tierra vacía», la región de las grandes arenas, con unos 650.000 km² y unas condiciones bioclimáticas casi insoportables; lo considera el desierto más árido del mundo",
+       "r": "El manual lo sitúa sobre la plataforma arábiga, un fragmento de zócalo precámbrico.",
+       "ok": true
+      },
+      {
+       "t": "Como una estepa con pastos de verano",
+       "r": "No hay pastos: la vegetación falta por completo en las dunas."
+      },
+      {
+       "t": "Como una meseta de alta montaña",
+       "r": "La plataforma arábiga desciende hacia el este y el Golfo."
+      },
+      {
+       "t": "Como una llanura aluvial regada por wadis",
+       "r": "Los wadis solo llevan agua tras lluvias esporádicas."
+      }
+     ],
+     "explicacion": [
+      "Bajo estas arenas, en el este de Arabia, están algunos de los mayores yacimientos de petróleo del mundo."
+     ]
+    },
+    {
+     "id": "rub-uso",
+     "enunciado": "¿Qué actividades humanas son posibles en este medio?",
+     "opciones": [
+      {
+       "t": "Casi ninguna de forma permanente: pastoreo nómada de camellos en los márgenes, oasis aislados donde hay agua subterránea y, hoy, explotación de petróleo y gas",
+       "r": "El manual destaca que solo los oasis mantienen pequeñas comunidades agrícolas en los desiertos.",
+       "ok": true
+      },
+      {
+       "t": "Agricultura de secano de cereales",
+       "r": "No hay lluvia suficiente."
+      },
+      {
+       "t": "Plantaciones de caucho",
+       "r": "Son propias del clima ecuatorial."
+      },
+      {
+       "t": "Ganadería bovina intensiva",
+       "r": "No hay pastos ni agua para ello."
+      }
+     ],
+     "explicacion": [
+      "Liwa, al norte de estas dunas, es un oasis de palmeras y hoy también un centro de turismo del desierto."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Borde norte del Rub al Jali, en el sur de los Emiratos Árabes Unidos (23° N), sobre la plataforma arábiga.",
+    "b": "Desierto cálido (BWh): menos de 100 mm muy irregulares, veranos extremadamente calurosos e inviernos templados, por las altas presiones subtropicales.",
+    "c": "Mar de dunas (erg) sin vegetación. Espacio prácticamente vacío: pastoreo nómada en los márgenes, oasis puntuales y, bajo la arena, petróleo y gas."
+   },
+   "manual": "Apartados 1.1.2 y 1.2.1",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "relieve",
+     "texto": "Relieve: la plataforma arábiga"
+    }
+   ]
+  },
+  {
+   "id": "meseta-anatolia",
+   "parte": "proximo",
+   "titulo": "Trigo de secano en la meseta de Anatolia",
+   "lugar": "Meseta central de Anatolia, en la provincia de Yozgat",
+   "pais": "Turquía",
+   "lat": 39.7784,
+   "lon": 34.9651,
+   "tolerancia": 250,
+   "estacion": "ankara",
+   "foto": {
+    "archivo": "File:Bahar mevsiminde tarlalar - panoramio.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bahar_mevsiminde_tarlalar_-_panoramio.jpg/1920px-Bahar_mevsiminde_tarlalar_-_panoramio.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bahar_mevsiminde_tarlalar_-_panoramio.jpg",
+    "autor": "maralım",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "Gran campo de trigo amarillo a punto de cosechar, con colinas suaves sin árboles y un pueblo al fondo"
+   },
+   "mirar": [
+    "El trigo dorado a punto de cosechar a mediados de junio.",
+    "Las colinas suaves y abiertas, casi sin árboles: es una meseta elevada.",
+    "Las grandes parcelas de cereal y algún pueblo aislado.",
+    "Las laderas sin cultivar, de pasto pobre, típicas de la estepa."
+   ],
+   "koppen": "Csb",
+   "distractores": [
+    "BWh",
+    "Cfa",
+    "Dfc"
+   ],
+   "clima": "Clima mediterráneo continentalizado de verano seco y fresco, en el límite con la estepa. En Ankara, a 891 m, el mes más frío tiene 0,9 °C y el más cálido 24,3 °C; llueven solo 412 mm, con el máximo en primavera y un verano casi seco.",
+   "notaKoppen": "Ankara, más baja, da Csa (verano algo más caluroso). En las tierras altas de la meseta el verano es más fresco (Csb), y en las cuencas más secas, como la de Konya, el clima pasa a ser de estepa (BSk): la lluvia apenas basta para el cereal de secano.",
+   "localizacion": "Centro de Turquía, en la meseta de Anatolia, a unos 170 km al este de Ankara y a unos 1.000 m de altitud.",
+   "preguntas": [
+    {
+     "id": "anatolia-cereal",
+     "enunciado": "¿Qué sistema agrario muestra la foto?",
+     "opciones": [
+      {
+       "t": "Cereal de secano (trigo y cebada) con barbecho, en grandes parcelas, combinado con ganadería ovina en las tierras más pobres",
+       "r": "El manual recuerda que el trigo y la cebada se domesticaron en el Creciente Fértil y siguen siendo el cultivo más importante de la región.",
+       "ok": true
+      },
+      {
+       "t": "Arrozal inundado",
+       "r": "Con 400 mm de lluvia no hay agua para inundar campos."
+      },
+      {
+       "t": "Plantación de té",
+       "r": "El té se cultiva en la costa húmeda del mar Negro (Rize), no en la meseta."
+      },
+      {
+       "t": "Oasis de palmeras",
+       "r": "En la meseta hace demasiado frío en invierno para la palmera datilera."
+      }
+     ],
+     "explicacion": [
+      "Turquía produjo unos 21 millones de t de trigo en 2024, sobre todo en la meseta (FAOSTAT)."
+     ]
+    },
+    {
+     "id": "anatolia-relieve",
+     "enunciado": "¿Cómo explica el manual el relieve de esta meseta?",
+     "opciones": [
+      {
+       "t": "Es un fragmento de zócalo que gana altura hacia el este y queda encerrado entre dos cordilleras alpinas: los montes Pónticos al norte y el Tauro al sur",
+       "r": "El abrigo de esas cordilleras explica su sequedad y sus inviernos fríos.",
+       "ok": true
+      },
+      {
+       "t": "Es una llanura aluvial del Tigris",
+       "r": "Mesopotamia está más al sureste."
+      },
+      {
+       "t": "Es un altiplano volcánico reciente",
+       "r": "Hay volcanes en el este y en Capadocia, pero la meseta es un fragmento de zócalo."
+      },
+      {
+       "t": "Es una cordillera de plegamiento",
+       "r": "Es una meseta: las cordilleras la rodean."
+      }
+     ],
+     "explicacion": [
+      "Activad en el atlas las capas de relieve y de clima para ver la meseta entre las dos cordilleras."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Meseta central de Anatolia (40° N), en Turquía, a unos 1.000 m, entre los montes Pónticos y el Tauro.",
+    "b": "Mediterráneo continentalizado en el límite con la estepa: inviernos fríos (en torno a 0 °C), veranos cálidos y secos, y solo unos 400 mm con máximo en primavera.",
+    "c": "Paisaje abierto, casi sin árboles, de cereal de secano en grandes parcelas, con barbecho y ganadería ovina. Es el granero de Turquía."
+   },
+   "manual": "Apartados 1.1.2 y 2.1",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=trigo",
+     "texto": "Producción de trigo en el mundo"
+    }
+   ]
+  },
+  {
+   "id": "gilan-arroz",
+   "parte": "proximo",
+   "titulo": "Arrozales recién plantados en Guilán",
+   "lugar": "Valle del Sefid Rud, cerca de Rudbar (provincia de Guilán)",
+   "pais": "Irán",
+   "lat": 36.8756,
+   "lon": 49.538,
+   "tolerancia": 200,
+   "estacion": "rasht",
+   "foto": {
+    "archivo": "File:Gilan - Tutkabon - Sendes - Rice field - panoramio.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg/1920px-Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
+    "autor": "Alireza Javaheri",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "Parcelas de arroz inundadas, con las plantas recién trasplantadas en hileras, separadas por pequeños caballones de tierra"
+   },
+   "mirar": [
+    "Las parcelas inundadas, con las plántulas de arroz recién trasplantadas en hileras (finales de mayo).",
+    "Los caballones de tierra que separan las parcelas y retienen el agua.",
+    "Las formas irregulares de las parcelas, adaptadas a la pendiente.",
+    "El reflejo del cielo en el agua: el campo está encharcado."
+   ],
+   "koppen": "Cfa",
+   "distractores": [
+    "BWk",
+    "Csb",
+    "Dfb"
+   ],
+   "clima": "Subtropical húmedo (Cfa) de la costa del Caspio. En Rasht, la estación de referencia, el mes más frío tiene 7 °C y el más cálido 25,7 °C, y llueven 1.383 mm, con el máximo en otoño (218 mm en noviembre).",
+   "notaKoppen": "La foto está a unos 50 km de Rasht, en el valle del Sefid Rud, al pie del Elburz, donde llueve menos: el mapa de Köppen le da Csa, con un verano más seco. Allí el arroz se riega con el agua del río.",
+   "localizacion": "Norte de Irán, en la vertiente del mar Caspio de los montes Elburz.",
+   "preguntas": [
+    {
+     "id": "gilan-contraste",
+     "enunciado": "Este paisaje parece del Asia monzónica, pero está en Irán. ¿Qué lo explica?",
+     "opciones": [
+      {
+       "t": "Los montes Elburz detienen el aire húmedo del Caspio: su vertiente norte es muy lluviosa y verde, mientras que la meseta iraní, al otro lado, es un desierto",
+       "r": "Es un caso claro de contraste entre barlovento y sotavento.",
+       "ok": true
+      },
+      {
+       "t": "Que el monzón llega hasta el Caspio",
+       "r": "El monzón no llega a Irán."
+      },
+      {
+       "t": "Que está a mucha altitud",
+       "r": "La costa del Caspio está por debajo del nivel del mar."
+      },
+      {
+       "t": "Que es un oasis en el desierto",
+       "r": "No es un oasis: llueve más de 1.300 mm."
+      }
+     ],
+     "explicacion": [
+      "Comparad en los climogramas Rasht (1.383 mm) con Teherán (239 mm), a solo 250 km."
+     ]
+    },
+    {
+     "id": "gilan-cultivos",
+     "enunciado": "¿Qué cultivos caracterizan esta franja húmeda del norte de Irán?",
+     "opciones": [
+      {
+       "t": "Arroz de regadío, té en las laderas y frutales: es la región agrícola más húmeda de Irán",
+       "r": "El manual cita el té de las laderas montañosas de Irán entre los cultivos comerciales de la región.",
+       "ok": true
+      },
+      {
+       "t": "Palmera datilera",
+       "r": "Es propia de los oasis cálidos del sur."
+      },
+      {
+       "t": "Caucho y palma aceitera",
+       "r": "Son plantaciones ecuatoriales."
+      },
+      {
+       "t": "Solo pastos de alta montaña",
+       "r": "La llanura costera está intensamente cultivada."
+      }
+     ],
+     "explicacion": [
+      "El arroz se trasplanta en primavera, como se ve en la foto, y se cosecha a finales del verano."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Provincia de Guilán (37° N), en el norte de Irán, entre el mar Caspio y los montes Elburz.",
+    "b": "Subtropical húmedo (Cfa): inviernos suaves (7 °C), veranos cálidos y lluvias abundantes (cerca de 1.400 mm) con máximo en otoño, por la humedad del Caspio retenida por el Elburz.",
+    "c": "Arrozales de regadío en pequeñas parcelas con caballones, recién trasplantados; en las laderas, té y bosque. Contrasta con la meseta iraní, árida, al otro lado de las montañas."
+   },
+   "manual": "Apartados 1.1.1, 1.2 y 2.1",
+   "enlaces": [
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climogramas: Rasht frente a Teherán"
+    }
+   ]
+  },
+  {
+   "id": "ras-laffan",
+   "parte": "proximo",
+   "titulo": "Terminal de gas natural licuado de Ras Laffan",
+   "lugar": "Ciudad industrial de Ras Laffan, en la costa norte de Catar",
+   "pais": "Catar",
+   "lat": 25.91,
+   "lon": 51.55,
+   "tolerancia": 250,
+   "estacion": "dubai",
+   "foto": {
+    "archivo": "File:Ras Laffan LNG terminal in 2012.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ras_Laffan_LNG_terminal_in_2012.jpg/1920px-Ras_Laffan_LNG_terminal_in_2012.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ras_Laffan_LNG_terminal_in_2012.jpg",
+    "autor": "Matthew Smith @ Flickr",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Antorchas encendidas sobre un muelle en el mar y un buque metanero con depósitos esféricos, junto a una costa llana"
+   },
+   "mirar": [
+    "Las antorchas que queman gas en lo alto de las torres.",
+    "El buque metanero, con sus depósitos esféricos para el gas natural licuado.",
+    "Los muelles y espigones ganados al mar, y los depósitos de la planta al fondo.",
+    "La costa llana y desértica, sin vegetación, y el cielo calinoso."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BSh",
+    "Aw",
+    "Csa"
+   ],
+   "clima": "Desierto cálido (BWh), como en Dubái, la estación de referencia: 79 mm al año, inviernos templados (19,9 °C) y veranos de casi 36 °C de media, muy húmedos en la costa.",
+   "notaKoppen": "Dubái está a unos 400 km, en la misma costa del Golfo y con el mismo clima.",
+   "localizacion": "Norte de la península de Catar, en la orilla del golfo Pérsico, junto al gran yacimiento marino de North Field.",
+   "preguntas": [
+    {
+     "id": "ras-laffan-gas",
+     "enunciado": "¿De dónde procede el gas que se carga aquí?",
+     "opciones": [
+      {
+       "t": "Del North Field, el mayor yacimiento de gas del mundo, bajo el golfo Pérsico, que Catar comparte con Irán (South Pars)",
+       "r": "El manual destaca las enormes reservas de gas de Catar y de Irán.",
+       "ok": true
+      },
+      {
+       "t": "De Rusia, por gasoducto",
+       "r": "Catar es exportador, no importador."
+      },
+      {
+       "t": "Del carbón de la región",
+       "r": "No hay carbón en el Golfo."
+      },
+      {
+       "t": "De la biomasa del desierto",
+       "r": "No hay biomasa en el desierto."
+      }
+     ],
+     "explicacion": [
+      "Catar fue en 2025 el sexto productor mundial de gas (Energy Institute) y uno de los primeros exportadores de gas licuado."
+     ]
+    },
+    {
+     "id": "ras-laffan-gnl",
+     "enunciado": "¿Por qué se licúa el gas y se exporta en barcos?",
+     "opciones": [
+      {
+       "t": "Porque sus grandes compradores (Japón, Corea, China, la India, Europa) están lejos y no hay gasoductos; licuado a −162 °C ocupa unas 600 veces menos",
+       "r": "El manual recuerda que Catar ya exportaba a finales de los noventa cerca de 4 millones de t de gas licuado a Japón.",
+       "ok": true
+      },
+      {
+       "t": "Porque así es más barato que por gasoducto a corta distancia",
+       "r": "A corta distancia el gasoducto es más barato."
+      },
+      {
+       "t": "Porque el gas solo se puede usar líquido",
+       "r": "Se vuelve a gasificar al llegar."
+      },
+      {
+       "t": "Porque Catar no tiene costa",
+       "r": "Es una península."
+      }
+     ],
+     "explicacion": [
+      "En 2026 el cierre del estrecho de Ormuz bloqueó buena parte de estas exportaciones: el gas de Catar solo puede salir por ese estrecho."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Ras Laffan, en el norte de Catar (26° N), en la costa del golfo Pérsico.",
+    "b": "Desierto cálido (BWh): casi sin lluvias, inviernos templados y veranos muy calurosos y húmedos en la costa.",
+    "c": "Paisaje industrial sin vegetación: planta de licuefacción de gas natural, antorchas y un puerto para buques metaneros. Muestra la economía del gas y el petróleo de los Estados del Golfo, orientada a la exportación."
+   },
+   "manual": "Apartados 4.1 y 4.2",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=gas",
+     "texto": "Producción de gas natural en el mundo"
+    }
+   ]
+  },
+  {
+   "id": "bangladesh-arroz",
+   "parte": "india",
+   "titulo": "Cosecha de arroz junto a un humedal de Bangladés",
+   "lugar": "Llanura del delta del Ganges y el Brahmaputra",
+   "pais": "Bangladés",
+   "lat": 24.0,
+   "lon": 90.5,
+   "tolerancia": 300,
+   "estacion": "dacca",
+   "foto": {
+    "archivo": "File:Rice harvesting by farmers in a wetland field, Bangladesh 2026 01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Rice_harvesting_by_farmers_in_a_wetland_field,_Bangladesh_2026_01.jpg/1920px-Rice_harvesting_by_farmers_in_a_wetland_field,_Bangladesh_2026_01.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rice_harvesting_by_farmers_in_a_wetland_field,_Bangladesh_2026_01.jpg",
+    "autor": "A S M Jobaer",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Campesinos con turbante cortando a mano arroz maduro en un campo verde, con una laguna y una hilera de árboles al fondo"
+   },
+   "mirar": [
+    "Los campesinos que siegan a mano, con hoz: mucho trabajo humano y poca maquinaria.",
+    "El arroz maduro, dorado, en un campo totalmente llano.",
+    "La laguna (haor o bil) junto al campo: la llanura se inunda cada año.",
+    "La hilera de árboles del fondo, que marca una aldea sobre un terreno algo más alto."
+   ],
+   "koppen": "Aw",
+   "distractores": [
+    "BSh",
+    "Cfa",
+    "Af"
+   ],
+   "clima": "Tropical de sabana con régimen monzónico (Aw). En Dacca, la estación de referencia, la media anual es de 26 °C (18,4 °C en enero) y llueven 1.990 mm, casi todos de mayo a octubre; de noviembre a febrero apenas llueve.",
+   "notaKoppen": "En el noreste de Bangladés, más lluvioso, el mapa de Köppen da Am.",
+   "localizacion": "Bangladés, en la gran llanura deltaica del Ganges, el Brahmaputra y el Meghna.",
+   "preguntas": [
+    {
+     "id": "bangladesh-densidad",
+     "enunciado": "¿Qué relación hay entre este paisaje y la densidad de población de Bangladés?",
+     "opciones": [
+      {
+       "t": "El arrozal inundado sostiene densidades altísimas: Bangladés tiene unos 1.360 hab./km², y el manual sitúa Bengala entre las densidades rurales más altas del mundo",
+       "r": "El manual relaciona el mapa de densidades de más de 500 hab./km² con el del arrozal inundado.",
+       "ok": true
+      },
+      {
+       "t": "Ninguna: el arroz se cultiva en zonas vacías",
+       "r": "Es justo al revés."
+      },
+      {
+       "t": "Las inundaciones han vaciado el delta de población",
+       "r": "El delta es una de las regiones más pobladas del planeta."
+      },
+      {
+       "t": "La densidad es baja porque es un humedal",
+       "r": "Los humedales se cultivan intensamente."
+      }
+     ],
+     "explicacion": [
+      "El manual dice que el arrozal en regadío multiplica por tres el valor de la tierra y ha permitido mantener las altas densidades durante siglos."
+     ]
+    },
+    {
+     "id": "bangladesh-cosecha",
+     "enunciado": "La foto es de mayo. ¿Qué cosecha es?",
+     "opciones": [
+      {
+       "t": "La de arroz boro, de la estación seca, regado con agua de pozos y humedales y cosechado antes de que lleguen las lluvias y las crecidas del monzón",
+       "r": "En Bangladés se hacen hasta tres cosechas de arroz al año (aus, aman y boro).",
+       "ok": true
+      },
+      {
+       "t": "La única cosecha del año",
+       "r": "Hay varias cosechas."
+      },
+      {
+       "t": "Trigo de invierno",
+       "r": "Es arroz, y el trigo ocupa poco en Bangladés."
+      },
+      {
+       "t": "Arroz de secano de montaña",
+       "r": "Es una llanura inundable."
+      }
+     ],
+     "explicacion": [
+      "Bangladés es hoy el tercer productor mundial de arroz (FAOSTAT, 2024)."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Bangladés (24° N), en la llanura deltaica del Ganges y el Brahmaputra, al fondo del golfo de Bengala.",
+    "b": "Tropical monzónico de sabana (Aw): temperaturas altas todo el año y unos 2.000 mm concentrados en el monzón de verano, con un invierno seco.",
+    "c": "Arrozal en una llanura inundable, junto a humedales, con aldeas sobre los terrenos algo más altos. Agricultura muy intensiva y manual, que sostiene densidades de más de 1.000 hab./km²."
+   },
+   "manual": "Apartados 2.2 y 3.2",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=arroz",
+     "texto": "Producción de arroz en el mundo"
+    },
+    {
+     "pagina": "atlas.html",
+     "ancla": "densidad",
+     "texto": "Densidad de población por país"
+    }
+   ]
+  },
+  {
+   "id": "thar",
+   "parte": "india",
+   "titulo": "Dunas del desierto del Thar",
+   "lugar": "Desierto del Thar (Rajastán)",
+   "pais": "India",
+   "lat": 27.0,
+   "lon": 71.2,
+   "tolerancia": 350,
+   "estacion": "jaisalmer",
+   "foto": {
+    "archivo": "File:Thar desert Rajasthan India.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Thar_desert_Rajasthan_India.jpg/1920px-Thar_desert_Rajasthan_India.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Thar_desert_Rajasthan_India.jpg",
+    "autor": "sushmita balasubramani",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Dunas de arena dorada en primer plano y, detrás, una llanura con arbustos y árboles dispersos bajo un cielo calinoso"
+   },
+   "mirar": [
+    "Las dunas de arena en primer plano, con ondulaciones del viento.",
+    "Los arbustos y árboles espinosos dispersos al fondo: el Thar no es un desierto totalmente vacío.",
+    "La llanura que se pierde en el horizonte, sin relieve.",
+    "El cielo calinoso, con polvo en suspensión."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BWk",
+    "Aw",
+    "Csa"
+   ],
+   "clima": "Desierto cálido (BWh). En Jaisalmer, la estación de referencia, llueven 237 mm, casi todos en julio y agosto con el monzón, muy debilitado; enero tiene 16,4 °C y junio, el mes más cálido, 34,4 °C.",
+   "notaKoppen": "La foto no lleva coordenadas: corresponde a la zona de dunas del Rajastán occidental, como la de Jaisalmer.",
+   "localizacion": "Noroeste de la India, en el Rajastán, junto a la frontera de Pakistán.",
+   "preguntas": [
+    {
+     "id": "thar-monzon",
+     "enunciado": "¿Por qué el Thar es un desierto si está en el Asia del monzón?",
+     "opciones": [
+      {
+       "t": "Porque el monzón llega muy debilitado al noroeste: las lluvias disminuyen a lo largo del valle del Ganges y aquí apenas suman 200-250 mm",
+       "r": "El manual sitúa el Thar en el extremo oriental de los desiertos subtropicales afroasiáticos, con menos de 250 mm.",
+       "ok": true
+      },
+      {
+       "t": "Porque está a mucha altitud",
+       "r": "Está a unos 250 m."
+      },
+      {
+       "t": "Porque nunca llega el aire húmedo",
+       "r": "Llega en julio y agosto, pero muy escaso."
+      },
+      {
+       "t": "Porque tiene un clima mediterráneo",
+       "r": "Llueve en verano, no en invierno."
+      }
+     ],
+     "explicacion": [
+      "Comparad en los climogramas Jaisalmer (237 mm) con Nueva Delhi (759 mm) y Calcuta (1.814 mm)."
+     ]
+    },
+    {
+     "id": "thar-uso",
+     "enunciado": "¿Qué aprovechamiento tiene hoy este desierto?",
+     "opciones": [
+      {
+       "t": "Pastoreo de cabras, ovejas y camellos, cultivos de secano en los años de lluvia (mijo) y regadío gracias al canal Indira Gandhi, que trae agua de los ríos del Punyab",
+       "r": "El manual cita las áreas húmedas de los regadíos del desierto de Thar entre los espacios densos de la India.",
+       "ok": true
+      },
+      {
+       "t": "Plantaciones de té",
+       "r": "Necesitan lluvias abundantes."
+      },
+      {
+       "t": "Arrozales inundados por las lluvias",
+       "r": "No hay lluvia suficiente."
+      },
+      {
+       "t": "Nada: está completamente deshabitado",
+       "r": "Tiene población dispersa: el manual le da menos de 5 hab./km² en las zonas más secas."
+      }
+     ],
+     "explicacion": [
+      "Las dunas atraen también un turismo creciente, como el de Jaisalmer."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Desierto del Thar, en el Rajastán occidental (India, 27° N), junto a la frontera de Pakistán.",
+    "b": "Desierto cálido (BWh): unos 200-250 mm concentrados en julio y agosto, con el monzón muy debilitado, y temperaturas muy altas antes de las lluvias (34 °C de media en junio).",
+    "c": "Dunas con matorral espinoso disperso. Pastoreo, mijo de secano en los años lluviosos, regadío del canal Indira Gandhi y turismo."
+   },
+   "manual": "Apartados 1.2.1 y 3.2",
+   "enlaces": [
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climogramas: Jaisalmer, Delhi y Calcuta"
+    }
+   ]
+  },
+  {
+   "id": "ladakh-indo",
+   "parte": "india",
+   "titulo": "Valle del Indo cerca de Leh",
+   "lugar": "Valle del Indo, junto a Leh (Ladakh)",
+   "pais": "India (Ladakh)",
+   "lat": 34.141,
+   "lon": 77.4836,
+   "tolerancia": 200,
+   "estacion": "leh",
+   "foto": {
+    "archivo": "File:Indus Valley near Leh.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Indus_Valley_near_Leh.jpg/1920px-Indus_Valley_near_Leh.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Indus_Valley_near_Leh.jpg",
+    "autor": "KennyOMG",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Panorámica de un valle con un río de varios brazos, bosquetes de chopos y campos verdes junto al agua, y montañas peladas a ambos lados"
+   },
+   "mirar": [
+    "El río Indo, que se divide en varios brazos sobre un lecho de gravas.",
+    "Los chopos y los campos verdes solo junto al agua: son oasis de regadío.",
+    "Las montañas completamente peladas, sin vegetación.",
+    "Los conos de deyección y terrazas al pie de las laderas y algo de nieve en las cumbres."
+   ],
+   "koppen": "BWk",
+   "distractores": [
+    "ET",
+    "Dwb",
+    "Csb"
+   ],
+   "clima": "Desierto frío de alta montaña (BWk). En Leh, a 3.513 m, enero tiene −5,8 °C y julio 22,2 °C, y solo llueven 35 mm al año: el Himalaya detiene el monzón.",
+   "notaKoppen": "Con tan poca lluvia, Leh es un desierto aunque esté a más de 3.500 m. El mapa de Köppen, menos detallado, da BSk en esta zona; las cumbres de alrededor tienen climas de tundra y de hielo (ET, EF).",
+   "localizacion": "Ladakh, en el extremo norte de la India, entre el Himalaya y el Karakórum, en el curso alto del Indo.",
+   "preguntas": [
+    {
+     "id": "ladakh-sequedad",
+     "enunciado": "¿Por qué este valle es tan seco si está junto al Himalaya?",
+     "opciones": [
+      {
+       "t": "Porque está a sotavento: el Himalaya detiene el monzón, que descarga en la vertiente sur, y al otro lado llega aire seco",
+       "r": "Es el contraste entre barlovento y sotavento que explica el manual para la alta montaña.",
+       "ok": true
+      },
+      {
+       "t": "Porque llueve mucho pero el agua se evapora",
+       "r": "Solo llueven 35 mm."
+      },
+      {
+       "t": "Porque es un desierto cálido",
+       "r": "Su media anual es de solo 8 °C."
+      },
+      {
+       "t": "Porque está cerca del mar",
+       "r": "Está a más de 1.000 km del mar."
+      }
+     ],
+     "explicacion": [
+      "Comparad en los climogramas Leh (35 mm) con Cherrapunji (11.176 mm), en la otra vertiente del sistema himalayo."
+     ]
+    },
+    {
+     "id": "ladakh-agricultura",
+     "enunciado": "¿Cómo es la agricultura en este medio?",
+     "opciones": [
+      {
+       "t": "Oasis de montaña: cebada, trigo y forrajes regados con el agua de deshielo, en los conos y terrazas junto al río, con chopos y sauces",
+       "r": "En la alta montaña solo hay cultivos donde llega el agua de los glaciares y la nieve.",
+       "ok": true
+      },
+      {
+       "t": "Arrozales de doble cosecha",
+       "r": "Hace demasiado frío y no hay lluvia."
+      },
+      {
+       "t": "Plantaciones de té",
+       "r": "Necesitan calor y humedad."
+      },
+      {
+       "t": "Bosques explotados para madera",
+       "r": "Las laderas están desnudas."
+      }
+     ],
+     "explicacion": [
+      "El pastoreo de cabras (lana pashmina) y yaks y el turismo completan la economía de Ladakh."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Valle del Indo junto a Leh (34° N), en Ladakh (India), entre el Himalaya y el Karakórum, a unos 3.300-3.500 m.",
+    "b": "Desierto frío de alta montaña (BWk): inviernos muy fríos (−6 °C en enero), veranos templados (22 °C) y apenas 35 mm, por la barrera del Himalaya.",
+    "c": "Montañas sin vegetación y estrechos oasis de regadío junto al río, con chopos, cebada y forrajes. Pastoreo de altura y turismo."
+   },
+   "manual": "Apartados 1.1.1 y 1.2.3",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "altitud",
+     "texto": "Altitud: el Himalaya y el Tíbet"
+    }
+   ]
+  },
+  {
+   "id": "munnar-te",
+   "parte": "india",
+   "titulo": "Plantaciones de té de Munnar",
+   "lugar": "Munnar, en los Ghats occidentales (Kerala)",
+   "pais": "India",
+   "lat": 10.0862,
+   "lon": 77.0753,
+   "tolerancia": 200,
+   "estacion": "trivandrum",
+   "foto": {
+    "archivo": "File:Munnar - Tea Plantations.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Munnar_-_Tea_Plantations.jpg/1920px-Munnar_-_Tea_Plantations.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Munnar_-_Tea_Plantations.jpg",
+    "autor": "Ingo Mehling",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Laderas cubiertas por completo de arbustos de té podados en hileras, con caminos estrechos y casas en lo alto de una colina"
+   },
+   "mirar": [
+    "Los arbustos de té, podados a la misma altura, que cubren laderas enteras.",
+    "Los pasillos estrechos entre las hileras, por donde se recogen las hojas a mano.",
+    "Los pocos árboles de sombra que quedan entre los arbustos.",
+    "El pueblo en lo alto: muchas plantaciones tienen sus propias viviendas para los trabajadores."
+   ],
+   "koppen": "Am",
+   "distractores": [
+    "BSh",
+    "Csb",
+    "Dwa"
+   ],
+   "clima": "Tropical monzónico, más fresco por la altitud. Trivandrum, la estación de referencia en la costa, tiene entre 27 y 29,5 °C todo el año y 1.835 mm, con dos máximos (junio y octubre) y un invierno más seco; en Munnar, a unos 1.500 m, llueve más y hace bastante más fresco.",
+   "notaKoppen": "Trivandrum, en la costa, da Aw. En las montañas de los Ghats llueve más y el mapa de Köppen da Am; en las zonas más altas el clima pasa a ser templado de altura (Cwb).",
+   "localizacion": "Sur de la India, en los Ghats occidentales del estado de Kerala, a unos 1.500 m de altitud.",
+   "preguntas": [
+    {
+     "id": "munnar-plantacion",
+     "enunciado": "¿Qué tipo de agricultura es esta plantación?",
+     "opciones": [
+      {
+       "t": "Una plantación: monocultivo comercial orientado a la exportación, de origen colonial, con mucha mano de obra asalariada y una organización empresarial",
+       "r": "El manual describe las plantaciones como un sistema moderno, a veces considerado un enclave extranjero dentro de las economías del sur de Asia.",
+       "ok": true
+      },
+      {
+       "t": "Agricultura de subsistencia itinerante",
+       "r": "Es un cultivo permanente y comercial."
+      },
+      {
+       "t": "Arrozal familiar",
+       "r": "Es un cultivo arbustivo en laderas."
+      },
+      {
+       "t": "Ganadería extensiva",
+       "r": "No hay ganado."
+      }
+     ],
+     "explicacion": [
+      "Los británicos llevaron el té a la India en el siglo XIX; las montañas permitían cultivarlo a la altitud adecuada."
+     ]
+    },
+    {
+     "id": "munnar-altitud",
+     "enunciado": "¿Por qué se cultiva el té en estas montañas y no en la costa?",
+     "opciones": [
+      {
+       "t": "Porque la altitud da temperaturas más frescas, mucha lluvia y suelos bien drenados en pendiente, condiciones que mejoran la calidad del té",
+       "r": "El manual señala que las áreas de montaña permitieron diversificar la producción de las plantaciones según la altura.",
+       "ok": true
+      },
+      {
+       "t": "Porque en la costa no llueve",
+       "r": "La costa de Kerala recibe más de 1.800 mm."
+      },
+      {
+       "t": "Porque el té necesita heladas",
+       "r": "Las heladas lo dañan."
+      },
+      {
+       "t": "Porque en la montaña no vive nadie",
+       "r": "La plantación necesita mucha mano de obra."
+      }
+     ],
+     "explicacion": [
+      "Hoy la India es el segundo productor mundial de té, tras China (FAOSTAT, 2024)."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Munnar (10° N), en los Ghats occidentales del estado de Kerala, en el sur de la India, a unos 1.500 m.",
+    "b": "Tropical monzónico de montaña: lluvias muy abundantes con el monzón del suroeste y temperaturas suavizadas por la altitud.",
+    "c": "Plantación de té que ha sustituido al bosque de montaña: monocultivo de exportación con mano de obra asalariada, herencia colonial."
+   },
+   "manual": "Apartado 2.2",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=te",
+     "texto": "Producción de té en el mundo"
+    }
+   ]
+  },
+  {
+   "id": "johor-palma",
+   "parte": "india",
+   "titulo": "Plantación de palma aceitera en Johor",
+   "lugar": "Distrito de Mersing (estado de Johor)",
+   "pais": "Malasia",
+   "lat": 2.4055,
+   "lon": 103.8033,
+   "tolerancia": 200,
+   "estacion": "singapur",
+   "foto": {
+    "archivo": "File:Oil palm plantation in Mersing District.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Oil_palm_plantation_in_Mersing_District.jpg/1920px-Oil_palm_plantation_in_Mersing_District.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Mersing_District.jpg",
+    "autor": "Wee Hong",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Hileras regulares de palmeras aceiteras jóvenes sobre un terreno ondulado hasta el horizonte, con colinas de bosque al fondo"
+   },
+   "mirar": [
+    "Las palmeras aceiteras jóvenes, plantadas en hileras regulares.",
+    "La extensión del monocultivo, que llega hasta el horizonte.",
+    "El suelo entre las palmeras, cubierto de hierba y matorral.",
+    "Las colinas del fondo, con restos del bosque ecuatorial."
+   ],
+   "koppen": "Af",
+   "distractores": [
+    "Aw",
+    "Cwa",
+    "BSh"
+   ],
+   "clima": "Ecuatorial (Af). En Singapur, la estación de referencia, la temperatura oscila solo entre 26,8 y 28,6 °C y llueven 2.113 mm, repartidos en todos los meses, con más lluvia en noviembre-enero por el monzón del noreste.",
+   "notaKoppen": "Singapur está a unos 120 km al sur: el clima es el mismo.",
+   "localizacion": "Sur de la península de Malaca, en el estado malasio de Johor, cerca de Singapur.",
+   "preguntas": [
+    {
+     "id": "palma-bosque",
+     "enunciado": "¿Qué había antes en el lugar de esta plantación?",
+     "opciones": [
+      {
+       "t": "Bosque ecuatorial: las plantaciones de caucho y, sobre todo, de palma aceitera se han extendido a costa de la selva de Malasia e Indonesia",
+       "r": "El manual explica que las plantaciones ocuparon grandes extensiones arrebatadas al bosque.",
+       "ok": true
+      },
+      {
+       "t": "Arrozales",
+       "r": "Las plantaciones ocupan sobre todo tierras de bosque."
+      },
+      {
+       "t": "Un desierto",
+       "r": "Con más de 2.000 mm no hay desiertos."
+      },
+      {
+       "t": "Prados de alta montaña",
+       "r": "Es una zona baja y ondulada."
+      }
+     ],
+     "explicacion": [
+      "Indonesia y Malasia producen más de cuatro quintas partes del aceite de palma del mundo (FAOSTAT, 2023)."
+     ]
+    },
+    {
+     "id": "palma-mercado",
+     "enunciado": "¿Para qué mercado se produce el aceite de palma?",
+     "opciones": [
+      {
+       "t": "Sobre todo para la exportación: alimentación, cosmética y biocombustibles en la India, China, Europa y otros países",
+       "r": "Es una agricultura de plantación orientada al mercado exterior, como la que describe el manual.",
+       "ok": true
+      },
+      {
+       "t": "Solo para el consumo de las familias campesinas",
+       "r": "Es una producción industrial para exportar."
+      },
+      {
+       "t": "Para fabricar neumáticos",
+       "r": "Eso es el caucho."
+      },
+      {
+       "t": "Para alimentar al ganado local",
+       "r": "Su destino principal es la exportación de aceite."
+      }
+     ],
+     "explicacion": [
+      "En Malasia muchas antiguas plantaciones de caucho se han convertido en palmerales."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Distrito de Mersing (2° N), en el estado de Johor, en el sur de la península de Malaca (Malasia).",
+    "b": "Ecuatorial (Af): calor constante (unos 27-28 °C) y más de 2.000 mm repartidos en todos los meses.",
+    "c": "Monocultivo de palma aceitera en hileras, que ha sustituido a la selva ecuatorial. Agricultura de plantación para la exportación, con fuerte impacto ambiental."
+   },
+   "manual": "Apartados 2.2 y 5.4",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=palma",
+     "texto": "Producción de aceite de palma en el mundo"
+    }
+   ]
+  },
+  {
+   "id": "bali-terrazas",
+   "parte": "india",
+   "titulo": "Arrozales en terrazas de Jatiluwih",
+   "lugar": "Jatiluwih, en las laderas del monte Batukaru (Bali)",
+   "pais": "Indonesia",
+   "lat": -8.3703,
+   "lon": 115.1312,
+   "tolerancia": 250,
+   "estacion": "surabaya",
+   "foto": {
+    "archivo": "File:Rice terraces on Bali - Jatiluwih Rice Terraces - Indonesia 2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Rice_terraces_on_Bali_-_Jatiluwih_Rice_Terraces_-_Indonesia_2.jpg/1920px-Rice_terraces_on_Bali_-_Jatiluwih_Rice_Terraces_-_Indonesia_2.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rice_terraces_on_Bali_-_Jatiluwih_Rice_Terraces_-_Indonesia_2.jpg",
+    "autor": "Thomas Fuhrmann",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Laderas escalonadas en terrazas de arroz verde que siguen las curvas de nivel, con cocoteros y bosque alrededor"
+   },
+   "mirar": [
+    "Las terrazas de arroz que siguen las curvas de nivel de la ladera.",
+    "El arroz verde, en pleno crecimiento.",
+    "Los cocoteros y los árboles frutales entre las terrazas.",
+    "El bosque en las laderas más empinadas y la neblina del aire húmedo."
+   ],
+   "koppen": "Am",
+   "distractores": [
+    "BSh",
+    "Csa",
+    "Cfb"
+   ],
+   "clima": "Tropical monzónico (Am). Surabaya, la estación de referencia, tiene entre 26,6 y 28,4 °C todo el año y 1.479 mm, con un verano austral muy lluvioso (272 mm en enero) y una estación seca de julio a octubre; en las laderas de Bali, a unos 700 m, llueve bastante más.",
+   "notaKoppen": "Surabaya, en la costa de Java y a unos 280 km, da Aw. En las montañas de Bali el mapa de Köppen da Am.",
+   "localizacion": "Centro-oeste de la isla de Bali (Indonesia), en las laderas de un volcán, a unos 700 m (paisaje cultural del patrimonio mundial).",
+   "preguntas": [
+    {
+     "id": "bali-subak",
+     "enunciado": "¿Cómo se riegan estas terrazas?",
+     "opciones": [
+      {
+       "t": "Con un sistema colectivo de canales y túneles que reparte el agua de los ríos y manantiales del volcán entre los campesinos (el subak, organizado en torno a los templos)",
+       "r": "El manual destaca que las parcelas del arrozal necesitan bordes elevados y control del nivel del agua.",
+       "ok": true
+      },
+      {
+       "t": "Solo con la lluvia, sin ningún canal",
+       "r": "Las terrazas necesitan un control preciso del agua."
+      },
+      {
+       "t": "Con agua desalada del mar",
+       "r": "El agua viene de la montaña."
+      },
+      {
+       "t": "Con pozos profundos en cada parcela",
+       "r": "El riego es por gravedad desde los canales."
+      }
+     ],
+     "explicacion": [
+      "La UNESCO declaró patrimonio mundial el paisaje cultural del subak de Bali en 2012."
+     ]
+    },
+    {
+     "id": "bali-suelos",
+     "enunciado": "¿Qué ventajas tiene este medio para el arroz?",
+     "opciones": [
+      {
+       "t": "Suelos volcánicos muy fértiles, calor todo el año y abundante agua: permiten dos o tres cosechas anuales y densidades muy altas",
+       "r": "El manual cita Java y las islas volcánicas entre las regiones de más alta densidad rural.",
+       "ok": true
+      },
+      {
+       "t": "Suelos arenosos del desierto",
+       "r": "Son suelos volcánicos."
+      },
+      {
+       "t": "Inviernos fríos que matan las plagas",
+       "r": "No hay invierno frío."
+      },
+      {
+       "t": "Grandes llanuras sin pendiente",
+       "r": "Es una ladera de montaña: de ahí las terrazas."
+      }
+     ],
+     "explicacion": [
+      "El manual menciona también las laderas abancaladas de Luzón (Filipinas) como ejemplo de la civilización del arrozal."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Jatiluwih (8° S), en las laderas volcánicas del centro de Bali (Indonesia), a unos 700 m.",
+    "b": "Tropical monzónico (Am): calor todo el año y lluvias abundantes, con un máximo en el verano austral (diciembre-marzo) y una estación más seca de julio a octubre.",
+    "c": "Arrozal en terrazas regado por un sistema colectivo de canales, con cocoteros y bosque en las pendientes. Agricultura intensiva sobre suelos volcánicos, con altas densidades y turismo."
+   },
+   "manual": "Apartados 1.1.1, 2.2 y 3.2",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=arroz",
+     "texto": "Producción de arroz en el mundo"
+    }
+   ]
+  },
+  {
+   "id": "singapur-puerto",
+   "parte": "india",
+   "titulo": "Terminal de contenedores de Singapur",
+   "lugar": "Terminales de Keppel y Tanjong Pagar, en el sur de la isla de Singapur",
+   "pais": "Singapur",
+   "lat": 1.27,
+   "lon": 103.85,
+   "tolerancia": 150,
+   "estacion": "singapur",
+   "foto": {
+    "archivo": "File:Singapore Cargo-Terminal-01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Singapore_Cargo-Terminal-01.jpg/1920px-Singapore_Cargo-Terminal-01.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Singapore_Cargo-Terminal-01.jpg",
+    "autor": "CEphoto, Uwe Aranas",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Hileras de grúas pórtico sobre montones de contenedores de colores, con una avenida arbolada en primer plano"
+   },
+   "mirar": [
+    "Las grúas pórtico que cargan y descargan los buques portacontenedores.",
+    "Las pilas de contenedores de colores, de muchas compañías navieras.",
+    "Las avenidas y los árboles cuidados de la ciudad-Estado.",
+    "El terreno completamente llano: gran parte del puerto está ganado al mar."
+   ],
+   "koppen": "Af",
+   "distractores": [
+    "Aw",
+    "Cfa",
+    "BWh"
+   ],
+   "clima": "Ecuatorial (Af). En Singapur la media anual es de 27,8 °C, con una oscilación de solo 1,8 °C, y llueven 2.113 mm, en todos los meses.",
+   "notaKoppen": "La estación de Changi está en el este de la isla, a unos 18 km del puerto.",
+   "localizacion": "Ciudad-Estado de Singapur, en el extremo sur de la península de Malaca, junto al estrecho de Singapur.",
+   "preguntas": [
+    {
+     "id": "singapur-situacion",
+     "enunciado": "¿Qué explica la importancia de este puerto?",
+     "opciones": [
+      {
+       "t": "Su situación en el estrecho de Malaca, paso obligado entre el océano Índico y el Pacífico, y su papel de puerto de transbordo para todo el Sureste asiático",
+       "r": "El manual recuerda que Singapur funcionaba ya en el siglo XIX como gran almacén y puerto franco.",
+       "ok": true
+      },
+      {
+       "t": "Sus yacimientos de petróleo",
+       "r": "Singapur no tiene petróleo propio, aunque lo refina."
+      },
+      {
+       "t": "Su gran mercado interior",
+       "r": "Tiene solo unos 6 millones de habitantes."
+      },
+      {
+       "t": "La exportación de arroz",
+       "r": "Singapur no tiene agricultura."
+      }
+     ],
+     "explicacion": [
+      "En 2025 Singapur fue el segundo puerto de contenedores del mundo, tras Shanghái (44,7 millones de TEU)."
+     ]
+    },
+    {
+     "id": "singapur-dragon",
+     "enunciado": "¿Qué modelo de desarrollo representa Singapur según el manual?",
+     "opciones": [
+      {
+       "t": "El de uno de los cuatro «dragones»: industria para la exportación con inversión extranjera y, desde los años ochenta, servicios financieros, logística y alta tecnología",
+       "r": "El manual destaca que Singapur ha llegado a la fase más avanzada de la industrialización de la región.",
+       "ok": true
+      },
+      {
+       "t": "Una economía agraria de plantación",
+       "r": "No tiene apenas suelo agrícola."
+      },
+      {
+       "t": "Una economía socialista planificada",
+       "r": "Es una economía abierta y liberal."
+      },
+      {
+       "t": "Una economía basada en el turismo de playa",
+       "r": "El turismo es importante, pero no es la base."
+      }
+     ],
+     "explicacion": [
+      "Es uno de los países con mayor PIB por habitante del mundo."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Puerto de Singapur (1° N), en la ciudad-Estado de Singapur, en el extremo sur de la península de Malaca.",
+    "b": "Ecuatorial (Af): calor constante y lluvias abundantes todo el año.",
+    "c": "Paisaje urbano-portuario sin vegetación natural: terminal de contenedores en terrenos ganados al mar. Muestra la función de Singapur como gran puerto de transbordo y centro logístico y financiero, uno de los «dragones»."
+   },
+   "manual": "Apartado 5.4",
+   "enlaces": [
+    {
+     "pagina": "ciudades.html",
+     "ancla": "mapa",
+     "texto": "Ciudades del Sureste asiático"
+    }
+   ]
+  },
+  {
+   "id": "yangshuo-karst",
+   "parte": "china",
+   "titulo": "Arrozales entre los pitones kársticos de Yangshuo",
+   "lugar": "Yangshuo, cerca de Guilin (Guangxi)",
+   "pais": "China",
+   "lat": 24.78,
+   "lon": 110.49,
+   "tolerancia": 250,
+   "estacion": "canton",
+   "foto": {
+    "archivo": "File:Farm and rice field in Yangshuo, China.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Farm_and_rice_field_in_Yangshuo,_China.jpg/1920px-Farm_and_rice_field_in_Yangshuo,_China.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Farm_and_rice_field_in_Yangshuo,_China.jpg",
+    "autor": "Jan Kranendonk",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Arrozales inundados en el fondo plano de un valle, una casa de campo y, detrás, colinas calizas muy empinadas cubiertas de vegetación que se reflejan en el agua"
+   },
+   "mirar": [
+    "Las colinas calizas de laderas casi verticales: son los pitones o torres del karst.",
+    "Los arrozales encharcados en el fondo plano del valle.",
+    "La casa de campo aislada y la pequeña balsa o río que refleja las colinas.",
+    "La vegetación densa que cubre las colinas: clima cálido y lluvioso."
+   ],
+   "koppen": "Cfa",
+   "distractores": [
+    "Af",
+    "BSk",
+    "Dwa"
+   ],
+   "clima": "Subtropical húmedo de influencia monzónica. Cantón, la estación de referencia, tiene 13,8 °C en enero y 28,9 °C en julio y 1.950 mm, con el máximo en mayo-junio (365 mm) y un invierno más seco.",
+   "notaKoppen": "Cantón, a unos 350 km, da Cwa por la sequedad relativa del invierno. En Guilin y Yangshuo llueve algo más en invierno y el mapa de Köppen da Cfa.",
+   "localizacion": "Sur de China, en la región autónoma de Guangxi, junto al río Li, al sur de Guilin.",
+   "preguntas": [
+    {
+     "id": "karst-origen",
+     "enunciado": "¿Cómo se ha formado este relieve tan peculiar?",
+     "opciones": [
+      {
+       "t": "Por disolución de una gruesa capa de rocas calizas por el agua de lluvia, abundante y cálida: el karst de pitones o de torres",
+       "r": "El manual describe el paisaje kárstico de las mesetas de Yunnan y Guizhou, con calizas de hasta 1.500 m de espesor.",
+       "ok": true
+      },
+      {
+       "t": "Por la erosión del viento",
+       "r": "El viento no talla torres en las calizas."
+      },
+      {
+       "t": "Por la acción de antiguos glaciares",
+       "r": "Aquí nunca hubo glaciares de ese tipo."
+      },
+      {
+       "t": "Por volcanes recientes",
+       "r": "No son volcanes, sino restos de roca caliza."
+      }
+     ],
+     "explicacion": [
+      "El manual cita Guilin como ejemplo célebre, aunque lo sitúa en Guizhou: está en Guangxi."
+     ]
+    },
+    {
+     "id": "karst-arroz",
+     "enunciado": "¿Qué agricultura domina en estos valles?",
+     "opciones": [
+      {
+       "t": "El arroz de regadío, con dos cosechas al año, propio de la China meridional, al sur de la línea Qinling-Huai He",
+       "r": "El manual opone la China del arroz, al sur, a la China del trigo, al norte.",
+       "ok": true
+      },
+      {
+       "t": "El trigo de secano",
+       "r": "Domina en la China del Norte."
+      },
+      {
+       "t": "El pastoreo nómada",
+       "r": "Es propio de la China occidental."
+      },
+      {
+       "t": "Los oasis de regadío del desierto",
+       "r": "Están en el Xinjiang."
+      }
+     ],
+     "explicacion": [
+      "El manual cita las pequeñas depresiones kársticas de Yunnan, Guizhou y Guangxi entre las áreas densamente pobladas de la China interior."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Yangshuo (25° N), junto al río Li, al sur de Guilin, en la región autónoma de Guangxi (sur de China).",
+    "b": "Subtropical húmedo de influencia monzónica (Cfa): inviernos suaves, veranos calurosos y unos 1.900 mm con máximo en primavera y verano.",
+    "c": "Relieve kárstico de pitones cubiertos de bosque y, en el fondo de los valles, arrozales de regadío con doble cosecha y casas dispersas. Hoy es también un gran destino turístico."
+   },
+   "manual": "Apartados 1.1.2 y 2.3.1",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "agro",
+     "texto": "Sistemas agrarios: la China del arroz y la del trigo"
+    }
+   ]
+  },
+  {
+   "id": "loess-shaanxi",
+   "parte": "china",
+   "titulo": "Viviendas excavadas en el loess del norte de Shaanxi",
+   "lugar": "Meseta de loess, en el norte de la provincia de Shaanxi",
+   "pais": "China",
+   "lat": 36.6,
+   "lon": 109.5,
+   "tolerancia": 400,
+   "estacion": "pekin",
+   "foto": {
+    "archivo": "File:Shaanxi landscape IGP4861.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Shaanxi_landscape_IGP4861.jpg/1920px-Shaanxi_landscape_IGP4861.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Shaanxi_landscape_IGP4861.jpg",
+    "autor": "w0zny",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Ladera de tierra amarillenta con una hilera de viviendas de arcos excavadas en ella, matorral, árboles dispersos y pequeñas terrazas"
+   },
+   "mirar": [
+    "Las viviendas excavadas en la ladera, con fachadas de arcos: son las yaodong.",
+    "El color amarillento de la tierra: es loess, un limo depositado por el viento.",
+    "Las pequeñas terrazas y los taludes que frenan la erosión.",
+    "La vegetación escasa: matorral y árboles dispersos, muchos plantados."
+   ],
+   "koppen": "BSk",
+   "distractores": [
+    "BWh",
+    "Cfa",
+    "Dfc"
+   ],
+   "clima": "Semiárido frío de influencia monzónica (BSk). Pekín, la estación de referencia, tiene −2,7 °C en enero y 27,2 °C en julio y solo 528 mm, casi todos en verano (170 mm en julio); en la meseta de loess el invierno es todavía más frío y la lluvia, de 400 a 600 mm, muy irregular.",
+   "notaKoppen": "Pekín está a unos 700 km al este y da también BSk, en el límite con el continental de invierno seco (Dwa). La foto no lleva coordenadas precisas.",
+   "localizacion": "Norte de China, en la meseta de loess entre los montes Qinling y las tierras altas de Mongolia (provincia de Shaanxi).",
+   "preguntas": [
+    {
+     "id": "loess-origen",
+     "enunciado": "¿Qué es el loess y qué problema plantea?",
+     "opciones": [
+      {
+       "t": "Un limo fino depositado por el viento desde los desiertos del interior de Asia; es fértil pero se erosiona con facilidad, y el Huang He (río Amarillo) arrastra enormes cantidades de él",
+       "r": "El manual describe estas mesetas de unos 300.000 km², muy modeladas por la erosión fluvial y eólica.",
+       "ok": true
+      },
+      {
+       "t": "Una roca volcánica muy dura",
+       "r": "Es un sedimento blando."
+      },
+      {
+       "t": "Arena de playa",
+       "r": "Es un depósito eólico interior."
+      },
+      {
+       "t": "Hielo fósil",
+       "r": "No tiene nada que ver con el hielo."
+      }
+     ],
+     "explicacion": [
+      "El color del Huang He se debe al loess que lleva en suspensión, que luego deposita en la Gran Llanura del Norte."
+     ]
+    },
+    {
+     "id": "loess-agricultura",
+     "enunciado": "¿Qué agricultura tradicional ha tenido esta región?",
+     "opciones": [
+      {
+       "t": "Cereales de secano de verano (mijo, trigo, maíz) en terrazas, con riesgo de sequía; las viviendas excavadas aprovechan el aislamiento térmico del loess",
+       "r": "El manual recuerda que el mijo fue durante milenios el cultivo tradicional de la China del Norte.",
+       "ok": true
+      },
+      {
+       "t": "Arroz con triple cosecha",
+       "r": "No hay agua ni calor suficientes."
+      },
+      {
+       "t": "Plantaciones de té y caucho",
+       "r": "Son propias del sur tropical."
+      },
+      {
+       "t": "Pastoreo de yaks",
+       "r": "Es propio del Tíbet."
+      }
+     ],
+     "explicacion": [
+      "Desde 1999 China ha reforestado gran parte de las laderas más pendientes para frenar la erosión."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Meseta de loess del norte de Shaanxi (unos 37° N), en el curso medio del Huang He, en el norte de China.",
+    "b": "Semiárido frío de influencia monzónica (BSk): inviernos fríos y secos, veranos cálidos con lluvias escasas e irregulares (400-600 mm).",
+    "c": "Laderas de loess muy erosionadas, con terrazas, matorral y repoblaciones; viviendas excavadas (yaodong). Agricultura de secano de mijo, trigo y maíz, con riesgo de sequía y de erosión."
+   },
+   "manual": "Apartados 1.1 (figura 5.1) y 2.3.1",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "relieve",
+     "texto": "Relieve de China: las mesetas de loess"
+    }
+   ]
+  },
+  {
+   "id": "yamdrok-yak",
+   "parte": "china",
+   "titulo": "Yak junto al lago Yamdrok",
+   "lugar": "Lago Yamdrok, al sur de Lhasa (Tíbet)",
+   "pais": "China (Tíbet)",
+   "lat": 28.95,
+   "lon": 90.7,
+   "tolerancia": 250,
+   "estacion": "lhasa",
+   "foto": {
+    "archivo": "File:Yak near Yamdrok Lake.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Yak_near_Yamdrok_Lake.jpg/1920px-Yak_near_Yamdrok_Lake.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Yak_near_Yamdrok_Lake.jpg",
+    "autor": "Memes",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Panorámica de un gran lago de aguas tranquilas entre montañas con nieve en las cumbres; en primer plano, un yak con montura pasta en un prado sin árboles"
+   },
+   "mirar": [
+    "El yak, el animal de la alta montaña tibetana (este lleva una montura para los turistas).",
+    "Los prados de hierba corta, sin un solo árbol.",
+    "La nieve en las cumbres a comienzos de septiembre.",
+    "El gran lago de aguas tranquilas, a unos 4.400 m."
+   ],
+   "koppen": "Dwc",
+   "distractores": [
+    "BWh",
+    "Cfa",
+    "Af"
+   ],
+   "clima": "Clima de alta montaña de la meseta del Tíbet. Lhasa, la estación de referencia, a 3.650 m, tiene −0,3 °C en enero y 16,7 °C en junio, y 473 mm, casi todos en verano con el último aliento del monzón; junto al lago, 800 m más arriba, los veranos son más cortos y frescos.",
+   "notaKoppen": "Lhasa da Cwb. A la altitud del lago el invierno es más frío y el mapa de Köppen da Dwc (invierno seco y verano corto); las cumbres tienen clima de tundra o de hielo.",
+   "localizacion": "Sur del Tíbet (China), en la meseta del Tíbet, entre Lhasa y el Himalaya.",
+   "preguntas": [
+    {
+     "id": "tibet-sin-arboles",
+     "enunciado": "¿Por qué no hay árboles en este paisaje?",
+     "opciones": [
+      {
+       "t": "Por la altitud (unos 4.400 m): los veranos son demasiado cortos y frescos para el bosque, y solo crecen prados de alta montaña",
+       "r": "El manual explica el escalonamiento térmico de la alta montaña: los climas templados fríos llegan a unos 5.000 m y las nieves perpetuas empiezan por encima.",
+       "ok": true
+      },
+      {
+       "t": "Por la tala de los árboles para hacer leña",
+       "r": "El clima no permite el bosque."
+      },
+      {
+       "t": "Porque es un desierto cálido",
+       "r": "Es un medio frío."
+      },
+      {
+       "t": "Porque el suelo es arena de dunas",
+       "r": "Son prados sobre suelos de montaña."
+      }
+     ],
+     "explicacion": [
+      "Comparad el climograma de Lhasa con el de Cantón: la altitud transforma por completo el clima a la misma latitud."
+     ]
+    },
+    {
+     "id": "tibet-economia",
+     "enunciado": "¿Qué actividad económica tradicional muestra la foto?",
+     "opciones": [
+      {
+       "t": "El pastoreo de altura de yaks, ovejas y cabras, a menudo trashumante, propio de la China occidental casi vacía; hoy se suma el turismo",
+       "r": "El manual describe la China occidental como un espacio inmenso, árido y montañoso, con solo el 10 % de la población.",
+       "ok": true
+      },
+      {
+       "t": "El cultivo de arroz",
+       "r": "Hace demasiado frío."
+      },
+      {
+       "t": "La industria pesada",
+       "r": "La industria se concentra en la China oriental."
+      },
+      {
+       "t": "Las plantaciones de té",
+       "r": "El té se cultiva en el sur, a menor altitud."
+      }
+     ],
+     "explicacion": [
+      "En los valles más bajos del Tíbet, como el de Lhasa, se cultiva cebada."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Lago Yamdrok (29° N), en el sur del Tíbet (China), a unos 4.400 m, entre Lhasa y el Himalaya.",
+    "b": "Clima de alta montaña: inviernos muy fríos y secos, veranos cortos y frescos con lluvias escasas del monzón; nieve posible en cualquier época.",
+    "c": "Prados de alta montaña sin árboles. Pastoreo de yaks, ovejas y cabras y, hoy, turismo. Espacio casi vacío de la China occidental."
+   },
+   "manual": "Apartados 1.1.1, 1.2.3 y 3.2",
+   "enlaces": [
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climogramas: Lhasa frente a Cantón"
+    }
+   ]
+  },
+  {
+   "id": "turfan-vinedos",
+   "parte": "china",
+   "titulo": "Viñedos al pie de las dunas de Kumtag",
+   "lugar": "Shanshan, al este de Turfán (Xinjiang)",
+   "pais": "China",
+   "lat": 42.856,
+   "lon": 90.2687,
+   "tolerancia": 250,
+   "estacion": "turfan",
+   "foto": {
+    "archivo": "File:中国新疆吐鲁番地区鄯善县，库木塔格沙漠 China Turfan, Shanshan Kumu Tage de - panoramio (28).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%90%90%E9%B2%81%E7%95%AA%E5%9C%B0%E5%8C%BA%E9%84%AF%E5%96%84%E5%8E%BF%EF%BC%8C%E5%BA%93%E6%9C%A8%E5%A1%94%E6%A0%BC%E6%B2%99%E6%BC%A0_China_Turfan,_Shanshan_Kumu_Tage_de_-_panoramio_(28).jpg/1920px-%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%90%90%E9%B2%81%E7%95%AA%E5%9C%B0%E5%8C%BA%E9%84%AF%E5%96%84%E5%8E%BF%EF%BC%8C%E5%BA%93%E6%9C%A8%E5%A1%94%E6%A0%BC%E6%B2%99%E6%BC%A0_China_Turfan,_Shanshan_Kumu_Tage_de_-_panoramio_(28).jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%90%90%E9%B2%81%E7%95%AA%E5%9C%B0%E5%8C%BA%E9%84%AF%E5%96%84%E5%8E%BF%EF%BC%8C%E5%BA%93%E6%9C%A8%E5%A1%94%E6%A0%BC%E6%B2%99%E6%BC%A0_China_Turfan,_Shanshan_Kumu_Tage_de_-_panoramio_(28).jpg",
+    "autor": "罗布泊",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "Viñedo verde con una valla de madera en primer plano, chopos detrás y, al fondo, grandes dunas de arena bajo un cielo despejado"
+   },
+   "mirar": [
+    "El viñedo verde, con las cepas en espaldera, junto a una valla de madera.",
+    "Los chopos que protegen los cultivos del viento.",
+    "Las grandes dunas del desierto de Kumtag justo detrás del oasis.",
+    "El cielo despejado y la luz intensa: casi nunca llueve."
+   ],
+   "koppen": "BWk",
+   "distractores": [
+    "BWh",
+    "BSk",
+    "Dwa"
+   ],
+   "clima": "Desierto de invierno frío (BWk). En Turfán, la estación de referencia, solo llueven 15 mm al año; enero tiene −6,7 °C y julio 33,1 °C, casi 40 °C de amplitud anual.",
+   "notaKoppen": "Turfán está a unos 90 km al oeste, en la misma depresión.",
+   "localizacion": "Depresión de Turfán, en el Xinjiang (noroeste de China), al pie del Tian Shan oriental.",
+   "preguntas": [
+    {
+     "id": "turfan-agua",
+     "enunciado": "Con 15 mm de lluvia al año, ¿cómo se riegan estos viñedos?",
+     "opciones": [
+      {
+       "t": "Con el agua de la nieve y los glaciares del Tian Shan, que llega por galerías subterráneas (karez, como los qanats iraníes) y por pozos y canales",
+       "r": "El manual explica que la población del Xinjiang se concentra en los oasis al pie de las montañas.",
+       "ok": true
+      },
+      {
+       "t": "Con la lluvia del monzón",
+       "r": "El monzón no llega al Xinjiang."
+      },
+      {
+       "t": "Con agua desalada del mar",
+       "r": "Está a miles de kilómetros del mar."
+      },
+      {
+       "t": "No se riegan: la vid resiste sin agua",
+       "r": "Sin riego no hay ningún cultivo."
+      }
+     ],
+     "explicacion": [
+      "Los karez son galerías excavadas con una ligera pendiente que llevan el agua subterránea desde el pie de las montañas sin que se evapore."
+     ]
+    },
+    {
+     "id": "turfan-uvas",
+     "enunciado": "¿Por qué son famosas las uvas y las pasas de Turfán?",
+     "opciones": [
+      {
+       "t": "Por el verano muy caluroso, seco y soleado, que madura la uva y permite secarla al aire en casetas de ladrillo calado",
+       "r": "La depresión de Turfán es la más cálida de China en verano.",
+       "ok": true
+      },
+      {
+       "t": "Por las lluvias abundantes de verano",
+       "r": "Casi no llueve."
+      },
+      {
+       "t": "Por los inviernos templados",
+       "r": "Los inviernos son muy fríos."
+      },
+      {
+       "t": "Porque se cultivan bajo invernadero",
+       "r": "Se cultivan al aire libre, con riego."
+      }
+     ],
+     "explicacion": [
+      "El manual da para Turfán una amplitud de 49 °C y 50-100 mm; las normales de 1991-2020 dan casi 40 °C y 15 mm."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Shanshan (43° N), en la depresión de Turfán, en el Xinjiang (noroeste de China), al pie del Tian Shan.",
+    "b": "Desierto de invierno frío (BWk): lluvias casi nulas (15 mm), inviernos muy fríos (−7 °C) y veranos muy calurosos (33 °C de media en julio), por la continentalidad extrema y el abrigo de las montañas.",
+    "c": "Oasis de regadío con viñedos y chopos junto a un mar de dunas. Uvas y pasas, algodón y frutales, regados con agua de las montañas por karez, pozos y canales."
+   },
+   "manual": "Apartados 1.2.1 y 3.2",
+   "enlaces": [
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Turfán"
+    }
+   ]
+  },
+  {
+   "id": "pudong",
+   "parte": "china",
+   "titulo": "Rascacielos de Lujiazui, en Pudong",
+   "lugar": "Lujiazui (Pudong), vistos desde el Bund, en Shanghái",
+   "pais": "China",
+   "lat": 31.2368,
+   "lon": 121.4871,
+   "tolerancia": 150,
+   "estacion": "shanghai",
+   "foto": {
+    "archivo": "File:Shanghai, China skyline.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Shanghai,_China_skyline.jpg/1920px-Shanghai,_China_skyline.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Shanghai,_China_skyline.jpg",
+    "autor": "Quintin Soloviev",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Rascacielos de un distrito financiero al otro lado de un río ancho, entre ellos una torre de televisión con esferas y una torre retorcida muy alta"
+   },
+   "mirar": [
+    "La torre de televisión Perla de Oriente, con sus esferas, a la izquierda.",
+    "La Torre de Shanghái, retorcida, la más alta de China, y a su lado el Centro Financiero Mundial y la torre Jin Mao.",
+    "El río Huangpu, ancho y navegable, que separa el Bund del nuevo distrito.",
+    "El cielo gris y calinoso de una gran ciudad industrial."
+   ],
+   "koppen": "Cfa",
+   "distractores": [
+    "Dwa",
+    "Csa",
+    "Am"
+   ],
+   "clima": "Subtropical húmedo, el clima «chino» (Cfa). En Shanghái el mes más frío tiene 4,9 °C y el más cálido 28,8 °C, y llueven 1.236 mm, con el máximo en junio-agosto.",
+   "notaKoppen": "La estación de Baoshan está en el norte del municipio, a unos 20 km.",
+   "localizacion": "Shanghái, en la desembocadura del Yangtsé, en la costa oriental de China.",
+   "preguntas": [
+    {
+     "id": "pudong-apertura",
+     "enunciado": "¿Qué representa Pudong en la historia económica reciente de China?",
+     "opciones": [
+      {
+       "t": "La apertura de la economía china: en 1990 se abrió como nueva área de desarrollo y hoy es el gran centro financiero de China",
+       "r": "El manual relaciona la apertura iniciada en 1979 con los espacios abiertos de la costa, como el delta del Yangtsé.",
+       "ok": true
+      },
+      {
+       "t": "La industria pesada de la época soviética",
+       "r": "Esa industria está sobre todo en el noreste."
+      },
+      {
+       "t": "El turismo de playa",
+       "r": "Es un distrito financiero y de negocios."
+      },
+      {
+       "t": "Una zona agrícola reconvertida en parque natural",
+       "r": "Eran campos y almacenes convertidos en un distrito de rascacielos."
+      }
+     ],
+     "explicacion": [
+      "Antes de 1990, en la orilla de Pudong apenas había campos, almacenes y astilleros."
+     ]
+    },
+    {
+     "id": "pudong-red",
+     "enunciado": "¿Qué papel tiene Shanghái en la red urbana china?",
+     "opciones": [
+      {
+       "t": "Es la mayor ciudad de China (29,6 millones según la ONU), su primer puerto, el del mayor tráfico de contenedores del mundo, y la cabeza del delta del Yangtsé",
+       "r": "El manual la cita como primer puerto de China y una de las ciudades con más de diez millones de habitantes.",
+       "ok": true
+      },
+      {
+       "t": "Es la capital política del país",
+       "r": "La capital es Pekín."
+      },
+      {
+       "t": "Es una ciudad pequeña en declive",
+       "r": "Es una de las mayores ciudades del mundo."
+      },
+      {
+       "t": "Es una ciudad del interior, sin puerto",
+       "r": "Está en la desembocadura del Yangtsé."
+      }
+     ],
+     "explicacion": [
+      "En 2025 el puerto de Shanghái superó los 55 millones de TEU por decimosexto año seguido como primero del mundo."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Shanghái (31° N), en la desembocadura del Yangtsé, en la costa oriental de China; el distrito de Pudong, en la orilla este del río Huangpu.",
+    "b": "Subtropical húmedo (Cfa), el clima «chino»: inviernos suaves (5 °C), veranos calurosos y húmedos (29 °C) y unos 1.200 mm con máximo en verano.",
+    "c": "Paisaje urbano de rascacielos, sin vegetación natural. Distrito financiero creado con la apertura de los años noventa; Shanghái es la mayor ciudad, el primer puerto y el gran centro financiero de China."
+   },
+   "manual": "Apartados 3.3.2, 6.1.3.1 y 6.2",
+   "enlaces": [
+    {
+     "pagina": "ciudades.html",
+     "ancla": "mapa",
+     "texto": "Ciudades de China: el delta del Yangtsé"
+    }
+   ]
+  }
+ ]
+}
