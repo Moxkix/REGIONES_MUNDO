@@ -115,6 +115,32 @@ mapshaper relieve_suave.json -simplify 15% keep-shapes -o format=topojson quanti
 
 Los datos por provincia y estado (`regiones/asia-meridional-oriental/datos/estados.json`) proceden del *China Statistical Yearbook 2025* de la Oficina Nacional de Estadística de China (población a fin de 2024, población urbana, encuesta por muestreo de 2024 y PIB regional de 2024) y del censo de 2010; para la India, de los censos de 2001 y 2011, la proyección de población a 2023 del Ministerio de Sanidad, el producto neto estatal de 2022-23 (MoSPI) y la encuesta NFHS-5 (2019-2021). Las fuentes completas están en el propio archivo.
 
+## Capas de África
+
+`africa_capas.py` prepara las capas del capítulo 6 en una rejilla de 10' (unos 18 km) sobre la ventana 26° O-64° E, 36° S-38° N:
+
+- **Relieve (`relieve.json`):** grandes unidades de la figura 6.1 del manual: Tierras Altas y Tierras Bajas, separadas por la línea de la figura (lista `LIMITE`); en las Tierras Bajas, mesetas y macizos del zócalo (más de 900 m) y cuencas sedimentarias; las mesetas basálticas de Etiopía y Lesoto y los grandes volcanes; las fosas del Rift (las partes de las regiones del Rift de Natural Earth más bajas que su entorno); el Atlas, la cordillera del Cabo y las llanuras de menos de 150 m. Las cuencas del Chad, el Níger, el Sudán, el lago Victoria y el Kalahari y la cordillera del Cabo están trazadas a mano (`A_MANO`). Altitudes de ETOPO1 remuestreadas a 10' por Fatiando a Terra.
+- **Altitud (`altitud.json`):** seis pisos (menos de 200 m, 200-500, 500-1.000, 1.000-1.500, 1.500-2.500 y más de 2.500 m).
+- **Formaciones vegetales (`vegetacion.json`) y regiones agrarias (`agro.json`):** esquemas propios que asignan a cada tipo de Köppen, según la altitud y la latitud, la formación de la figura 6.7 y la región agraria de la figura 6.10. Los regadíos (Nilo, Gezira, delta interior del Níger, valle del Senegal) y las grandes áreas de plantación están trazados a mano.
+- **Puntos y líneas (`puntos.json`, `lineas.json`):** picos y volcanes, ciudades, cuencas, centros industriales (apartado 6.2 y figura 6.11), recursos (apartado 5 y figura 6.11), ejes del Rift, límite entre Tierras Altas y Bajas y línea del Camerún.
+
+```
+python3 herramientas/koppen_region.py kgcpy/kmz_int_reshape.png k_af.geojson --bbox -26 -36 64 38 --factor 8
+python3 herramientas/africa_capas.py paises_africa.geojson earth-topography-10arcmin.nc k_af.geojson \
+    ne_10m_geography_regions_polys.geojson ne_50m_rivers_lake_centerlines.geojson carpeta_temporal
+python3 herramientas/africa_capas.py --puntos carpeta_temporal
+python3 herramientas/suavizar_topojson.py relieve.json relieve_suave.json 2
+mapshaper relieve_suave.json -simplify 3% keep-shapes -o format=topojson quantization=1e5 relieve.json
+```
+
+Las otras capas se simplifican igual (altitud, 2 %; vegetación y regiones agrarias, 4 %). El clima se recorta con la unión de los países africanos (`mapshaper paises_africa.geojson -dissolve`) y se simplifica al 25 %. Los datos de la región se generaron así:
+
+- **Datos por país (`datos/paises.json`):** WPP 2024, WUP 2025, Banco Mundial (actualización del 11 de noviembre de 2026) y PNUD (Informe sobre Desarrollo Humano 2026), descargados con el navegador porque sus servidores no admiten descargas automáticas. Somalilandia lleva las tasas de Somalia, sin población, para que el mapa no quede en blanco. El Sáhara Occidental usa la superficie de la División de Estadística de la ONU (266.000 km²).
+- **Climogramas (`datos/estaciones.json`):** normales 1991-2020 de la OMM publicadas por la NOAA. Solo 30 países africanos las tienen (faltan la RDC, Kenia, Etiopía, Angola, Mozambique y otros, y Nigeria y Camerún no tienen temperaturas): cuatro estaciones de la figura 6.5 se han sustituido por otras próximas (Duala por Makoua, Ibadán por Bohicon, Beira por Mahajanga y Tombuctú por Mopti).
+- **Producción:** no se han añadido productos nuevos (mandioca, ñame, cacahuete, platino, diamantes, manganeso, cromo, fosfatos) porque la API de FAOSTAT no admite consultas desde el navegador. El platino se sustituye por el paladio del USGS, que sale de los mismos yacimientos.
+- **Energía:** el Energy Institute solo desglosa el consumo de Sudáfrica, Egipto, Argelia y Marruecos; el resto se ve en el conjunto de África (`AFRICA`).
+- **Población:** el agregado de América del Norte se llama ahora `AMN`, porque `NAM` es Namibia; `poblacion_wpp.py`, `poblacion.js` y la configuración de Norteamérica ya lo usan.
+
 ## Energía
 
 Descargad `owid-energy-data.csv` de <https://github.com/owid/energy-data> y ejecutad:
@@ -160,4 +186,4 @@ La ONU publica las ciudades solo en Excel. `wup2025/extraer.js` se pega en la co
 python3 herramientas/ciudades_wup.py
 ```
 
-Escribe `datos/ciudades/ciudades.json`, `urbanizacion.json` y `tamano.json` usando la población de `datos/poblacion/`. En Asia la ONU repite muchos nombres de ciudad (hay varias Suzhou, Fuyang o Yingkou): `extraer.js` agrupa esas ciudades por su código (`City_Code`) y `ciudades_wup.py` las distingue con el diccionario `HOMONIMOS`. Para no cargar decenas de miles de ciudades chinas e indias, de los países de Asia meridional y oriental solo se guardan las de 500.000 habitantes o más, las capitales y las tres mayores de cada país. El guion traduce los nombres de las ciudades más citadas y da nombre a los núcleos que la ONU deja sin nombre o separa de su ciudad (por ejemplo, las dos orillas de Krasnoyarsk). Para una región nueva, añadid sus países a la lista `PAISES` de `extraer.js`.
+Escribe `datos/ciudades/ciudades.json`, `urbanizacion.json` y `tamano.json` usando la población de `datos/poblacion/`. En Asia la ONU repite muchos nombres de ciudad (hay varias Suzhou, Fuyang o Yingkou): `extraer.js` agrupa esas ciudades por su código (`City_Code`) y `ciudades_wup.py` las distingue con el diccionario `HOMONIMOS`. Para no cargar decenas de miles de ciudades chinas e indias, de los países de Asia meridional y oriental solo se guardan las de 500.000 habitantes o más, las capitales y las tres mayores de cada país. El guion traduce los nombres de las ciudades más citadas y da nombre a los núcleos que la ONU deja sin nombre o separa de su ciudad (por ejemplo, las dos orillas de Krasnoyarsk). De África se guardan, con la misma regla, las ciudades de 500.000 habitantes o más, las capitales y las tres mayores de cada país (390). Los agregados africanos de la ONU llevan los códigos `AFR`, `SSA`, `AFN`, `AFO`, `AFC`, `AFE` y `AFS` (no `MAF`, que es San Martín). El criterio de la ONU convierte en «ciudades» algunas áreas rurales muy densas: Luxor, en el Alto Egipto, pasa de 4 millones. Para una región nueva, añadid sus países a la lista `PAISES` de `extraer.js`.

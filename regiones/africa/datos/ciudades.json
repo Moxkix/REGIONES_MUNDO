@@ -1,0 +1,309 @@
+{
+ "afirmaciones": [
+  {
+   "texto": "África es el continente menos urbanizado del mundo (40%), aunque actualmente el ritmo de crecimiento de la población urbana alcanza casi el 4% anual",
+   "apartado": "3.4",
+   "hoy": "Según las World Urbanization Prospects 2025 de la ONU (definiciones nacionales de lo urbano), el 46,4 % de los africanos vivía en ciudades en 2025, frente al 57,8 % del mundo: sigue siendo el continente menos urbanizado. La población urbana creció un 3,3 % anual entre 2020 y 2025 (cálculo propio con las WUP 2025 y las World Population Prospects 2024).",
+   "nota": "La revisión de 2025 sitúa el dato de 2015 en el 42,3 %. La ONU prevé que en 2050 casi seis de cada diez africanos vivan en ciudades (59,7 %)."
+  },
+  {
+   "texto": "En 1950, dos ciudades superaban la cifra de 1 millón de habitantes, en 1960 eran tres, en la década de los noventa seis aglomeraciones urbanas sobrepasaba los 2,5 millones (El Cairo, Lagos, Kinshasa, Casablanca, Alejandría y Abidján). En 2015, ya se contabilizan más de 15 ciudades que superan esta cifra",
+   "apartado": "3.4",
+   "hoy": "Con el criterio común de la ONU (World Urbanization Prospects 2025, que delimita cada ciudad por la densidad de población), 6 ciudades africanas pasaban de 2,5 millones en 1990 y 37 en 2025; 88 superan el millón. Cuatro pasan de 10 millones: El Cairo (25,6 millones), Lagos (12,8), Luanda (11,4) y Kinsasa (10,9).",
+   "nota": "En 1990, según la ONU, la sexta no era Abiyán sino Jartum. El criterio de densidad incluye en algunas «ciudades» áreas rurales muy pobladas: Luxor (4,2 millones) abarca buena parte del valle del Nilo en el Alto Egipto, y Onitsha y Owerri son conurbaciones del sureste de Nigeria."
+  },
+  {
+   "texto": "Es patente la inexistencia de una red urbana integrada y una cada vez mayor marcada macrocefalia, características del mundo subdesarrollado. La gran ciudad anula a las otras ciudades por su crecimiento y por las funciones económicas y administrativas",
+   "apartado": "3.4",
+   "hoy": "Con los datos de la ONU para 2025, la mayor ciudad multiplica por más de ocho a la segunda en Angola (Luanda, 8,9 veces Lubango), Tanzania (Dar es Salaam, 8,1), Costa de Marfil (Abiyán, 9,1), Guinea (Conakri, 9,2), Malí (Bamako, 10,9), Etiopía (Adís Abeba, 11,5) y Uganda (Kampala, 12,8). Nigeria (Lagos, 2,3 veces Onitsha), Egipto (3,5) y Sudáfrica (1,6) tienen redes urbanas más equilibradas.",
+   "nota": "Comparad estos países en la pestaña «Jerarquía urbana» con la regla rango-tamaño."
+  },
+  {
+   "texto": "En la región de África septentrional y meridional se registran los mayores valores (entre el 50 y 60%). En algunos países supera el 60% (Gabón, 86%; Argelia, 73%; Túnez, 66%; Libia, 78%, o Botswana y Sudáfrica con 62% de población urbana)",
+   "apartado": "3.4",
+   "hoy": "WUP 2025, población urbana en 2025: norte de África, 52,4 %; África austral, 62,2 %. Gabón, 92,1 %; Argelia, 75,8 %; Túnez, 70,7 %; Libia, 87,9 %; Botsuana, 68,0 %; Sudáfrica, 63,8 %.",
+   "nota": "Las subregiones son las de la ONU: el norte de África incluye Sudán, mucho más rural, y el África austral son solo cinco países (Sudáfrica, Namibia, Botsuana, Lesoto y Esuatini)."
+  },
+  {
+   "texto": "En la mayoría de los países costeros occidentales [...] se registra un fuerte desarrollo de las zonas costeras y de las ciudades allí instaladas, como es el caso de Senegal (Dakar), 47%; Costa de Márfil (Abidján), 53%; Ghana (Accra), 51%; Nigeria (Lagos), 50%; Camerún (Douala), 52%",
+   "apartado": "3.4",
+   "hoy": "WUP 2025, población urbana en 2025: Senegal, 55,8 %; Costa de Marfil, 54,5 %; Ghana, 58,9 %; Nigeria, 63,8 %; Camerún, 55,7 %. El conjunto de África occidental pasa del 50 %.",
+   "nota": "Nigeria es el país que más se ha urbanizado de este grupo en diez años."
+  },
+  {
+   "texto": "La región del Sahel y una franja que se extiende en la región oriental del continente, desde Etiopía a Mozambique [...] Países como Burkina Faso (27%), Níger (22%), Burundi (10%), Etiopía (17%), Kenya (24%), Malawi (16%), Rwanda (17%), Uganda (18%) o Chad (22%) no alcanzan el 30% de población urbana",
+   "apartado": "3.4",
+   "hoy": "WUP 2025, población urbana en 2025: Burkina Faso, 28,9 %; Níger, 18,4 %; Burundi, 25,7 %; Etiopía, 24,1 %; Kenia, 32,2 %; Malaui, 17,6 %; Ruanda, 30,9 %; Uganda, 31,9 %; Chad, 27,6 %. África oriental en conjunto, 32,0 %.",
+   "nota": "Las cifras de la ONU no siempre coinciden con las del manual, que proceden del Population Reference Bureau: para la ONU, el Níger tenía un 16 % de población urbana en 2015, no un 22 %. Kenia, Ruanda y Uganda ya superan el 30 %."
+  }
+ ],
+ "cuadros": [
+  {
+   "titulo": "Cuadro 6.5. Grandes ciudades y aglomeraciones en África",
+   "columnas": [
+    "Ciudad (manual)",
+    "Aglomeración (manual)"
+   ],
+   "columnaHoy": "Oficial (último censo)",
+   "escalaDatos": 1000,
+   "filas": [
+    {
+     "nombre": "El Cairo",
+     "manual": [
+      6758581,
+      11893000
+     ],
+     "hoy": null,
+     "wup": "EGY|El Cairo"
+    },
+    {
+     "nombre": "Lagos",
+     "manual": [
+      null,
+      11223000
+     ],
+     "hoy": null,
+     "wup": "NGA|Lagos"
+    },
+    {
+     "nombre": "Kinsasa",
+     "manual": [
+      8754000,
+      null
+     ],
+     "hoy": null,
+     "wup": "COD|Kinsasa"
+    },
+    {
+     "nombre": "Jartum",
+     "manual": [
+      1410858,
+      4632310
+     ],
+     "hoy": null,
+     "wup": "SDN|Jartum"
+    },
+    {
+     "nombre": "Johannesburgo",
+     "manual": [
+      957441,
+      4434827
+     ],
+     "hoy": {
+      "valor": 4803262,
+      "fecha": "municipio metropolitano, censo de 2022 (Stats SA)"
+     },
+     "wup": "ZAF|Johannesburgo"
+    },
+    {
+     "nombre": "Abiyán",
+     "manual": [
+      4395243,
+      null
+     ],
+     "hoy": null,
+     "wup": "CIV|Abiyán"
+    },
+    {
+     "nombre": "Dar es Salaam",
+     "manual": [
+      4364541,
+      null
+     ],
+     "hoy": {
+      "valor": 5383728,
+      "fecha": "región, censo de 2022 (NBS)"
+     },
+     "wup": "TZA|Dar es Salaam"
+    },
+    {
+     "nombre": "Casablanca",
+     "manual": [
+      3359818,
+      4270750
+     ],
+     "hoy": null,
+     "wup": "MAR|Casablanca"
+    },
+    {
+     "nombre": "Alejandría",
+     "manual": [
+      4084672,
+      null
+     ],
+     "hoy": null,
+     "wup": "EGY|Alejandría"
+    },
+    {
+     "nombre": "Ciudad del Cabo",
+     "manual": [
+      433688,
+      3740026
+     ],
+     "hoy": {
+      "valor": 4772846,
+      "fecha": "municipio metropolitano, censo de 2022 (Stats SA)"
+     },
+     "wup": "ZAF|Ciudad del Cabo"
+    },
+    {
+     "nombre": "Argel",
+     "manual": [
+      1790700,
+      3700000
+     ],
+     "hoy": null,
+     "wup": "DZA|Argel"
+    },
+    {
+     "nombre": "Durban (eThekwini)",
+     "manual": [
+      595061,
+      3442361
+     ],
+     "hoy": {
+      "valor": 4239901,
+      "fecha": "municipio metropolitano, censo de 2022 (Stats SA)"
+     },
+     "wup": "ZAF|Durban"
+    },
+    {
+     "nombre": "Kano",
+     "manual": [
+      null,
+      3375000
+     ],
+     "hoy": null,
+     "wup": "NGA|Kano"
+    },
+    {
+     "nombre": "Nairobi",
+     "manual": [
+      3250000,
+      null
+     ],
+     "hoy": {
+      "valor": 4397073,
+      "fecha": "condado, censo de 2019 (KNBS)"
+     },
+     "wup": "KEN|Nairobi"
+    },
+    {
+     "nombre": "Adís Abeba",
+     "manual": [
+      3194999,
+      null
+     ],
+     "hoy": null,
+     "wup": "ETH|Adís Abeba"
+    },
+    {
+     "nombre": "Ekurhuleni (Germiston)",
+     "manual": [
+      255863,
+      3178470
+     ],
+     "hoy": {
+      "valor": 4066691,
+      "fecha": "municipio metropolitano, censo de 2022 (Stats SA)"
+     },
+     "wup": null
+    },
+    {
+     "nombre": "Dakar",
+     "manual": [
+      1056000,
+      3035000
+     ],
+     "hoy": null,
+     "wup": "SEN|Dakar"
+    },
+    {
+     "nombre": "Ibadán",
+     "manual": [
+      null,
+      2949000
+     ],
+     "hoy": null,
+     "wup": "NGA|Ibadán"
+    },
+    {
+     "nombre": "Pretoria (Tshwane)",
+     "manual": [
+      741651,
+      2921488
+     ],
+     "hoy": {
+      "valor": 4040315,
+      "fecha": "municipio metropolitano, censo de 2022 (Stats SA)"
+     },
+     "wup": "ZAF|Pretoria"
+    },
+    {
+     "nombre": "Guiza",
+     "manual": [
+      2891275,
+      null
+     ],
+     "hoy": null,
+     "wup": null
+    },
+    {
+     "nombre": "Luanda",
+     "manual": [
+      2760000,
+      null
+     ],
+     "hoy": null,
+     "wup": "AGO|Luanda"
+    },
+    {
+     "nombre": "Túnez",
+     "manual": [
+      638845,
+      2721000
+     ],
+     "hoy": null,
+     "wup": "TUN|Túnez"
+    },
+    {
+     "nombre": "Abuya",
+     "manual": [
+      null,
+      2238752
+     ],
+     "hoy": null,
+     "wup": "NGA|Abuya"
+    },
+    {
+     "nombre": "Trípoli",
+     "manual": [
+      1095000,
+      2189000
+     ],
+     "hoy": null,
+     "wup": "LBY|Trípoli"
+    },
+    {
+     "nombre": "Duala",
+     "manual": [
+      2125000,
+      null
+     ],
+     "hoy": null,
+     "wup": "CMR|Duala"
+    },
+    {
+     "nombre": "Accra",
+     "manual": [
+      2070463,
+      null
+     ],
+     "hoy": null,
+     "wup": "GHA|Accra"
+    }
+   ],
+   "nota": "Cifras del manual: Calendario Atlante De Agostini 2016. Muchos países africanos no hacen censos desde hace años (Nigeria, desde 2006; la RDC, desde 1984; Argelia, desde 2008), y sus cifras de ciudades son estimaciones. Por eso la columna oficial solo recoge los censos recientes de Sudáfrica (2022, municipios metropolitanos, que incluyen áreas periurbanas), Tanzania (2022, región de Dar es Salaam) y Kenia (2019, condado de Nairobi); fijaos en que Dar es Salaam figura en el manual con la población del censo de 2012. Columna de la ONU: World Urbanization Prospects 2025, ciudad delimitada con el grado de urbanización; El Cairo incluye Guiza, y Johannesburgo, buena parte de Ekurhuleni."
+  }
+ ]
+}

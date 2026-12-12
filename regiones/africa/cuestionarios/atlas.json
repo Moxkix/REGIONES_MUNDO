@@ -1,0 +1,503 @@
+{
+ "titulo": "Preguntas guiadas del atlas de África",
+ "preguntas": [
+  {
+   "id": "tierras-altas",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "relieve"
+    ]
+   },
+   "enunciado": "Con la capa de relieve, seguid la línea discontinua que cruza el continente desde Angola hasta el mar Rojo. ¿Qué separa?",
+   "opciones": [
+    {
+     "t": "Las Tierras Altas del este y del sur (unos 1.200 m de media), donde el zócalo se ha levantado y fracturado, de las Tierras Bajas del centro y del oeste (unos 300 m), con grandes cuencas sedimentarias",
+     "r": "Es la división fundamental del relieve africano (apartado 1.2 y figura 6.1).",
+     "ok": true
+    },
+    {
+     "t": "Dos cordilleras alpinas",
+     "r": "La única cordillera alpina es el Atlas, en el noroeste."
+    },
+    {
+     "t": "El Sahara del Sahel",
+     "r": "Esa es una frontera climática, más al norte."
+    },
+    {
+     "t": "La zona francófona de la anglófona",
+     "r": "No es un límite político."
+    }
+   ],
+   "explicacion": [
+    "Activad después la capa de altitud: casi todo lo que supera los 1.000 m está al este y al sur de la línea."
+   ],
+   "manual": "Apartado 1.2"
+  },
+  {
+   "id": "rift",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "relieve",
+     "altitud"
+    ]
+   },
+   "enunciado": "Mirad las fosas del Rift Valley y los lagos alargados de África oriental (Tanganica, Malaui, Turkana). ¿Cómo se formaron?",
+   "opciones": [
+    {
+     "t": "Por la fractura del zócalo: grandes bloques se hundieron entre fallas paralelas, formando fosas tectónicas que ocupan lagos largos y profundos, con volcanes en sus bordes (Kilimanjaro, Kenia)",
+     "r": "El manual describe el Rift en el apartado 1.2.2. La fractura sigue activa: África oriental se está separando lentamente del resto del continente.",
+     "ok": true
+    },
+    {
+     "t": "Por la erosión de los glaciares",
+     "r": "No hubo grandes glaciaciones en África oriental."
+    },
+    {
+     "t": "Por el plegamiento alpino",
+     "r": "No son pliegues, sino fallas."
+    },
+    {
+     "t": "Por la acción del viento",
+     "r": "El viento forma ergs y regs, no fosas."
+    }
+   ],
+   "explicacion": [
+    "El lago Tanganica tiene más de 1.400 m de profundidad: es el segundo más profundo del mundo."
+   ],
+   "manual": "Apartado 1.2.2"
+  },
+  {
+   "id": "cuencas",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "relieve"
+    ]
+   },
+   "enunciado": "En las Tierras Bajas, ¿qué son las grandes manchas verde claro de la capa de relieve (Congo, Chad, Níger, Kalahari)?",
+   "opciones": [
+    {
+     "t": "Cuencas o cubetas sedimentarias: amplias depresiones del zócalo rellenas de sedimentos, rodeadas por umbrales y macizos",
+     "r": "El manual describe esta alternancia de cuencas y umbrales en el apartado 1.2.1.",
+     "ok": true
+    },
+    {
+     "t": "Llanuras costeras",
+     "r": "Están en el interior del continente."
+    },
+    {
+     "t": "Cráteres volcánicos",
+     "r": "Son depresiones de cientos de kilómetros."
+    },
+    {
+     "t": "Valles glaciares",
+     "r": "No hay glaciares."
+    }
+   ],
+   "explicacion": [
+    "Los ríos africanos salen de estas cuencas atravesando los umbrales con rápidos y cataratas: por eso son poco navegables hasta el mar."
+   ],
+   "manual": "Apartado 1.2.1"
+  },
+  {
+   "id": "altas-densidad",
+   "mapa": {
+    "modo": "comparar",
+    "izq": "relieve",
+    "der": "densidad",
+    "corte": 0.5
+   },
+   "enunciado": "Comparad con la cortinilla el relieve y la densidad de población. ¿Qué relación veis en el África tropical?",
+   "opciones": [
+    {
+     "t": "Las Tierras Altas del este (Etiopía, Ruanda, Burundi, Uganda, Kenia) están más pobladas que las tierras bajas húmedas: el clima menos cálido evita la malaria y la enfermedad del sueño y los suelos volcánicos son fértiles",
+     "r": "El manual: en el África tropical la población se concentra entre 1.000 y 2.200 m (apartado 3.3.2) y las montañas y mesetas volcánicas favorecen la agricultura (4.1 g).",
+     "ok": true
+    },
+    {
+     "t": "Las montañas están vacías y la población vive en las costas",
+     "r": "En el África tropical ocurre más bien lo contrario, salvo en el golfo de Guinea."
+    },
+    {
+     "t": "La densidad es igual en todo el continente",
+     "r": "Hay enormes contrastes."
+    },
+    {
+     "t": "La población se concentra en la cubeta del Congo",
+     "r": "La cubeta del Congo, cubierta de selva, está poco poblada."
+    }
+   ],
+   "explicacion": [
+    "Ruanda y Burundi, en las Tierras Altas, superan los 500 hab./km²."
+   ],
+   "manual": "Apartados 3.3.2 y 4.1 g"
+  },
+  {
+   "id": "simetria",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "clima"
+    ]
+   },
+   "enunciado": "Con la capa de clima, recorred el continente de norte a sur. ¿Cómo se ordenan los climas?",
+   "opciones": [
+    {
+     "t": "De forma casi simétrica a ambos lados del ecuador: climas A (ecuatoriales y tropicales) en el centro, B (áridos) en torno a los trópicos y C (mediterráneos y subtropicales) en los extremos",
+     "r": "El relieve llano facilita esta disposición zonal (apartado 1.4).",
+     "ok": true
+    },
+    {
+     "t": "De este a oeste, según la distancia al mar",
+     "r": "En África el factor principal es la latitud."
+    },
+    {
+     "t": "Al azar",
+     "r": "Hay un orden muy claro."
+    },
+    {
+     "t": "Los climas fríos (D y E) ocupan el sur",
+     "r": "No hay climas D en África, y E solo en las cumbres más altas."
+    }
+   ],
+   "explicacion": [
+    "La simetría se rompe en el este, donde las Tierras Altas y los vientos del Índico cambian el clima."
+   ],
+   "manual": "Apartado 1.4 y figura 6.4"
+  },
+  {
+   "id": "namib",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "clima"
+    ]
+   },
+   "enunciado": "En la costa de Namibia y del sur de Angola, el desierto llega hasta el mar a solo 15-25° S. ¿Por qué?",
+   "opciones": [
+    {
+     "t": "Por la corriente fría de Benguela, que enfría el aire de la costa y lo estabiliza: no se forman nubes de lluvia. Es el desierto costero del Namib",
+     "r": "El manual (apartado 1.3): las corrientes frías de Canarias y de Benguela reducen las temperaturas y aumentan la aridez.",
+     "ok": true
+    },
+    {
+     "t": "Por la altitud",
+     "r": "Es una costa baja."
+    },
+    {
+     "t": "Porque la CIT llega hasta allí",
+     "r": "La CIT trae lluvia, no aridez."
+    },
+    {
+     "t": "Por la corriente cálida de Mozambique",
+     "r": "Esa corriente baña la costa oriental y aporta humedad."
+    }
+   ],
+   "explicacion": [
+    "A la misma latitud, la costa índica de Mozambique es húmeda: comparad los dos lados del continente."
+   ],
+   "manual": "Apartado 1.3"
+  },
+  {
+   "id": "vegetacion",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "vegetacion"
+    ]
+   },
+   "enunciado": "Activad las formaciones vegetales y bajad desde el ecuador hacia el Sahara. ¿En qué orden aparecen?",
+   "opciones": [
+    {
+     "t": "Bosque denso, sabana arbolada, sabana herbácea, sabana espinosa y desierto, a medida que disminuyen las lluvias y se alarga la estación seca",
+     "r": "Apartados 1.4.1 y 1.4.2 y figura 6.7.",
+     "ok": true
+    },
+    {
+     "t": "Desierto, estepa, bosque mediterráneo y selva",
+     "r": "Es el orden del Mediterráneo al Sahara, no del ecuador al Sahara."
+    },
+    {
+     "t": "Bosque de coníferas, pradera y tundra",
+     "r": "Son formaciones de latitudes altas."
+    },
+    {
+     "t": "Siempre selva hasta el trópico",
+     "r": "La selva solo ocupa la franja ecuatorial."
+    }
+   ],
+   "explicacion": [
+    "Comparad con la capa de clima: cada formación corresponde a un tipo de Köppen."
+   ],
+   "manual": "Apartados 1.4.1 y 1.4.2"
+  },
+  {
+   "id": "agro-sahel",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "agro"
+    ]
+   },
+   "enunciado": "En las regiones agrarias, ¿qué domina en la franja del Sahel y cómo aprovecha los pocos ríos?",
+   "opciones": [
+    {
+     "t": "Agricultura extensiva itinerante de mijo y sorgo con cultivos comerciales (algodón, cacahuete) y ganadería nómada; junto al Senegal, el Níger y el Nilo, áreas de regadío más intensivas",
+     "r": "Apartado 4.1 d) y figura 6.10.",
+     "ok": true
+    },
+    {
+     "t": "Plantaciones de cacao y caucho",
+     "r": "Son propias del golfo de Guinea, más húmedo."
+    },
+    {
+     "t": "Policultivo mediterráneo de cereales, olivo y vid",
+     "r": "Es el de los extremos norte y sur."
+    },
+    {
+     "t": "Explotación forestal",
+     "r": "En el Sahel apenas hay bosque."
+    }
+   ],
+   "explicacion": [
+    "Superponed la capa de densidad: el Sahel tiene densidades medias en las zonas agrícolas del sur y casi nulas en el norte."
+   ],
+   "manual": "Apartado 4.1"
+  },
+  {
+   "id": "reparto",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "reparto1913"
+    ]
+   },
+   "enunciado": "Con la capa del reparto colonial de 1913, ¿qué países africanos eran independientes?",
+   "opciones": [
+    {
+     "t": "Solo Etiopía y Liberia; el resto se lo repartían el Reino Unido, Francia, Alemania, Bélgica, Portugal, Italia y España",
+     "r": "El manual (apartado 2 y figura 6.8): la Conferencia de Berlín (1884-1885) fijó las reglas del reparto.",
+     "ok": true
+    },
+    {
+     "t": "Todos los del norte de África",
+     "r": "Argelia, Túnez y Marruecos eran franceses, Libia italiana y Egipto británico."
+    },
+    {
+     "t": "Sudáfrica, Nigeria y Egipto",
+     "r": "Eran colonias o dominios británicos."
+    },
+    {
+     "t": "Ninguno",
+     "r": "Etiopía y Liberia no fueron colonizadas en 1913."
+    }
+   ],
+   "explicacion": [
+    "Fijaos en cuántas fronteras actuales son líneas rectas: se trazaron sobre el mapa, sin tener en cuenta a los pueblos."
+   ],
+   "manual": "Apartado 2 y figura 6.8"
+  },
+  {
+   "id": "independencias",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "independencias"
+    ]
+   },
+   "enunciado": "Con la capa de las independencias, ¿qué ocurrió en 1960?",
+   "opciones": [
+    {
+     "t": "Se independizaron 17 países, casi todos de las colonias francesas del África occidental y ecuatorial, además de Nigeria, Somalia y el Congo belga: es el «año de África»",
+     "r": "El manual sitúa la descolonización entre la Segunda Guerra Mundial y 1975 (apartado 2, c).",
+     "ok": true
+    },
+    {
+     "t": "Se independizaron las colonias portuguesas",
+     "r": "Angola y Mozambique lo hicieron en 1975."
+    },
+    {
+     "t": "Terminó el apartheid en Sudáfrica",
+     "r": "Terminó en 1994."
+    },
+    {
+     "t": "Se independizó Sudán del Sur",
+     "r": "Fue en 2011."
+    }
+   ],
+   "explicacion": [
+    "Las últimas independencias fueron las de Namibia (1990), Eritrea (1993) y Sudán del Sur (2011)."
+   ],
+   "manual": "Apartado 2, c"
+  },
+  {
+   "id": "fecundidad",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "fecundidad"
+    ]
+   },
+   "enunciado": "Con la capa de fecundidad, ¿dónde están los valores más altos y los más bajos?",
+   "opciones": [
+    {
+     "t": "Los más altos, en el Sahel y África central (Chad, Níger, RDC, República Centroafricana, Somalia: unos 6 hijos por mujer); los más bajos, en el norte (Túnez, Marruecos) y en el sur (Sudáfrica, Botsuana) y en las islas",
+     "r": "Es la misma distribución que la del desarrollo y la urbanización.",
+     "ok": true
+    },
+    {
+     "t": "Los más altos, en el norte de África",
+     "r": "El norte tiene la fecundidad más baja del continente."
+    },
+    {
+     "t": "La fecundidad es igual en todo el continente",
+     "r": "Va de menos de 2 a más de 6 hijos por mujer."
+    },
+    {
+     "t": "Los más altos, en Sudáfrica",
+     "r": "Sudáfrica tiene 2,2 hijos por mujer."
+    }
+   ],
+   "explicacion": [
+    "Comparad con la capa de población urbana con la cortinilla."
+   ],
+   "manual": "Apartado 3.1.2 y cuadro 6.2"
+  },
+  {
+   "id": "idh",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "idh"
+    ]
+   },
+   "enunciado": "Con la capa del índice de desarrollo humano, ¿qué parte del continente tiene los valores más bajos?",
+   "opciones": [
+    {
+     "t": "El Sahel (Níger, Chad, Malí, Burkina Faso), África central (República Centroafricana, Sudán del Sur) y el Cuerno de África (Somalia): todos por debajo de 0,47",
+     "r": "El manual: los 17 países con menor desarrollo humano eran africanos en 2014; en 2025, 18 de los 20 últimos.",
+     "ok": true
+    },
+    {
+     "t": "El norte de África",
+     "r": "El norte tiene un desarrollo medio o alto (Túnez, Argelia, Egipto, Libia)."
+    },
+    {
+     "t": "África austral",
+     "r": "Sudáfrica, Botsuana y Namibia tienen un desarrollo medio o alto."
+    },
+    {
+     "t": "Las islas del Índico",
+     "r": "Mauricio y Seychelles tienen un desarrollo muy alto."
+    }
+   ],
+   "explicacion": [
+    "Muchos de esos países sufren guerras o golpes de Estado, que hunden el desarrollo."
+   ],
+   "manual": "Introducción y conclusión"
+  },
+  {
+   "id": "electricidad",
+   "mapa": {
+    "modo": "comparar",
+    "izq": "electricidad",
+    "der": "cocina_limpia",
+    "corte": 0.5
+   },
+   "enunciado": "Comparad con la cortinilla el acceso a la electricidad y a combustibles limpios para cocinar. ¿Qué muestran?",
+   "opciones": [
+    {
+     "t": "Que en gran parte del África subsahariana menos de la mitad de la población tiene electricidad y casi nadie cocina con gas o electricidad: la leña y el carbón vegetal siguen siendo la principal fuente de energía de los hogares",
+     "r": "El manual: la principal fuente de energía para el consumo es la madera (apartado 5.2).",
+     "ok": true
+    },
+    {
+     "t": "Que todo el continente tiene electricidad",
+     "r": "En el África subsahariana, el 55 % en 2024."
+    },
+    {
+     "t": "Que los países petroleros son los que menos electricidad tienen",
+     "r": "Argelia, Libia o Egipto tienen acceso casi universal."
+    },
+    {
+     "t": "Que se cocina sobre todo con electricidad",
+     "r": "Solo el 23 % del África subsahariana usa combustibles limpios para cocinar."
+    }
+   ],
+   "explicacion": [
+    "La leña es una causa de la deforestación en el Sahel y en las ciudades."
+   ],
+   "manual": "Apartado 5.2"
+  },
+  {
+   "id": "recursos",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "recursos",
+     "relieve"
+    ]
+   },
+   "enunciado": "Superponed la minería y el relieve. ¿Dónde están las grandes minas metálicas y dónde el petróleo?",
+   "opciones": [
+    {
+     "t": "Las minas de oro, cobre, cobalto, platino y diamantes, en las Tierras Altas, donde aflora el zócalo precámbrico (Witwatersrand, Copperbelt, Katanga); el petróleo y el gas, en las cuencas sedimentarias del norte y del golfo de Guinea",
+     "r": "Apartados 5.1 y 5.2.",
+     "ok": true
+    },
+    {
+     "t": "Todo está en el Sahara",
+     "r": "En el Sahara hay petróleo, gas y fosfatos, pero no los grandes metales."
+    },
+    {
+     "t": "Las minas están en la costa y el petróleo en el interior",
+     "r": "Es casi al revés."
+    },
+    {
+     "t": "Están repartidos por igual",
+     "r": "El manual insiste en su desigual distribución."
+    }
+   ],
+   "explicacion": [
+    "Muchos de estos yacimientos están a más de 1.000 km del mar: los ferrocarriles coloniales se construyeron para sacar los minerales."
+   ],
+   "manual": "Apartados 5.1 y 5.2"
+  },
+  {
+   "id": "industria",
+   "mapa": {
+    "modo": "superponer",
+    "capas": [
+     "industria",
+     "pib_pc"
+    ]
+   },
+   "enunciado": "Con la capa de centros industriales, ¿dónde se concentra la industria?",
+   "opciones": [
+    {
+     "t": "En las grandes ciudades portuarias de la costa (de Argel a Casablanca, Dakar, Abiyán, Lagos, Ciudad del Cabo, Durban) y en algunos centros del interior ligados a la minería, la hidroelectricidad o las capitales",
+     "r": "Apartado 6.2 y figura 6.11.",
+     "ok": true
+    },
+    {
+     "t": "En el centro del Sahara",
+     "r": "Casi no hay industria en el Sahara."
+    },
+    {
+     "t": "Repartida por igual en el territorio",
+     "r": "Los desequilibrios son muy grandes."
+    },
+    {
+     "t": "Solo en Sudáfrica",
+     "r": "Sudáfrica es el país más industrializado, pero no el único."
+    }
+   ],
+   "explicacion": [
+    "Fijaos en los nuevos polos: Tánger Med, en Marruecos, o los parques industriales de Etiopía."
+   ],
+   "manual": "Apartado 6.2"
+  }
+ ]
+}

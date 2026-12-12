@@ -1,0 +1,3200 @@
+{
+  "id": "africa",
+  "proyeccion": {
+    "tipo": "laea",
+    "rotar": [
+      -18,
+      -2
+    ]
+  },
+  "ventana": [
+    -26,
+    -36,
+    60,
+    38
+  ],
+  "presentacion": {
+    "resumen": [
+      "África ocupa unos 30 millones de km² a ambos lados del ecuador: un continente macizo, de costas poco recortadas y altitud media elevada, dividido en unas Tierras Altas al este y al sur y unas Tierras Bajas al centro y al oeste. El manual lo estudia como un todo: el gran peso del medio natural, la huella de la colonización en las fronteras, la población que más crece del mundo, una agricultura entre la subsistencia y la exportación, una riqueza minera mal repartida y una industria débil.",
+      "Las herramientas permiten cruzar el relieve, el clima y la vegetación con la densidad, la fecundidad o el desarrollo; ver el reparto colonial de 1913 y las independencias; comprobar con datos de hoy las cifras del manual (de 2014-2015), y practicar los ejercicios de la PEC con climogramas, pirámides, ciudades y paisajes. Hoy África tiene unos 1.570 millones de habitantes, casi uno de cada cinco del mundo."
+    ],
+    "indice": [
+      "1. El gran peso del medio natural",
+      "2. La influencia de la colonización en la fragmentación política",
+      "3. Fuerte crecimiento de la población, densidades contrastadas y proceso de urbanización",
+      "4. La agricultura africana: entre la subsistencia y la exportación",
+      "5. Materias primas minerales y fuentes de energía. Una riqueza desigualmente distribuida",
+      "6. Débil desarrollo del sector industrial",
+      "Conclusión: África, el continente con menor nivel de desarrollo"
+    ],
+    "actualizacion": "datos/actualizacion.json"
+  },
+  "atlas": {
+    "cuestionario": "cuestionarios/atlas.json",
+    "referencia": {
+      "rios": {
+        "archivo": "capas/rios.json",
+        "objeto": "rios"
+      },
+      "lagos": {
+        "archivo": "capas/lagos.json",
+        "objeto": "lagos"
+      },
+      "puntos": "capas/puntos.json",
+      "principales": [
+        "El Cairo",
+        "Lagos",
+        "Kinsasa",
+        "Johannesburgo",
+        "Nairobi",
+        "Adís Abeba",
+        "Casablanca",
+        "Argel",
+        "Dakar",
+        "Abiyán",
+        "Jartum",
+        "Luanda",
+        "Dar es Salaam",
+        "Ciudad del Cabo",
+        "Antananarivo",
+        "Accra",
+        "Túnez",
+        "Trípoli"
+      ]
+    },
+    "capas": [
+      {
+        "id": "relieve",
+        "nombre": "Relieve: grandes unidades (Tierras Altas y Tierras Bajas)",
+        "tipo": "poligonos",
+        "archivo": "capas/relieve.json",
+        "objeto": "relieve",
+        "campo": "u",
+        "etiqueta": "n",
+        "puntos": [
+          "picos",
+          "cuencas"
+        ],
+        "categorias": {
+          "atlas": {
+            "color": "#7d4a33",
+            "nombre": "Cordillera alpina del Atlas"
+          },
+          "cabo": {
+            "color": "#8d9a5a",
+            "nombre": "Cordillera herciniana del Cabo"
+          },
+          "basalto": {
+            "color": "#7b5a86",
+            "nombre": "Mesetas basálticas y grandes volcanes (Etiopía, Lesoto, África oriental)"
+          },
+          "rift": {
+            "color": "#2f6f8f",
+            "nombre": "Fosas tectónicas del Rift Valley"
+          },
+          "altas": {
+            "color": "#d9946a",
+            "nombre": "Tierras Altas: mesetas del zócalo levantado"
+          },
+          "macizos": {
+            "color": "#b8754e",
+            "nombre": "Tierras Bajas: macizos del zócalo (Ahaggar, Tibesti, Futa Yallon…)"
+          },
+          "mesetas": {
+            "color": "#ecd9a6",
+            "nombre": "Tierras Bajas: mesetas y plataformas sobre el zócalo"
+          },
+          "cuencas": {
+            "color": "#cfe0b0",
+            "nombre": "Cuencas o cubetas sedimentarias"
+          },
+          "llanuras": {
+            "color": "#bfe0df",
+            "nombre": "Llanuras costeras, deltas y depresiones (menos de 150 m)"
+          }
+        },
+        "lineas": [
+          {
+            "nombre": "Rift Valley: rama oriental",
+            "estilo": "falla",
+            "leyenda": "Ejes de las fosas del Rift Valley",
+            "nota": "Del Afar y la fosa etíope al lago Turkana, la fosa de Kenia y el norte de Tanzania (apartado 1.2.2).",
+            "coords": [
+              [
+                41.8,
+                11.6
+              ],
+              [
+                40.2,
+                9.3
+              ],
+              [
+                38.6,
+                7.5
+              ],
+              [
+                37.8,
+                6.0
+              ],
+              [
+                36.4,
+                4.3
+              ],
+              [
+                36.0,
+                2.5
+              ],
+              [
+                36.1,
+                0.5
+              ],
+              [
+                36.4,
+                -1.0
+              ],
+              [
+                35.9,
+                -2.4
+              ],
+              [
+                35.8,
+                -4.0
+              ],
+              [
+                35.4,
+                -6.0
+              ]
+            ]
+          },
+          {
+            "nombre": "Rift Valley: rama occidental",
+            "estilo": "falla",
+            "leyenda": "Ejes de las fosas del Rift Valley",
+            "nota": "Lagos Alberto, Eduardo, Kivu, Tanganica y Malaui (apartado 1.2.2).",
+            "coords": [
+              [
+                31.2,
+                2.2
+              ],
+              [
+                30.0,
+                0.3
+              ],
+              [
+                29.4,
+                -1.0
+              ],
+              [
+                29.1,
+                -2.4
+              ],
+              [
+                29.3,
+                -4.0
+              ],
+              [
+                29.7,
+                -6.0
+              ],
+              [
+                30.6,
+                -7.8
+              ],
+              [
+                32.2,
+                -8.8
+              ],
+              [
+                33.6,
+                -9.6
+              ],
+              [
+                34.3,
+                -11.5
+              ],
+              [
+                34.6,
+                -13.5
+              ],
+              [
+                35.2,
+                -15.5
+              ],
+              [
+                35.0,
+                -17.5
+              ]
+            ]
+          },
+          {
+            "nombre": "Límite entre las Tierras Altas y las Tierras Bajas",
+            "leyenda": "Límite entre las Tierras Altas y las Tierras Bajas (figura 6.1)",
+            "nota": "Al sureste, Tierras Altas (unos 1.200 m de altitud media); al noroeste, Tierras Bajas (unos 300 m) (apartado 1.2).",
+            "coords": [
+              [
+                13.2,
+                -10.0
+              ],
+              [
+                18.5,
+                -7.0
+              ],
+              [
+                24.5,
+                -2.0
+              ],
+              [
+                28.5,
+                2.5
+              ],
+              [
+                32.0,
+                7.5
+              ],
+              [
+                35.5,
+                13.0
+              ],
+              [
+                38.8,
+                18.5
+              ]
+            ]
+          },
+          {
+            "nombre": "Línea del Camerún (fosa Camerún-Tibesti)",
+            "leyenda": "Línea del Camerún: fosa del golfo de Guinea al Sahara",
+            "nota": "Alineación de fracturas y volcanes, del golfo de Guinea (Bioko, monte Camerún) al Tibesti (apartado 1.2.2).",
+            "coords": [
+              [
+                5.6,
+                -1.4
+              ],
+              [
+                6.6,
+                0.3
+              ],
+              [
+                8.7,
+                3.5
+              ],
+              [
+                9.2,
+                4.2
+              ],
+              [
+                10.2,
+                5.6
+              ],
+              [
+                11.0,
+                6.8
+              ],
+              [
+                12.5,
+                8.5
+              ],
+              [
+                14.0,
+                10.0
+              ],
+              [
+                15.5,
+                12.5
+              ],
+              [
+                17.0,
+                16.0
+              ],
+              [
+                18.5,
+                19.8
+              ]
+            ]
+          }
+        ],
+        "fuente": "Esquema propio a partir de la figura 6.1 del manual (Grandes unidades de relieve del continente africano) y de las regiones físicas de Natural Earth 1:10 m, en una rejilla de 10' (unos 18 km). El límite entre Tierras Altas y Tierras Bajas sigue la línea de la figura; las cuencas del Chad, del Níger, del Sudán, del lago Victoria y del Kalahari y la cordillera del Cabo están trazadas a mano, y las mesetas basálticas de Etiopía y Lesoto se delimitan por altitud (más de 1.500 y 1.800 m). Las fosas del Rift son las partes de las regiones del Rift de Natural Earth que quedan más bajas que su entorno. Altitudes de ETOPO1 (NOAA) remuestreadas por Fatiando a Terra (dominio público).",
+        "manual": "Apartados 1.1 y 1.2 y figura 6.1 (Azcárate, B.; Azcárate, M. V. y Sánchez, J. (2006): Atlas Histórico y Geográfico Universitario, UNED). Seguid la línea que separa las Tierras Altas del este y del sur (unos 1.200 m de media) de las Tierras Bajas del centro y del oeste (unos 300 m)."
+      },
+      {
+        "id": "altitud",
+        "nombre": "Altitud: pisos hipsométricos",
+        "tipo": "poligonos",
+        "archivo": "capas/altitud.json",
+        "objeto": "altitud",
+        "campo": "u",
+        "puntos": [
+          "picos"
+        ],
+        "categorias": {
+          "alt1": {
+            "color": "#b5d3a0",
+            "nombre": "Menos de 200 m"
+          },
+          "alt2": {
+            "color": "#e6e0a3",
+            "nombre": "200-500 m"
+          },
+          "alt3": {
+            "color": "#dcc58a",
+            "nombre": "500-1.000 m"
+          },
+          "alt4": {
+            "color": "#c99a62",
+            "nombre": "1.000-1.500 m"
+          },
+          "alt5": {
+            "color": "#a06a42",
+            "nombre": "1.500-2.500 m"
+          },
+          "alt6": {
+            "color": "#6b4636",
+            "nombre": "Más de 2.500 m"
+          }
+        },
+        "fuente": "ETOPO1 de la NOAA remuestreado a 10' (unos 18 km) por el proyecto Fatiando a Terra (dominio público), clasificado en seis pisos. A esa resolución las cumbres quedan rebajadas: el Kilimanjaro mide 5.895 m.",
+        "manual": "Apartado 1.2 e introducción: altitud media de 675 m. Comparad el este y el sur, por encima de 1.000 m, con la cubeta del Congo y el Sahel; después, con la capa de densidad: en el África tropical la población se concentra entre 1.000 y 2.200 m (apartado 3.3.2)."
+      },
+      {
+        "id": "clima",
+        "nombre": "Clima: tipos de Köppen-Geiger",
+        "tipo": "koppen",
+        "archivo": "capas/clima.json",
+        "objeto": "clima",
+        "campo": "k",
+        "fuente": "Köppen-Geiger 1986-2010 (Rubel et al., 2017), ráster de 100\" agregado a unos 22 km y recortado con las fronteras de los países africanos.",
+        "manual": "Apartados 1.3 y 1.4 y figuras 6.2 a 6.5. Fijaos en la disposición simétrica a ambos lados del ecuador: climas A en el centro, B en torno a los trópicos y C en los dos extremos, y en cómo la rompen las Tierras Altas del este."
+      },
+      {
+        "id": "vegetacion",
+        "nombre": "Formaciones vegetales (esquema)",
+        "tipo": "poligonos",
+        "archivo": "capas/vegetacion.json",
+        "objeto": "vegetacion",
+        "campo": "u",
+        "categorias": {
+          "bosque": {
+            "color": "#1f7a4d",
+            "nombre": "Bosque denso siempre verde (selva ecuatorial)"
+          },
+          "arbolada": {
+            "color": "#8fae3c",
+            "nombre": "Sabana arbolada con bosques galería"
+          },
+          "herbacea": {
+            "color": "#c9c24a",
+            "nombre": "Sabana herbácea"
+          },
+          "espinosa": {
+            "color": "#e0cf86",
+            "nombre": "Sabana espinosa (Sahel)"
+          },
+          "estepa": {
+            "color": "#ecd27a",
+            "nombre": "Estepa subdesértica"
+          },
+          "desierto": {
+            "color": "#f6efd2",
+            "nombre": "Desiertos y semidesiertos"
+          },
+          "mediterranea": {
+            "color": "#d9822b",
+            "nombre": "Vegetación mediterránea (esclerófila)"
+          },
+          "pradera": {
+            "color": "#a9c97a",
+            "nombre": "Pradera subtropical (veld)"
+          },
+          "montana": {
+            "color": "#8a6a4a",
+            "nombre": "Vegetación de montaña (bosque, brezal y pradera de altura)"
+          }
+        },
+        "fuente": "Esquema propio que asigna a cada tipo de Köppen, según la altitud y la latitud, la formación vegetal de la figura 6.7. La sabana se divide en arbolada o herbácea según esté más cerca del bosque o de la sabana espinosa. No muestra la deforestación ni los manglares.",
+        "manual": "Apartado 1.4 y figura 6.7 (Principales formaciones vegetales; Atlas Histórico y Geográfico Universitario, UNED, mapa IX.72, p. 381). Del ecuador a los trópicos: bosque denso, sabana arbolada, sabana herbácea, sabana espinosa y desierto."
+      },
+      {
+        "id": "agro",
+        "nombre": "Regiones agrarias (esquema)",
+        "tipo": "poligonos",
+        "archivo": "capas/agro.json",
+        "objeto": "agro",
+        "campo": "u",
+        "categorias": {
+          "mediterranea": {
+            "color": "#e98fa0",
+            "nombre": "Policultivo mediterráneo (cereales, vid, olivo)"
+          },
+          "itinerante": {
+            "color": "#f2b8c6",
+            "nombre": "Agricultura extensiva itinerante (mijo, sorgo) y cultivos comerciales (algodón, cacahuete)"
+          },
+          "tropical": {
+            "color": "#cfe8d8",
+            "nombre": "Agricultura extensiva de las regiones tropicales húmedas (mandioca, arroz, ñame, maíz)"
+          },
+          "intensiva": {
+            "color": "#5fb38a",
+            "nombre": "Agricultura y ganadería intensiva de las tierras altas (cereales, maíz, trigo, forrajes)"
+          },
+          "plantaciones": {
+            "color": "#a679c4",
+            "nombre": "Plantaciones y cultivos comerciales de exportación"
+          },
+          "bosque": {
+            "color": "#3f7f3a",
+            "nombre": "Bosque ecuatorial: explotación forestal y agricultura itinerante"
+          },
+          "regadio": {
+            "color": "#2aa1b8",
+            "nombre": "Cultivos de regadío (Nilo, Gezira, Níger, Senegal)"
+          },
+          "ganaderia": {
+            "color": "#d8c23a",
+            "nombre": "Ganadería extensiva"
+          },
+          "ganaderia_montana": {
+            "color": "#9c8a2a",
+            "nombre": "Ganadería extensiva de montaña"
+          },
+          "desierto": {
+            "color": "#f7ecb0",
+            "nombre": "Áreas desérticas: oasis y ganadería nómada"
+          }
+        },
+        "fuente": "Esquema propio inspirado en la figura 6.10: asigna a cada tipo de Köppen, según la altitud y la posición, la región agraria dominante. El regadío del Nilo, de la Gezira, del delta interior del Níger y del valle del Senegal y las grandes áreas de plantación están trazados a mano.",
+        "manual": "Apartado 4.1 y figura 6.10 (Principales regiones agrarias en África; Atlas Histórico y Geográfico Universitario, UNED). Comparad con la capa de clima y con la de densidad."
+      },
+      {
+        "id": "reparto1913",
+        "nombre": "Reparto colonial de África (1913)",
+        "tipo": "categorias",
+        "datos": "datos/reparto1913.json",
+        "clave": "paises",
+        "fuente": "Elaboración propia sobre las fronteras actuales, a partir de la figura 6.8 del manual. Las fronteras de hoy proceden casi todas del reparto, pero no del todo: pasad el ratón por cada país para ver los cambios (Camerún, Togo, Somalia, Marruecos…).",
+        "manual": "Apartado 2 y figura 6.8 (Reparto de África, 1913; Geografía de los grandes espacios mundiales. Anexo cartográfico, UNED, mapa XI.12, p. 193). En la Conferencia de Berlín (1884-1885) se fijaron las reglas del reparto; en 1913 solo Etiopía y Liberia eran independientes."
+      },
+      {
+        "id": "independencias",
+        "nombre": "Independencias",
+        "tipo": "categorias",
+        "datos": "datos/independencias.json",
+        "clave": "paises",
+        "fuente": "Elaboración propia con las fechas oficiales de independencia.",
+        "manual": "Apartado 2, c: la descolonización va de la Segunda Guerra Mundial a 1975 (Angola y Mozambique). Después se independizaron Yibuti (1977), Zimbabue (1980), Namibia (1990), Eritrea (1993) y Sudán del Sur (2011)."
+      },
+      {
+        "id": "densidad",
+        "nombre": "Densidad de población por país (2025)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "densidad",
+        "unidad": "hab./km²",
+        "decimales": 0,
+        "clases": [
+          10,
+          25,
+          50,
+          100,
+          250
+        ],
+        "colores": [
+          "#f7efdc",
+          "#ecd3a5",
+          "#dcab6f",
+          "#c27a45",
+          "#9a4c2b",
+          "#5e2618"
+        ],
+        "fuente": "Naciones Unidas, World Population Prospects 2024 (población de 2025) y Banco Mundial (superficie de tierra). Libia, Namibia, Mauritania y Botsuana no llegan a 5 hab./km²; Mauricio y Ruanda superan los 550.",
+        "manual": "Apartado 3.3 y figura 6.9: 37-39 hab./km² en el manual (2015), hoy más de 52. Comparad con las capas de relieve y de clima: vacíos del desierto y del bosque, concentraciones del Nilo, el golfo de Guinea, las tierras altas del este y los Grandes Lagos."
+      },
+      {
+        "id": "var_pob",
+        "nombre": "Variación de la población 2000-2025 (%)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "var_pob",
+        "unidad": "%",
+        "decimales": 1,
+        "clases": [
+          25,
+          50,
+          75,
+          100,
+          125
+        ],
+        "colores": [
+          "#f7fcf5",
+          "#d5efcf",
+          "#a5db9f",
+          "#64bc6e",
+          "#2b8d4a",
+          "#00592b"
+        ],
+        "fuente": "Naciones Unidas, World Population Prospects 2024. Níger, Uganda, Angola, la RDC o Chad han más que duplicado su población en un cuarto de siglo.",
+        "manual": "Apartado 3.1 y cuadro 6.1: el crecimiento más rápido del mundo (2,46 % anual en 2010-2015)."
+      },
+      {
+        "id": "fecundidad",
+        "nombre": "Fecundidad por país (hijos por mujer, 2024)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "fecundidad",
+        "unidad": "hijos por mujer",
+        "decimales": 2,
+        "clases": [
+          2.1,
+          3,
+          4,
+          5,
+          5.5
+        ],
+        "colores": [
+          "#fef0d9",
+          "#fdd49e",
+          "#fdbb84",
+          "#fc8d59",
+          "#e34a33",
+          "#b30000"
+        ],
+        "fuente": "Naciones Unidas, World Population Prospects 2024 (estimación de 2024). El nivel de reemplazo es de unos 2,1 hijos por mujer.",
+        "manual": "Apartado 3.1.2 y cuadro 6.2 (los diez países con la fecundidad más alta del mundo, todos africanos; el título del cuadro dice por error «más baja»)."
+      },
+      {
+        "id": "esperanza",
+        "nombre": "Esperanza de vida al nacer (años, 2024)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "esperanza",
+        "unidad": "años",
+        "decimales": 1,
+        "clases": [
+          58,
+          62,
+          66,
+          70,
+          74
+        ],
+        "colores": [
+          "#edf8e9",
+          "#c7e9c0",
+          "#a1d99b",
+          "#74c476",
+          "#31a354",
+          "#006d2c"
+        ],
+        "fuente": "Naciones Unidas, World Population Prospects 2024 (estimación de 2024).",
+        "manual": "Apartado 3.1.2 y cuadro 6.4: 59 años en el conjunto de África en 2015 (hoy 64). Comparad el norte, por encima de 70, con el Sahel y África central."
+      },
+      {
+        "id": "mort_inf",
+        "nombre": "Mortalidad infantil (‰, 2024)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "mort_inf",
+        "unidad": "‰",
+        "decimales": 1,
+        "clases": [
+          15,
+          25,
+          35,
+          45,
+          55
+        ],
+        "colores": [
+          "#f2f0f7",
+          "#dadaeb",
+          "#bcbddc",
+          "#9e9ac8",
+          "#756bb1",
+          "#54278f"
+        ],
+        "fuente": "Banco Mundial, WDI, a partir del Grupo Interinstitucional de las Naciones Unidas para la Estimación de la Mortalidad Infantil (IGME), 2024.",
+        "manual": "Apartado 3.1.2: 62 ‰ en África y 67 ‰ en el África subsahariana en 2015. Hoy, 47 ‰ en el África subsahariana y 28 ‰ en el mundo."
+      },
+      {
+        "id": "menores15",
+        "nombre": "Población menor de 15 años (%, 2024)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "menores15",
+        "unidad": "%",
+        "decimales": 1,
+        "clases": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
+        "colores": [
+          "#ffffd4",
+          "#fee391",
+          "#fec44f",
+          "#fe9929",
+          "#d95f0e",
+          "#993404"
+        ],
+        "fuente": "Naciones Unidas, World Population Prospects 2024.",
+        "manual": "Apartado 3.1.2: el 41 % de la población africana tenía menos de 15 años en 2015 (hoy, el 39 %); en el mundo, el 26 %."
+      },
+      {
+        "id": "urbana",
+        "nombre": "Población urbana por país (%, 2025)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "urbana",
+        "unidad": "%",
+        "decimales": 1,
+        "clases": [
+          30,
+          40,
+          50,
+          60,
+          75
+        ],
+        "colores": [
+          "#f1eef6",
+          "#d0d1e6",
+          "#a6bddb",
+          "#74a9cf",
+          "#2b8cbe",
+          "#045a8d"
+        ],
+        "fuente": "Naciones Unidas, World Urbanization Prospects 2025 (definiciones nacionales de lo urbano, que varían de un país a otro).",
+        "manual": "Apartado 3.4: el continente menos urbanizado (40 % en 2015). Contrastes: norte y sur muy urbanizados, Sahel y la franja de Etiopía a Mozambique muy rurales."
+      },
+      {
+        "id": "pib_pc",
+        "nombre": "PIB por habitante (dólares PPA, 2024)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "pib_pc",
+        "unidad": "$ PPA",
+        "decimales": 0,
+        "clases": [
+          2000,
+          3500,
+          6000,
+          10000,
+          20000
+        ],
+        "colores": [
+          "#edf8e9",
+          "#c7e9c0",
+          "#a1d99b",
+          "#74c476",
+          "#31a354",
+          "#006d2c"
+        ],
+        "fuente": "Banco Mundial, World Development Indicators: PIB por habitante en paridad de poder adquisitivo (dólares internacionales de 2021), 2024.",
+        "manual": "Conclusión: el continente con menor nivel de desarrollo. Destacan Seychelles, Mauricio, Guinea Ecuatorial, Gabón, Botsuana, Egipto y los países del Magreb."
+      },
+      {
+        "id": "idh",
+        "nombre": "Índice de desarrollo humano (2025)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "idh",
+        "unidad": "",
+        "decimales": 3,
+        "clases": [
+          0.45,
+          0.5,
+          0.55,
+          0.7,
+          0.8
+        ],
+        "colores": [
+          "#b2182b",
+          "#ef8a62",
+          "#fddbc7",
+          "#d1e5f0",
+          "#67a9cf",
+          "#2166ac"
+        ],
+        "fuente": "PNUD, Informe sobre Desarrollo Humano 2026 (valores de 2025). Desarrollo bajo: menos de 0,550; medio: 0,550-0,699; alto: 0,700-0,799; muy alto: 0,800 o más.",
+        "manual": "Introducción y conclusión: los 17 países con menor IDH eran africanos (2014). En 2025, de los 20 últimos de 193 países, 18 son africanos (los otros dos son Yemen y Afganistán)."
+      },
+      {
+        "id": "electricidad",
+        "nombre": "Acceso a la electricidad (% de la población, 2024)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "electricidad",
+        "unidad": "%",
+        "decimales": 1,
+        "clases": [
+          25,
+          50,
+          75,
+          90,
+          99
+        ],
+        "colores": [
+          "#ffffd4",
+          "#fee391",
+          "#fec44f",
+          "#fe9929",
+          "#d95f0e",
+          "#993404"
+        ],
+        "fuente": "Banco Mundial, WDI (EG.ELC.ACCS.ZS), 2024.",
+        "manual": "Apartado 5.2: pese al gran potencial energético, gran parte de la población no tiene electricidad. En el África subsahariana, el 55 % en 2024 (el 26 % en 2000)."
+      },
+      {
+        "id": "cocina_limpia",
+        "nombre": "Acceso a combustibles limpios para cocinar (% de la población, 2024)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "cocina_limpia",
+        "unidad": "%",
+        "decimales": 0,
+        "clases": [
+          5,
+          15,
+          35,
+          60,
+          90
+        ],
+        "colores": [
+          "#f1eef6",
+          "#d0d1e6",
+          "#a6bddb",
+          "#74a9cf",
+          "#2b8cbe",
+          "#045a8d"
+        ],
+        "fuente": "Banco Mundial, WDI (EG.CFT.ACCS.ZS), 2024. El resto cocina con leña, carbón vegetal o residuos.",
+        "manual": "Apartado 5.2: «la principal fuente de energía para el consumo de la mayoría de los Estados del continente africano es la madera». En el África subsahariana, solo el 23 % cocina con gas, electricidad u otros combustibles limpios."
+      },
+      {
+        "id": "industria_pib",
+        "nombre": "Industria y construcción (% del PIB)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "industria_pib",
+        "unidad": "%",
+        "decimales": 1,
+        "clases": [
+          15,
+          20,
+          25,
+          30,
+          40
+        ],
+        "colores": [
+          "#fef0d9",
+          "#fdd49e",
+          "#fdbb84",
+          "#fc8d59",
+          "#e34a33",
+          "#b30000"
+        ],
+        "fuente": "Banco Mundial, WDI (NV.IND.TOTL.ZS), último año disponible (2025 casi siempre). Incluye minería, hidrocarburos, electricidad y construcción.",
+        "manual": "Apartado 6.1: participación de la industria en el PIB por debajo del 20 % en la mayoría de los países; Argelia, Angola y Gabón superaban el 45 % por los hidrocarburos. Hoy encabezan la lista Libia, Gabón y Guinea Ecuatorial; Argelia (35 %) y Angola (27 %) han bajado con el petróleo.",
+        "anio": "campo:anio_industria"
+      },
+      {
+        "id": "pobreza",
+        "nombre": "Pobreza extrema (% que vive con menos de 3 $ diarios)",
+        "tipo": "coropleta",
+        "datos": "datos/paises.json",
+        "clave": "paises",
+        "campo": "pobreza",
+        "unidad": "%",
+        "decimales": 1,
+        "clases": [
+          5,
+          15,
+          30,
+          45,
+          60
+        ],
+        "colores": [
+          "#f2f0f7",
+          "#dadaeb",
+          "#bcbddc",
+          "#9e9ac8",
+          "#756bb1",
+          "#54278f"
+        ],
+        "fuente": "Banco Mundial, WDI (SI.POV.DDAY), umbral de 3 dólares diarios en paridad de poder adquisitivo de 2021; último año con encuesta en cada país (algunos de hace más de diez años). Sin datos de Libia, Somalia, Eritrea y Guinea Ecuatorial.",
+        "manual": "Apartado 3.1.3 y conclusión: más del 50 % de la población del África subsahariana bajo el umbral de la pobreza (con el umbral de entonces). Hoy, el 45 % en el África subsahariana y el 10 % en el mundo.",
+        "anio": "campo:anio_pobreza"
+      },
+      {
+        "id": "industria",
+        "nombre": "Regiones y centros industriales",
+        "tipo": "puntos",
+        "archivo": "capas/puntos.json",
+        "clave": "industria",
+        "campo": "tipo",
+        "categorias": {
+          "costa": {
+            "color": "#2f5d8a",
+            "nombre": "Ciudades portuarias de la costa (apartado 6.2.1)"
+          },
+          "mineria": {
+            "color": "#8c4a2f",
+            "nombre": "Centros del interior ligados a la minería y la energía (6.2.2)"
+          },
+          "hidro": {
+            "color": "#3f8f86",
+            "nombre": "Centros junto a centrales hidroeléctricas (6.2.2)"
+          },
+          "capital": {
+            "color": "#8a6aa8",
+            "nombre": "Capitales del interior y grandes mercados (6.2.2)"
+          },
+          "nuevos": {
+            "color": "#e3a52a",
+            "nombre": "Nuevos polos: zonas francas y parques industriales (dato actualizado)"
+          }
+        },
+        "fuente": "Elaboración propia a partir del apartado 6 del manual y de la figura 6.11 (Materias primas y principales regiones industriales); los nuevos polos, con datos de las empresas y de los Gobiernos. Posición aproximada.",
+        "manual": "Apartado 6.2 y figura 6.11 (Geografía de los grandes espacios mundiales. Anexo cartográfico, UNED, mapa XI.18, p. 200)."
+      },
+      {
+        "id": "recursos",
+        "nombre": "Minería y energía",
+        "tipo": "puntos",
+        "archivo": "capas/puntos.json",
+        "clave": "recursos",
+        "campo": "tipo",
+        "categorias": {
+          "petroleo": {
+            "color": "#1d2a30",
+            "nombre": "Petróleo"
+          },
+          "gas": {
+            "color": "#2f6c8f",
+            "nombre": "Gas natural"
+          },
+          "carbon": {
+            "color": "#6b6b6b",
+            "nombre": "Carbón"
+          },
+          "hierro": {
+            "color": "#9c3a1f",
+            "nombre": "Hierro"
+          },
+          "cobre": {
+            "color": "#c8742b",
+            "nombre": "Cobre y cobalto"
+          },
+          "oro": {
+            "color": "#d4a017",
+            "nombre": "Oro"
+          },
+          "diamantes": {
+            "color": "#7fb3c8",
+            "nombre": "Diamantes"
+          },
+          "otros": {
+            "color": "#a3245c",
+            "nombre": "Platino, cromo, manganeso, uranio, bauxita, fosfatos y coltán"
+          }
+        },
+        "fuente": "Elaboración propia a partir del apartado 5 del manual y de la figura 6.11, con los grandes yacimientos abiertos después (Simandou, Zohr, Greater Tortue, Kamoa-Kakula). Posición aproximada.",
+        "manual": "Apartados 5.1 y 5.2: las principales áreas mineras están en las Tierras Altas, donde aflora el zócalo precámbrico (Witwatersrand, Zimbabue, Copperbelt); el petróleo y el gas, en las cuencas sedimentarias del norte y del golfo de Guinea."
+      }
+    ]
+  },
+  "climas": {
+    "estaciones": "datos/estaciones.json",
+    "cuestionario": "cuestionarios/climas.json",
+    "dominios": [
+      {
+        "id": "ecuatorial",
+        "nombre": "Ecuatorial: cubeta del Congo, Gabón, costa de Guinea y este de Madagascar",
+        "color": "#1f6f78"
+      },
+      {
+        "id": "tropical_humedo",
+        "nombre": "Tropical húmedo (subecuatorial): golfo de Guinea, del Congo al norte de Angola",
+        "color": "#2f8f5a"
+      },
+      {
+        "id": "tropical_seco",
+        "nombre": "Tropical seco o sudanés: Sudán, mesetas del sur del Congo y de África oriental",
+        "color": "#8fae3c"
+      },
+      {
+        "id": "semiarido",
+        "nombre": "Tropical semiárido o saheliense",
+        "color": "#d1a93a"
+      },
+      {
+        "id": "desierto",
+        "nombre": "Desértico: Sahara, Namib y Kalahari",
+        "color": "#e8cf7a"
+      },
+      {
+        "id": "estepa_med",
+        "nombre": "Subtropical estepario, en los bordes de los desiertos",
+        "color": "#b8946a"
+      },
+      {
+        "id": "mediterraneo",
+        "nombre": "Subtropical de veranos secos (mediterráneo): Magreb y El Cabo",
+        "color": "#d9822b"
+      },
+      {
+        "id": "subtropical",
+        "nombre": "Subtropical de veranos lluviosos (tipo chino): sureste de Sudáfrica",
+        "color": "#5aa0c8"
+      },
+      {
+        "id": "montana",
+        "nombre": "De montaña: tierras altas de Etiopía y África oriental, Madagascar y Atlas",
+        "color": "#8a7d9c"
+      }
+    ],
+    "centros": {
+      "fuente": "Esquema según el apartado 1.3 del manual y la figura 6.3 (Circulación atmosférica y centros de acción sobre el continente africano; Geografía de los grandes espacios mundiales. Anexo cartográfico, UNED, mapa XI.5, p. 186). Posiciones medias aproximadas.",
+      "leyenda": "A: anticiclón (altas presiones). B: bajas presiones. CIT: convergencia intertropical.",
+      "ventana": [
+        -32,
+        -40,
+        68,
+        42
+      ],
+      "proyeccion": {
+        "tipo": "laea",
+        "rotar": [
+          -16,
+          -1
+        ]
+      },
+      "estaciones": {
+        "enero": {
+          "nombre": "Enero",
+          "texto": [
+            "En enero la convergencia intertropical (CIT) ocupa su posición más meridional: sobre el golfo de Guinea queda hacia los 5° N, pero en el centro y el este del continente baja hasta unos 15° S. Al sur del ecuador es la estación de lluvias, con el máximo de noviembre a enero (manual, apartado 1.3).",
+            "Al norte, las altas presiones subtropicales cubren el Sahara y el Sahel. Sopla el harmatán, un viento seco y cargado de polvo del noreste: es la estación seca, y Uagadugú o Niamey no reciben ni un milímetro en enero.",
+            "En los dos extremos manda la latitud: las borrascas del frente polar recorren el Mediterráneo y dejan las lluvias de invierno del Magreb (Argel, 84 mm en enero), mientras que en El Cabo es verano y apenas llueve."
+          ],
+          "centros": [
+            {
+              "tipo": "A",
+              "nombre": "Anticiclón de las Azores",
+              "lon": -28,
+              "lat": 32
+            },
+            {
+              "tipo": "A",
+              "nombre": "Altas presiones del Sahara",
+              "lon": 12,
+              "lat": 25
+            },
+            {
+              "tipo": "A",
+              "nombre": "Anticiclón de Santa Elena (Atlántico sur)",
+              "lon": -10,
+              "lat": -28
+            },
+            {
+              "tipo": "A",
+              "nombre": "Anticiclón de las Mascareñas (Índico sur)",
+              "lon": 62,
+              "lat": -30
+            },
+            {
+              "tipo": "B",
+              "nombre": "Bajas presiones del África austral",
+              "lon": 26,
+              "lat": -14
+            },
+            {
+              "tipo": "B",
+              "nombre": "Borrascas del Mediterráneo",
+              "lon": 16,
+              "lat": 37
+            }
+          ],
+          "flujos": [
+            {
+              "nombre": "Harmatán: viento seco del noreste",
+              "coords": [
+                [
+                  22,
+                  24
+                ],
+                [
+                  12,
+                  18
+                ],
+                [
+                  2,
+                  13
+                ],
+                [
+                  -8,
+                  9
+                ]
+              ]
+            },
+            {
+              "nombre": "Alisios del noreste sobre el Atlántico",
+              "coords": [
+                [
+                  -18,
+                  28
+                ],
+                [
+                  -24,
+                  20
+                ],
+                [
+                  -26,
+                  12
+                ]
+              ]
+            },
+            {
+              "nombre": "Vientos del noreste en el Índico, que giran al cruzar el ecuador",
+              "coords": [
+                [
+                  56,
+                  14
+                ],
+                [
+                  50,
+                  5
+                ],
+                [
+                  44,
+                  -3
+                ],
+                [
+                  40,
+                  -9
+                ]
+              ]
+            },
+            {
+              "nombre": "Alisios del sureste sobre Madagascar y Mozambique",
+              "coords": [
+                [
+                  62,
+                  -22
+                ],
+                [
+                  53,
+                  -19
+                ],
+                [
+                  45,
+                  -17
+                ],
+                [
+                  38,
+                  -16
+                ]
+              ]
+            },
+            {
+              "nombre": "Vientos del oeste con borrascas",
+              "coords": [
+                [
+                  -14,
+                  40
+                ],
+                [
+                  -2,
+                  38.5
+                ],
+                [
+                  8,
+                  37.5
+                ]
+              ]
+            }
+          ],
+          "lineas": [
+            {
+              "nombre": "Convergencia intertropical (CIT) en enero",
+              "corto": "CIT",
+              "clase": "cit",
+              "rotulo": [
+                -6,
+                3
+              ],
+              "coords": [
+                [
+                  -18,
+                  6
+                ],
+                [
+                  -8,
+                  5.5
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  16,
+                  -1
+                ],
+                [
+                  22,
+                  -6
+                ],
+                [
+                  28,
+                  -11
+                ],
+                [
+                  34,
+                  -14
+                ],
+                [
+                  40,
+                  -16
+                ],
+                [
+                  48,
+                  -16
+                ],
+                [
+                  58,
+                  -13
+                ]
+              ]
+            }
+          ]
+        },
+        "julio": {
+          "nombre": "Julio",
+          "texto": [
+            "En julio y agosto la CIT alcanza su posición más septentrional, hacia los 18° N. El aire húmedo del Atlántico sur avanza hacia el oeste y el centro del continente (el monzón de África occidental) y llueve en la región sudanesa y en el Sahel: Uagadugú recibe 202 mm en julio.",
+            "Al sur del ecuador, las altas presiones del Atlántico (Santa Elena), del interior del continente y del Índico (Mascareñas) dan tiempo seco: es la estación seca en Zambia, Angola o Zimbabue (Lusaka, 0 mm en julio). Solo la costa índica, batida por los alisios del sureste, recibe lluvia (Toamasina, 280 mm).",
+            "Sobre el Sahara se forma una baja térmica, pero el aire que llega es seco y el desierto no recibe lluvias. En El Cabo es invierno y llegan las borrascas del frente polar.",
+            "Entre una posición y otra, la CIT pasa dos veces por el ecuador (marzo-abril y septiembre-octubre): por eso el dominio ecuatorial tiene dos máximos de lluvia."
+          ],
+          "centros": [
+            {
+              "tipo": "A",
+              "nombre": "Anticiclón de las Azores",
+              "lon": -32,
+              "lat": 36
+            },
+            {
+              "tipo": "B",
+              "nombre": "Baja térmica del Sahara",
+              "lon": 4,
+              "lat": 23
+            },
+            {
+              "tipo": "B",
+              "nombre": "Bajas de Arabia y del golfo Pérsico",
+              "lon": 48,
+              "lat": 25
+            },
+            {
+              "tipo": "A",
+              "nombre": "Anticiclón de Santa Elena (Atlántico sur)",
+              "lon": -6,
+              "lat": -25
+            },
+            {
+              "tipo": "A",
+              "nombre": "Altas presiones del África austral",
+              "lon": 24,
+              "lat": -24
+            },
+            {
+              "tipo": "A",
+              "nombre": "Anticiclón de las Mascareñas (Índico sur)",
+              "lon": 62,
+              "lat": -28
+            }
+          ],
+          "flujos": [
+            {
+              "nombre": "Monzón de África occidental: aire húmedo del Atlántico sur",
+              "coords": [
+                [
+                  -6,
+                  -8
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  3,
+                  13
+                ]
+              ]
+            },
+            {
+              "nombre": "Alisios del sureste del Índico",
+              "coords": [
+                [
+                  64,
+                  -20
+                ],
+                [
+                  54,
+                  -18
+                ],
+                [
+                  46,
+                  -16
+                ],
+                [
+                  38,
+                  -14
+                ]
+              ]
+            },
+            {
+              "nombre": "Monzón del suroeste hacia la India",
+              "coords": [
+                [
+                  42,
+                  -4
+                ],
+                [
+                  48,
+                  4
+                ],
+                [
+                  56,
+                  11
+                ],
+                [
+                  64,
+                  15
+                ]
+              ]
+            },
+            {
+              "nombre": "Vientos del norte sobre Egipto",
+              "coords": [
+                [
+                  28,
+                  34
+                ],
+                [
+                  30,
+                  28
+                ],
+                [
+                  31,
+                  22
+                ]
+              ]
+            },
+            {
+              "nombre": "Vientos del oeste con borrascas en El Cabo",
+              "coords": [
+                [
+                  0,
+                  -38
+                ],
+                [
+                  10,
+                  -36
+                ],
+                [
+                  19,
+                  -34.5
+                ]
+              ]
+            }
+          ],
+          "lineas": [
+            {
+              "nombre": "Convergencia intertropical (CIT) en julio",
+              "corto": "CIT",
+              "clase": "cit",
+              "rotulo": [
+                -10,
+                19.5
+              ],
+              "coords": [
+                [
+                  -18,
+                  16
+                ],
+                [
+                  -10,
+                  17
+                ],
+                [
+                  0,
+                  18.5
+                ],
+                [
+                  10,
+                  19
+                ],
+                [
+                  20,
+                  18
+                ],
+                [
+                  30,
+                  16
+                ],
+                [
+                  36,
+                  14
+                ],
+                [
+                  42,
+                  12
+                ],
+                [
+                  50,
+                  13
+                ],
+                [
+                  60,
+                  16
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "recursos": {
+    "cuestionario": "cuestionarios/recursos.json",
+    "agregado": {
+      "clave": "Africa",
+      "nombre": "África (55 países)",
+      "nombreCorto": "África",
+      "paises": [
+        "DZA",
+        "AGO",
+        "BEN",
+        "BWA",
+        "BFA",
+        "BDI",
+        "CMR",
+        "CPV",
+        "CAF",
+        "TCD",
+        "COM",
+        "COD",
+        "COG",
+        "CIV",
+        "DJI",
+        "EGY",
+        "GNQ",
+        "ERI",
+        "SWZ",
+        "ETH",
+        "GAB",
+        "GMB",
+        "GHA",
+        "GIN",
+        "GNB",
+        "KEN",
+        "LSO",
+        "LBR",
+        "LBY",
+        "MDG",
+        "MWI",
+        "MLI",
+        "MRT",
+        "MUS",
+        "MAR",
+        "MOZ",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "STP",
+        "SEN",
+        "SYC",
+        "SLE",
+        "SOM",
+        "ZAF",
+        "SSD",
+        "SDN",
+        "TZA",
+        "TGO",
+        "TUN",
+        "UGA",
+        "ESH",
+        "ZMB",
+        "ZWE"
+      ]
+    },
+    "productos": [
+      "mijo",
+      "sorgo",
+      "maiz",
+      "trigo",
+      "arroz",
+      "cacao",
+      "cafe",
+      "te",
+      "palma",
+      "caucho",
+      "algodon",
+      "cana",
+      "datiles",
+      "aceite_oliva",
+      "vino",
+      "bovino",
+      "ovino",
+      "petroleo",
+      "gas",
+      "carbon",
+      "uranio",
+      "hidraulica",
+      "eolica_solar",
+      "oro",
+      "cobre",
+      "cobalto",
+      "paladio",
+      "bauxita",
+      "hierro",
+      "estano",
+      "litio",
+      "acero",
+      "automoviles"
+    ],
+    "manual": [
+      {
+        "producto": "mijo",
+        "tipo": "cuota",
+        "apartado": "4.1, d",
+        "texto": "Predomina la agricultura extensiva itinerante (mijo, sorgo) asociada a cultivos comerciales (algodón, cacahuete)",
+        "nota": "El manual no da la cuota: aquí se ve el peso de África en el mijo mundial."
+      },
+      {
+        "producto": "mijo",
+        "tipo": "ranking",
+        "apartado": "4.1, d",
+        "texto": "En las sabanas, con una estación seca y una única estación de lluvias, el cultivo predominante es el cereal, como el mijo, sorgo y maíz",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "sorgo",
+        "tipo": "cuota",
+        "apartado": "4.1, d",
+        "texto": "Predomina la agricultura extensiva itinerante (mijo, sorgo)"
+      },
+      {
+        "producto": "sorgo",
+        "tipo": "ranking",
+        "apartado": "4.1, a",
+        "texto": "las llanuras costeras se han convertido en el dominio privilegiado de los cereales (trigo y sorgo)",
+        "n": 4,
+        "nota": "El sorgo es sobre todo un cultivo de la sabana; en el norte domina el trigo.",
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "maiz",
+        "tipo": "ranking",
+        "apartado": "4.1, d y e",
+        "texto": "En las sabanas [...] el cultivo predominante es el cereal, como el mijo, sorgo y maíz",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "trigo",
+        "tipo": "ranking",
+        "apartado": "4.2",
+        "texto": "cultivos tradicionales: mandioca (regiones forestales), mijo (sabana), trigo (África del norte) arroz (Madagascar)",
+        "n": 3,
+        "nota": "Egipto, uno de los mayores importadores de trigo del mundo, compra fuera más de la mitad del que consume.",
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "arroz",
+        "tipo": "ranking",
+        "apartado": "4.2",
+        "texto": "cultivos tradicionales: [...] arroz (Madagascar)",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "cacao",
+        "tipo": "cuota",
+        "apartado": "4.1, e",
+        "texto": "el algodón, cacao, café, palmera aceitera y caucho son productos de exportación importantes"
+      },
+      {
+        "producto": "cacao",
+        "tipo": "ranking",
+        "apartado": "4.2.2",
+        "texto": "En las plantaciones de las tierras bajas tropicales se cultiva caucho, aceite de palma, cacao, y café",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "cafe",
+        "tipo": "ranking",
+        "apartado": "4.2.2",
+        "texto": "en las tierras altas tropicales se cultiva fundamentalmente té y café",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "te",
+        "tipo": "pais",
+        "apartado": "4.2.2",
+        "texto": "en las tierras altas tropicales se cultiva fundamentalmente té y café",
+        "pais": [
+          "KEN"
+        ]
+      },
+      {
+        "producto": "palma",
+        "tipo": "ranking",
+        "apartado": "4.1, e",
+        "texto": "Entre los productos de los bosques tropicales destaca la palmera aceitera, en las áreas costeras occidentales",
+        "n": 4,
+        "nota": "La palma aceitera es africana, pero hoy el 80 % del aceite de palma sale de Indonesia y Malasia.",
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "caucho",
+        "tipo": "pais",
+        "apartado": "4.2.2",
+        "texto": "En las plantaciones de las tierras bajas tropicales se cultiva caucho",
+        "pais": [
+          "CIV",
+          "LBR"
+        ]
+      },
+      {
+        "producto": "algodon",
+        "tipo": "ranking",
+        "apartado": "4.1, d",
+        "texto": "cultivos comerciales (algodón, cacahuete)",
+        "n": 5,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "cana",
+        "tipo": "ranking",
+        "apartado": "1.3",
+        "texto": "caña de azúcar en la costa de Mozambique y de Natal, en la República de Sudáfrica",
+        "n": 3,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "datiles",
+        "tipo": "cuota",
+        "apartado": "4.1, c",
+        "texto": "En los oasis del Sahara [...] el principal cultivo es la palmera datilera y los cereales (trigo y sorgo)"
+      },
+      {
+        "producto": "datiles",
+        "tipo": "ranking",
+        "apartado": "4.1, c",
+        "texto": "En los oasis del Sahara, donde la explotación de las aguas subterráneas permiten el regadío, el principal cultivo es la palmera datilera",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "aceite_oliva",
+        "tipo": "ranking",
+        "apartado": "4.1, a",
+        "texto": "En el borde septentrional y meridional del continente es característico el cultivo de cereales, olivos, verduras, frutas y vid",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "vino",
+        "tipo": "pais",
+        "apartado": "4.1, a",
+        "texto": "En el borde septentrional y meridional del continente es característico el cultivo de cereales, olivos, verduras, frutas y vid",
+        "pais": [
+          "ZAF"
+        ]
+      },
+      {
+        "producto": "bovino",
+        "tipo": "cuota",
+        "apartado": "4.1, d",
+        "texto": "se practica el nomadismo en grandes extensiones de superficie de bovinos, camélidos, caprinos y ovinos"
+      },
+      {
+        "producto": "ovino",
+        "tipo": "cuota",
+        "apartado": "4.2.1",
+        "texto": "Las comunidades ganaderas [...] se dedican fundamentalmente a la ganadería ovina y de camellos"
+      },
+      {
+        "producto": "petroleo",
+        "tipo": "cuota",
+        "apartado": "5.2",
+        "texto": "El continente africano a finales de 2015 representaba el 10,3% de la producción mundial de petróleo"
+      },
+      {
+        "producto": "petroleo",
+        "tipo": "ranking",
+        "apartado": "5.2",
+        "texto": "la producción de petróleo se concentra en cinco países: Nigeria, Angola, Argelia [...], Egipto y Libia",
+        "n": 5,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "gas",
+        "tipo": "ranking",
+        "apartado": "5.2",
+        "texto": "Argelia (que además es el primer productor africano de gas natural)",
+        "n": 4,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "carbon",
+        "tipo": "ranking",
+        "apartado": "5.2",
+        "texto": "Los principales yacimientos de carbón están localizados en la República de Sudáfrica, Botswana y Zimbabwe",
+        "n": 3,
+        "nota": "Solo Sudáfrica supera el 0,5 % de la producción mundial. Botsuana y Zimbabue no llegan.",
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "uranio",
+        "tipo": "cuota",
+        "apartado": "5.2",
+        "texto": "África posee, aproximadamente, un tercio de la producción mundial de uranio"
+      },
+      {
+        "producto": "uranio",
+        "tipo": "pais",
+        "apartado": "5.2",
+        "texto": "Los mayores yacimientos de uranio se encuentran en Níger y Namibia, que ocupan el cuarto y quinto lugar mundial",
+        "pais": [
+          "NAM",
+          "NER"
+        ],
+        "nota": "Níger cayó en 2023-2024 tras el golpe de Estado, el cierre de la frontera con Benín y la nacionalización de la mina de Arlit (2025)."
+      },
+      {
+        "producto": "hidraulica",
+        "tipo": "ranking",
+        "apartado": "5.2",
+        "texto": "Entre las principales presas destacan Assuan en el Nilo (Egipto); Owen Falls [...] (Uganda); Akosomba en el Volta (Ghana); Kariba en el Zambeze",
+        "n": 5,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ],
+        "nota": "La Gran Presa del Renacimiento de Etiopía (GERD), en el Nilo Azul, se inauguró en septiembre de 2025: es la mayor de África."
+      },
+      {
+        "producto": "eolica_solar",
+        "tipo": "cuota",
+        "apartado": "5.2",
+        "texto": "En cuanto al uso de las energías renovables, la utilización de la energía solar es muy limitada"
+      },
+      {
+        "producto": "oro",
+        "tipo": "pais",
+        "apartado": "5.1",
+        "texto": "Ocupa los primeros puestos del mundo en la producción de oro (República de Sudáfrica)",
+        "pais": [
+          "ZAF",
+          "GHA"
+        ],
+        "nota": "Sudáfrica fue el primer productor mundial hasta 2006; hoy Ghana la ha adelantado."
+      },
+      {
+        "producto": "cobre",
+        "tipo": "pais",
+        "apartado": "5.2",
+        "texto": "cobre (República Sudafricana, Zambia y República Democrática del Congo, son los mayores productores del mundo)",
+        "pais": [
+          "COD",
+          "ZMB",
+          "ZAF"
+        ]
+      },
+      {
+        "producto": "cobalto",
+        "tipo": "pais",
+        "apartado": "5.2",
+        "texto": "constituye la primera zona mundial productora de oro, diamantes, cobalto, platino, cromo y cobre [...] cobalto (República Democrática del Congo)",
+        "pais": [
+          "COD"
+        ]
+      },
+      {
+        "producto": "paladio",
+        "tipo": "cuota",
+        "apartado": "5.2",
+        "texto": "la principal región minera [...] constituye la primera zona mundial productora de oro, diamantes, cobalto, platino, cromo y cobre",
+        "nota": "No hay serie de platino en este atlas: el paladio sale de los mismos yacimientos (Bushveld en Sudáfrica, Great Dyke en Zimbabue)."
+      },
+      {
+        "producto": "bauxita",
+        "tipo": "pais",
+        "apartado": "5.2",
+        "texto": "El subsuelo de muchos países del norte y oeste del continente contiene numerosos minerales (hierro, bauxita, uranio y fosfatos)",
+        "pais": [
+          "GIN"
+        ]
+      },
+      {
+        "producto": "hierro",
+        "tipo": "ranking",
+        "apartado": "5.1",
+        "texto": "Ligado a los levantamientos de los antiguos macizos (por ejemplo, los montes Nimba en Liberia) se encuentran yacimientos de hierro",
+        "n": 3,
+        "nota": "Simandou (Guinea), el mayor yacimiento de hierro sin explotar del mundo, empezó a exportar en noviembre de 2025.",
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "estano",
+        "tipo": "ranking",
+        "apartado": "5.1",
+        "texto": "también posee platino, níquel, cobre, cromo, zinc, plomo, estaño, hierro, bauxita, fosfatos, manganeso y cobalto",
+        "n": 3,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "acero",
+        "tipo": "ranking",
+        "apartado": "6.1",
+        "texto": "la República de Sudáfrica, donde se ha desarrollado una industria muy diversificada: industria siderúrgica química, industria del petróleo, industria del automóvil",
+        "n": 3,
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      },
+      {
+        "producto": "automoviles",
+        "tipo": "ranking",
+        "apartado": "6.1",
+        "texto": "la República de Sudáfrica, donde se ha desarrollado una industria muy diversificada: [...] industria del automóvil",
+        "n": 3,
+        "nota": "Marruecos (Tánger y Kenitra) se ha convertido en el otro gran fabricante de automóviles de África.",
+        "paises": [
+          "DZA",
+          "AGO",
+          "BEN",
+          "BWA",
+          "BFA",
+          "BDI",
+          "CMR",
+          "CPV",
+          "CAF",
+          "TCD",
+          "COM",
+          "COD",
+          "COG",
+          "CIV",
+          "DJI",
+          "EGY",
+          "GNQ",
+          "ERI",
+          "SWZ",
+          "ETH",
+          "GAB",
+          "GMB",
+          "GHA",
+          "GIN",
+          "GNB",
+          "KEN",
+          "LSO",
+          "LBR",
+          "LBY",
+          "MDG",
+          "MWI",
+          "MLI",
+          "MRT",
+          "MUS",
+          "MAR",
+          "MOZ",
+          "NAM",
+          "NER",
+          "NGA",
+          "RWA",
+          "STP",
+          "SEN",
+          "SYC",
+          "SLE",
+          "SOM",
+          "ZAF",
+          "SSD",
+          "SDN",
+          "TZA",
+          "TGO",
+          "TUN",
+          "UGA",
+          "ESH",
+          "ZMB",
+          "ZWE"
+        ]
+      }
+    ],
+    "energia": {
+      "datos": "datos/energia.json",
+      "desde": 1990,
+      "porDefecto": "ZAF",
+      "comparar": "AFRICA",
+      "paises": [
+        "ZAF",
+        "EGY",
+        "DZA",
+        "MAR",
+        "AFRICA",
+        "IND",
+        "BRA",
+        "ESP",
+        "UE27",
+        "MUNDO"
+      ]
+    },
+    "agrario": {
+      "datos": "datos/agrario.json",
+      "comparadores": [
+        "ESP",
+        "IND",
+        "BRA",
+        "USA",
+        "SSF",
+        "MEA",
+        "WLD"
+      ]
+    }
+  },
+  "poblacion": {
+    "cuestionario": "cuestionarios/poblacion.json",
+    "porDefecto": "NGA",
+    "comparar": "ETH",
+    "transicionComparar": "EGY",
+    "comparadores": [
+      "ESP",
+      "EUR",
+      "ASI",
+      "LAC",
+      "AFR",
+      "MUNDO"
+    ],
+    "explorador": {
+      "x": "fecundidad",
+      "y": "esperanza_vida",
+      "anio": 2024
+    }
+  },
+  "ciudades": {
+    "cuestionario": "cuestionarios/ciudades.json",
+    "datos": "datos/ciudades.json",
+    "porDefecto": "NGA",
+    "comparar": "EGY",
+    "etiquetas": 3000,
+    "trazados": [
+      {
+        "nombre": "Valle y delta del Nilo",
+        "tipo": "area",
+        "coords": [
+          [
+            29.9,
+            31.05
+          ],
+          [
+            31.0,
+            31.6
+          ],
+          [
+            32.2,
+            31.3
+          ],
+          [
+            31.45,
+            30.05
+          ],
+          [
+            31.35,
+            29.4
+          ],
+          [
+            31.05,
+            28.3
+          ],
+          [
+            30.95,
+            27.6
+          ],
+          [
+            31.45,
+            26.95
+          ],
+          [
+            32.75,
+            26.0
+          ],
+          [
+            32.95,
+            25.2
+          ],
+          [
+            33.0,
+            24.1
+          ],
+          [
+            32.8,
+            24.1
+          ],
+          [
+            32.55,
+            25.2
+          ],
+          [
+            32.3,
+            25.95
+          ],
+          [
+            31.15,
+            26.75
+          ],
+          [
+            30.7,
+            27.6
+          ],
+          [
+            30.75,
+            28.4
+          ],
+          [
+            30.95,
+            29.4
+          ],
+          [
+            31.05,
+            30.0
+          ]
+        ],
+        "rotulo": [
+          33.6,
+          27.5
+        ],
+        "nota": "El 95 % de los egipcios vive en el 4 % del territorio: el valle y el delta, con densidades de más de 1.000 hab./km² (apartado 3.3.2).",
+        "visible": true
+      },
+      {
+        "nombre": "Corredor costero del golfo de Guinea (Abiyán-Lagos)",
+        "tipo": "linea",
+        "coords": [
+          [
+            -4.03,
+            5.32
+          ],
+          [
+            -1.6,
+            5.1
+          ],
+          [
+            -0.2,
+            5.56
+          ],
+          [
+            1.22,
+            6.13
+          ],
+          [
+            2.43,
+            6.37
+          ],
+          [
+            3.39,
+            6.45
+          ]
+        ],
+        "rotulo": [
+          -0.5,
+          4.4
+        ],
+        "nota": "Abiyán, Accra, Lomé, Cotonú y Lagos: unos 1.000 km de costa donde se suceden grandes puertos y capitales (apartados 3.3.2 y 6.2.1).",
+        "visible": true
+      },
+      {
+        "nombre": "Gauteng (Johannesburgo, Ekurhuleni y Pretoria)",
+        "tipo": "area",
+        "coords": [
+          [
+            27.55,
+            -26.55
+          ],
+          [
+            28.65,
+            -26.55
+          ],
+          [
+            28.65,
+            -25.45
+          ],
+          [
+            27.85,
+            -25.45
+          ]
+        ],
+        "rotulo": [
+          29.2,
+          -25.9
+        ],
+        "nota": "La aglomeración nacida del oro del Witwatersrand, hoy la mayor región urbana e industrial de África austral (apartados 5.2 y 6.2.2).",
+        "visible": false
+      },
+      {
+        "nombre": "Copperbelt y Katanga (Kitwe-Lubumbashi)",
+        "tipo": "area",
+        "coords": [
+          [
+            25.4,
+            -10.6
+          ],
+          [
+            27.7,
+            -11.0
+          ],
+          [
+            28.9,
+            -12.4
+          ],
+          [
+            28.5,
+            -13.3
+          ],
+          [
+            27.3,
+            -12.9
+          ],
+          [
+            25.3,
+            -11.6
+          ]
+        ],
+        "rotulo": [
+          29.6,
+          -12.0
+        ],
+        "nota": "Ciudades mineras del cobre y el cobalto, a unos 2.000 km de los puertos de exportación (apartado 5.2).",
+        "visible": false
+      }
+    ],
+    "urbanizacion": {
+      "agregados": [
+        "africa",
+        "AFN",
+        "AFO",
+        "AFC",
+        "AFE",
+        "AFS",
+        "SSA",
+        "WLD"
+      ],
+      "porDefecto": [
+        "africa",
+        "NGA",
+        "ETH",
+        "WLD"
+      ],
+      "comparadores": [
+        "CHN",
+        "IND",
+        "BRA",
+        "ESP"
+      ]
+    },
+    "tamano": {
+      "comparadores": [
+        "IND",
+        "CHN",
+        "BRA",
+        "USA",
+        "WLD"
+      ]
+    }
+  },
+  "paisajes": {
+    "archivo": "datos/paisajes.json"
+  }
+}

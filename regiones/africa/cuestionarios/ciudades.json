@@ -1,0 +1,265 @@
+{
+ "titulo": "Ciudades y redes urbanas de África",
+ "preguntas": [
+  {
+   "id": "mayor-ciudad",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 2025
+   },
+   "enunciado": "En el mapa de 2025, ¿cuál es la mayor ciudad de África según la ONU?",
+   "opciones": [
+    {
+     "t": "El Cairo, con 25,6 millones, muy por delante de Lagos (12,8), Luanda (11,4) y Kinsasa (10,9)",
+     "r": "Con el criterio común de la ONU (World Urbanization Prospects 2025), El Cairo incluye Guiza y gran parte del delta cercano.",
+     "ok": true
+    },
+    {
+     "t": "Lagos",
+     "r": "Es la segunda."
+    },
+    {
+     "t": "Johannesburgo",
+     "r": "Tiene 7,1 millones."
+    },
+    {
+     "t": "Kinsasa",
+     "r": "Es la cuarta."
+    }
+   ],
+   "explicacion": [
+    "En el cuadro 6.5 del manual, El Cairo tenía 11,9 millones de aglomeración."
+   ],
+   "manual": "Apartado 3.4 y cuadro 6.5"
+  },
+  {
+   "id": "mapa-1975",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 1975
+   },
+   "enunciado": "Comparad el mapa de 1975 con el de 2025. ¿Qué ha ocurrido?",
+   "opciones": [
+    {
+     "t": "En 1975 solo nueve ciudades africanas pasaban del millón; en 2025 son 88, y 37 superan los 2,5 millones. El crecimiento ha sido especialmente rápido en el África subsahariana (Luanda, Dar es Salaam, Adís Abeba, Kinsasa)",
+     "r": "El manual: el proceso de urbanización comenzó en los años cincuenta con una fuerte concentración en las grandes ciudades (3.4).",
+     "ok": true
+    },
+    {
+     "t": "Las ciudades han perdido población",
+     "r": "Han crecido muchísimo."
+    },
+    {
+     "t": "Solo ha crecido El Cairo",
+     "r": "Crecen casi todas."
+    },
+    {
+     "t": "No hay cambios",
+     "r": "Los cambios son enormes."
+    }
+   ],
+   "explicacion": [
+    "Dar es Salaam ha pasado de 0,3 millones en 1975 a 7,8 en 2025."
+   ],
+   "manual": "Apartado 3.4"
+  },
+  {
+   "id": "nilo",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 2025,
+    "trazados": [
+     "Valle y delta del Nilo"
+    ]
+   },
+   "enunciado": "Activad el trazado del valle y el delta del Nilo. ¿Qué muestra?",
+   "opciones": [
+    {
+     "t": "Una larga hilera de ciudades a lo largo del río y una concentración enorme en el delta: casi toda la población urbana de Egipto vive en el 4 % del territorio que riega el Nilo",
+     "r": "El manual cita el valle bajo y el delta del Nilo, con más de 600 hab./km² (3.3.2).",
+     "ok": true
+    },
+    {
+     "t": "Ciudades repartidas por todo el desierto",
+     "r": "Fuera del valle apenas hay ciudades."
+    },
+    {
+     "t": "Ciudades solo en la costa del mar Rojo",
+     "r": "Son pocas y pequeñas."
+    },
+    {
+     "t": "Que Egipto apenas tiene ciudades",
+     "r": "Tiene la mayor ciudad de África."
+    }
+   ],
+   "explicacion": [
+    "El criterio de densidad de la ONU agrupa parte del valle del Alto Egipto en una «ciudad» de Luxor de 4,2 millones."
+   ],
+   "manual": "Apartado 3.3.2"
+  },
+  {
+   "id": "guinea",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 2025,
+    "trazados": [
+     "Corredor costero del golfo de Guinea (Abiyán-Lagos)"
+    ]
+   },
+   "enunciado": "Activad el corredor costero del golfo de Guinea. ¿Por qué se concentran allí las ciudades?",
+   "opciones": [
+    {
+     "t": "Por la herencia colonial: los puertos por donde salían el cacao, el café, el aceite de palma y los minerales se convirtieron en capitales y centros industriales (Abiyán, Accra, Lomé, Cotonú, Lagos)",
+     "r": "El manual: la orientación hacia el exterior desde la época colonial explica el fuerte desarrollo de las ciudades costeras (3.3.2 y 3.4).",
+     "ok": true
+    },
+    {
+     "t": "Porque el interior es un desierto",
+     "r": "El interior del golfo de Guinea es húmedo y agrícola."
+    },
+    {
+     "t": "Porque allí hay grandes minas de oro",
+     "r": "Hay oro en Ghana, pero no explica las ciudades costeras."
+    },
+    {
+     "t": "Porque son ciudades medievales",
+     "r": "La mayoría son de origen colonial."
+    }
+   ],
+   "explicacion": [
+    "La CEDEAO proyecta una autopista costera de unos 1.000 km entre Abiyán y Lagos que unirá estas cinco grandes ciudades portuarias."
+   ],
+   "manual": "Apartados 3.3.2, 3.4 y 6.2.1"
+  },
+  {
+   "id": "macrocefalia-eth",
+   "vista": {
+    "pestana": "jerarquia",
+    "pais": "ETH",
+    "comparar": "NGA"
+   },
+   "enunciado": "En la jerarquía urbana, comparad Etiopía con Nigeria. ¿Qué muestran?",
+   "opciones": [
+    {
+     "t": "Etiopía tiene una red macrocéfala: Adís Abeba es más de diez veces mayor que la segunda ciudad. Nigeria, en cambio, tiene varias grandes ciudades (Lagos, Onitsha, Kano, Ibadán, Abuya) y se acerca más a la regla rango-tamaño",
+     "r": "El manual: inexistencia de una red urbana integrada y una macrocefalia cada vez más marcada (3.4).",
+     "ok": true
+    },
+    {
+     "t": "Las dos siguen la regla rango-tamaño",
+     "r": "Etiopía se aparta mucho de ella."
+    },
+    {
+     "t": "Nigeria es más macrocéfala",
+     "r": "Es al revés."
+    },
+    {
+     "t": "Etiopía no tiene ciudades",
+     "r": "Adís Abeba tiene 6,7 millones."
+    }
+   ],
+   "explicacion": [
+    "Probad también Angola, Costa de Marfil, Malí o Uganda."
+   ],
+   "manual": "Apartado 3.4"
+  },
+  {
+   "id": "urbanizacion",
+   "vista": {
+    "pestana": "urbanizacion",
+    "series": [
+     "africa",
+     "AFN",
+     "AFE",
+     "WLD"
+    ]
+   },
+   "enunciado": "En la pestaña de urbanización, comparad África con el mundo. ¿Qué veis?",
+   "opciones": [
+    {
+     "t": "África sigue siendo el continente menos urbanizado (46 % en 2025, frente al 58 % del mundo), pero la distancia se reduce: en 2050 la ONU prevé casi un 60 %",
+     "r": "El manual daba un 40 % para 2015 (3.4).",
+     "ok": true
+    },
+    {
+     "t": "África ya es más urbana que el mundo",
+     "r": "Todavía no."
+    },
+    {
+     "t": "La urbanización africana se ha detenido",
+     "r": "Crece más deprisa que en ningún otro continente."
+    },
+    {
+     "t": "África es tan urbana como Europa",
+     "r": "Europa está en el 75 %."
+    }
+   ],
+   "explicacion": [
+    "Comparad las subregiones: África austral (62 %) frente a África oriental (32 %)."
+   ],
+   "manual": "Apartado 3.4"
+  },
+  {
+   "id": "luanda",
+   "vista": {
+    "pestana": "mapa",
+    "anio": 2025,
+    "ciudad": "AGO|Luanda"
+   },
+   "enunciado": "Buscad Luanda en el mapa de 2025. ¿Por qué ha crecido tanto?",
+   "opciones": [
+    {
+     "t": "Por la llegada de millones de desplazados durante la guerra civil (1975-2002) y por el auge del petróleo: hoy tiene 11,4 millones y es la tercera ciudad de África",
+     "r": "En el cuadro 6.5 del manual tenía 2,8 millones de habitantes en la ciudad.",
+     "ok": true
+    },
+    {
+     "t": "Por la industria del automóvil",
+     "r": "Angola apenas tiene industria del automóvil."
+    },
+    {
+     "t": "Porque es una ciudad medieval",
+     "r": "La fundaron los portugueses en 1576."
+    },
+    {
+     "t": "Porque está en las Tierras Altas",
+     "r": "Está en la costa."
+    }
+   ],
+   "explicacion": [
+    "Luanda es nueve veces mayor que la segunda ciudad de Angola: un caso extremo de macrocefalia."
+   ],
+   "manual": "Apartado 3.4 y cuadro 6.5"
+  },
+  {
+   "id": "manual-cuadro",
+   "vista": {
+    "pestana": "manual"
+   },
+   "enunciado": "En la pestaña del manual, comparad el cuadro 6.5 con los datos de hoy. ¿Por qué no coinciden las cifras de Johannesburgo?",
+   "opciones": [
+    {
+     "t": "Porque cada fuente delimita la ciudad de otra manera: el manual da 0,96 millones en la ciudad y 4,4 en la aglomeración; el censo de 2022, 4,8 millones en el municipio metropolitano, y la ONU, 7,1 millones en la ciudad continua definida por la densidad",
+     "r": "Comparad siempre cifras con la misma definición de ciudad.",
+     "ok": true
+    },
+    {
+     "t": "Porque Johannesburgo ha perdido población",
+     "r": "Ha crecido mucho."
+    },
+    {
+     "t": "Porque una de las cifras está equivocada",
+     "r": "Todas son correctas: miden cosas distintas."
+    },
+    {
+     "t": "Porque el censo no incluye a los extranjeros",
+     "r": "Los incluye."
+    }
+   ],
+   "explicacion": [
+    "Lo mismo ocurre con El Cairo y Guiza, que el manual separa y la ONU une."
+   ],
+   "manual": "Apartado 3.4 y cuadro 6.5"
+  }
+ ]
+}

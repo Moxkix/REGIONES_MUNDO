@@ -201,8 +201,15 @@
       "capitulo": 6,
       "titulo": "África",
       "subtitulo": "Contrastes naturales y sociales",
-      "disponible": false,
-      "motores": [],
+      "disponible": true,
+      "motores": [
+        "atlas",
+        "climas",
+        "recursos",
+        "poblacion",
+        "ciudades",
+        "paisajes"
+      ],
       "color": "#8f5530",
       "paises": [
         "DZA",

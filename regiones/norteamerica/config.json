@@ -825,7 +825,7 @@
       "JPN",
       "CHN",
       "AUS",
-      "NAM",
+      "AMN",
       "EUR",
       "MUNDO"
     ],
@@ -1192,7 +1192,7 @@
     "urbanizacion": {
       "agregados": [
         "norteamerica",
-        "NAM",
+        "AMN",
         "DEV",
         "EUR",
         "WLD"

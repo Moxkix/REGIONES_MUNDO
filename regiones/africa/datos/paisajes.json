@@ -1,0 +1,1702 @@
+{
+ "titulo": "Paisajes de África",
+ "nota": "Las fotografías proceden de Wikimedia Commons y se cargan desde allí con su autor y su licencia (comprobados el 12 de diciembre de 2026). Los climogramas de referencia son los de la estación más próxima con normales 1991-2020: en algunos casos está lejos y la nota de cada paisaje explica la diferencia.",
+ "paisajes": [
+  {
+   "id": "ituri-selva",
+   "titulo": "La selva ecuatorial de Ituri vista desde el aire",
+   "lugar": "Bosque de Ituri, en el borde nororiental de la cubeta del Congo",
+   "pais": "República Democrática del Congo",
+   "lat": 1.4,
+   "lon": 28.6,
+   "tolerancia": 400,
+   "estacion": "makoua",
+   "foto": {
+    "archivo": "File:Rainforest - Ituri (20874628148).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Rainforest_-_Ituri_%2820874628148%29.jpg/1920px-Rainforest_-_Ituri_%2820874628148%29.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_%2820874628148%29.jpg",
+    "autor": "MONUSCO Photos (Abel Kavanagh)",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Bosque denso y continuo visto desde un helicóptero, con copas de árboles de distintas alturas y tonos de verde hasta el horizonte"
+   },
+   "mirar": [
+    "El dosel continuo: las copas de los árboles cubren todo el suelo hasta el horizonte.",
+    "Las distintas alturas y tonos de verde: varios pisos de árboles de especies muy variadas.",
+    "Algún árbol que sobresale por encima del resto (los emergentes, de más de 40 m).",
+    "La ausencia de campos y de caminos: es un bosque primario, muy poco poblado."
+   ],
+   "koppen": "Am",
+   "distractores": [
+    "Aw",
+    "Cfa",
+    "BSh"
+   ],
+   "clima": "Ecuatorial (Af o Am). En Makoua, la estación de referencia, sobre el mismo ecuador, la temperatura media oscila entre 24,2 y 25,9 °C (menos de 2 °C de amplitud) y llueven 1.642 mm, con dos máximos (abril y octubre) y ningún mes por debajo de 50 mm.",
+   "notaKoppen": "Ituri está a más de 1.000 km de Makoua, al otro lado de la cubeta del Congo, pero a la misma latitud: el clima es el mismo ecuatorial, algo más lluvioso. La RDC no tiene normales climatológicas publicadas en la colección de la OMM.",
+   "localizacion": "Noreste de la República Democrática del Congo, cerca del ecuador, entre la cubeta del Congo y las Tierras Altas del Rift.",
+   "preguntas": [
+    {
+     "id": "ituri-clima",
+     "enunciado": "¿Qué rasgos del clima explican este bosque, según el manual?",
+     "opciones": [
+      {
+       "t": "Temperaturas altas y constantes (unos 25 °C, con menos de 3 °C de amplitud) y lluvias abundantes (1.500-2.000 mm) repartidas en más de diez meses, con dos máximos",
+       "r": "Es el dominio ecuatorial del apartado 1.4.1.",
+       "ok": true
+      },
+      {
+       "t": "Una estación seca de seis a nueve meses",
+       "r": "Eso es la sabana espinosa del Sahel."
+      },
+      {
+       "t": "Lluvias de invierno y veranos secos",
+       "r": "Es el clima mediterráneo de los extremos del continente."
+      },
+      {
+       "t": "Temperaturas que bajan de 0 °C en invierno",
+       "r": "Junto al ecuador no hay invierno térmico."
+      }
+     ],
+     "explicacion": [
+      "La CIT pasa dos veces al año sobre el ecuador (marzo-abril y septiembre-octubre): por eso hay dos máximos de lluvia."
+     ]
+    },
+    {
+     "id": "ituri-suelo",
+     "enunciado": "¿Por qué este bosque tan exuberante crece sobre suelos pobres?",
+     "opciones": [
+      {
+       "t": "Las lluvias continuas lavan el suelo (lixiviación) y se llevan los minerales; queda un suelo ferralítico rojo, rico en hierro y aluminio pero pobre en calcio, potasio y magnesio. Los nutrientes están en la propia vegetación",
+       "r": "Por eso, al talar el bosque, los cultivos se agotan en dos o tres años.",
+       "ok": true
+      },
+      {
+       "t": "Porque los suelos son volcánicos y muy fértiles",
+       "r": "Eso ocurre solo en algunas montañas, como las del oeste de Camerún o los Virunga."
+      },
+      {
+       "t": "Porque el suelo está helado parte del año",
+       "r": "No hay heladas en el ecuador."
+      },
+      {
+       "t": "Porque es un suelo salino",
+       "r": "Los suelos salinos son propios de los desiertos."
+      }
+     ],
+     "explicacion": [
+      "El manual explica la agricultura itinerante por rozas (apartado 4.2.1) como respuesta a esta pobreza del suelo."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Bosque de Ituri, en el noreste de la RDC (hacia 1° N), en el borde de la cubeta del Congo.",
+    "b": "Ecuatorial (Af/Am): unos 25 °C todo el año, con una amplitud menor de 3 °C, y lluvias de 1.500-2.000 mm repartidas en todos los meses, con dos máximos ligados al paso de la CIT.",
+    "c": "Bosque denso siempre verde (selva ecuatorial), con varios pisos de árboles muy variados. Actividades: explotación forestal, caza y agricultura itinerante por rozas de mandioca, plátano y maíz; densidades de población muy bajas."
+   },
+   "manual": "Apartados 1.4.1 y 4.2.1; figuras 6.4 y 6.7",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "vegetacion",
+     "texto": "Formaciones vegetales"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Makoua"
+    }
+   ]
+  },
+  {
+   "id": "serengeti-sabana",
+   "titulo": "Sabana con acacias en el Serengeti",
+   "lugar": "Parque Nacional del Serengeti, al este del lago Victoria",
+   "pais": "Tanzania",
+   "lat": -2.1644,
+   "lon": 33.915,
+   "tolerancia": 200,
+   "estacion": "mwanza",
+   "foto": {
+    "archivo": "File:Serengeti-Landscape-2012.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/1920px-Serengeti-Landscape-2012.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG",
+    "autor": "Bjørn Christian Tørrissen",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Llanura cubierta de hierba alta y amarillenta con algunas acacias aisladas de copa plana bajo un cielo azul"
+   },
+   "mirar": [
+    "La hierba alta, ya amarillenta: la estación seca ha empezado (la foto es de finales de agosto).",
+    "Las acacias aisladas, con la copa plana en forma de sombrilla.",
+    "La llanura abierta y ondulada, sin campos de cultivo.",
+    "La ausencia de bosque continuo: los árboles están dispersos."
+   ],
+   "koppen": "Aw",
+   "distractores": [
+    "Af",
+    "BWh",
+    "Cfb"
+   ],
+   "clima": "Tropical con estación seca (Aw). En Mwanza, a orillas del lago Victoria, la temperatura media está entre 22 y 24 °C todo el año (la altitud la modera) y llueven 1.115 mm, casi todos de octubre a mayo; de junio a agosto apenas llueve.",
+   "notaKoppen": "El Serengeti está a unos 120 km al este de Mwanza y algo más alto: llueve menos (entre 500 y 900 mm) y la sabana es más abierta.",
+   "localizacion": "Norte de Tanzania, en las Tierras Altas de África oriental, entre el lago Victoria y el Rift.",
+   "preguntas": [
+    {
+     "id": "serengeti-veg",
+     "enunciado": "¿Qué formación vegetal es y de qué depende?",
+     "opciones": [
+      {
+       "t": "Sabana arbolada o herbácea, con hierbas altas y acacias de copa en sombrilla: depende de la alternancia de una estación húmeda y otra seca de varios meses",
+       "r": "El manual describe estas sabanas en el apartado 1.4.2.",
+       "ok": true
+      },
+      {
+       "t": "Estepa mediterránea",
+       "r": "La estepa mediterránea está en los bordes del Sahara y del Kalahari."
+      },
+      {
+       "t": "Bosque denso ecuatorial degradado",
+       "r": "No hay restos de bosque denso: es la vegetación propia de este clima."
+      },
+      {
+       "t": "Desierto",
+       "r": "Llueve demasiado para un desierto."
+      }
+     ],
+     "explicacion": [
+      "El fuego de la estación seca, natural o provocado por los pastores, mantiene la sabana abierta y frena el avance de los árboles."
+     ]
+    },
+    {
+     "id": "serengeti-uso",
+     "enunciado": "¿Qué uso tiene hoy este espacio?",
+     "opciones": [
+      {
+       "t": "Es un parque nacional, con gran fauna (la migración de los ñus) y un turismo de safari muy importante para la economía de Tanzania",
+       "r": "El turismo de naturaleza es una de las grandes fuentes de divisas de Tanzania y Kenia.",
+       "ok": true
+      },
+      {
+       "t": "Plantaciones de té",
+       "r": "El té se cultiva en tierras altas más húmedas."
+      },
+      {
+       "t": "Agricultura de regadío intensiva",
+       "r": "No hay regadío en el parque."
+      },
+      {
+       "t": "Minería de cobre",
+       "r": "El cobre está en el Copperbelt de Zambia y la RDC."
+      }
+     ],
+     "explicacion": [
+      "Fuera de los parques, las sabanas de África oriental son tierras de pastores (masáis) y de agricultura de maíz y mijo."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Serengeti, en el norte de Tanzania (2° S), en las Tierras Altas de África oriental, al este del lago Victoria.",
+    "b": "Tropical con estación seca (Aw): temperaturas suaves todo el año por la altitud (22-24 °C de media) y unos 800-1.100 mm de lluvia concentrados de octubre a mayo, con varios meses secos en el invierno austral.",
+    "c": "Sabana de hierbas altas con acacias aisladas. Uso: parque nacional con gran fauna y turismo de safari; alrededor, ganadería de los pastores masáis y agricultura de cereales."
+   },
+   "manual": "Apartados 1.2 y 1.4.2; figuras 6.1 y 6.7",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "vegetacion",
+     "texto": "Formaciones vegetales"
+    },
+    {
+     "pagina": "atlas.html",
+     "ancla": "relieve",
+     "texto": "Tierras Altas y Tierras Bajas"
+    }
+   ]
+  },
+  {
+   "id": "guesselbodi-sahel",
+   "titulo": "Final de la estación seca en el Sahel",
+   "lugar": "Guesselbodi, unos 25 km al sureste de Niamey",
+   "pais": "Níger",
+   "lat": 13.4132,
+   "lon": 2.3566,
+   "tolerancia": 150,
+   "estacion": "niamey",
+   "foto": {
+    "archivo": "File:Niger, Guesselbodi (8), view of village.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Niger%2C_Guesselbodi_%288%29%2C_view_of_village.jpg/1920px-Niger%2C_Guesselbodi_%288%29%2C_view_of_village.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Niger%2C_Guesselbodi_%288%29%2C_view_of_village.jpg",
+    "autor": "NigerTZai",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Paisaje llano de suelo arenoso y desnudo con árboles dispersos y algunas casas de una aldea al fondo, bajo un cielo blanquecino"
+   },
+   "mirar": [
+    "El suelo arenoso y casi desnudo: la hierba ha desaparecido al final de la estación seca (marzo).",
+    "Los árboles dispersos, pequeños y espinosos (acacias).",
+    "La aldea al fondo, con casas bajas de adobe.",
+    "El cielo blanquecino, cargado de polvo: es la época del harmatán."
+   ],
+   "koppen": "BSh",
+   "distractores": [
+    "Aw",
+    "BWh",
+    "Csa"
+   ],
+   "clima": "Semiárido cálido (BSh). En Niamey llueven 554 mm, casi todos de junio a septiembre (193 mm en agosto); de noviembre a marzo no cae ni una gota. Es uno de los lugares más calurosos del mundo: 30 °C de media anual y casi 35 °C en abril, antes de las lluvias.",
+   "notaKoppen": "",
+   "localizacion": "Suroeste de Níger, en el Sahel, a la orilla izquierda del río Níger.",
+   "preguntas": [
+    {
+     "id": "guesselbodi-estacion",
+     "enunciado": "La foto es de marzo. ¿Por qué el paisaje está tan seco?",
+     "opciones": [
+      {
+       "t": "Porque en invierno la CIT está muy al sur y sobre el Sahel dominan las altas presiones y el harmatán, un viento seco del noreste: llevan seis o siete meses sin llover",
+       "r": "Las lluvias llegan con el monzón del Atlántico cuando la CIT sube hacia el norte, en julio y agosto.",
+       "ok": true
+      },
+      {
+       "t": "Porque es un desierto donde no llueve nunca",
+       "r": "En Niamey llueven más de 500 mm al año."
+      },
+      {
+       "t": "Porque es invierno y hace frío",
+       "r": "Marzo es uno de los meses más calurosos."
+      },
+      {
+       "t": "Porque el río Níger se ha secado",
+       "r": "El Níger no se seca; además, el paisaje depende de la lluvia, no del río."
+      }
+     ],
+     "explicacion": [
+      "Mirad el climograma de Niamey: ocho meses por debajo de 30 mm."
+     ]
+    },
+    {
+     "id": "guesselbodi-desert",
+     "enunciado": "¿Qué problema ambiental señala el manual en esta franja?",
+     "opciones": [
+      {
+       "t": "La desertificación: el aumento del ganado y de la población, la tala de árboles para leña y las sequías han degradado la vegetación y el suelo",
+       "r": "Apartados 4.1 d) y conclusión. Guesselbodi es precisamente un bosque protegido donde se ensayó la recuperación de la vegetación.",
+       "ok": true
+      },
+      {
+       "t": "La deforestación de la selva ecuatorial",
+       "r": "La selva está mucho más al sur."
+      },
+      {
+       "t": "La contaminación industrial",
+       "r": "Casi no hay industria en el Sahel."
+      },
+      {
+       "t": "La salinización por el regadío",
+       "r": "Es un problema de los grandes regadíos, no de estas tierras de secano."
+      }
+     ],
+     "explicacion": [
+      "El Sahel es una zona de contacto entre pastores nómadas y campesinos: mijo y sorgo en la estación de lluvias, ganado el resto del año."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Guesselbodi, cerca de Niamey, en el suroeste de Níger (13° N), en el Sahel, entre el Sahara y la sabana sudanesa.",
+    "b": "Semiárido cálido (BSh): unos 550 mm concentrados en una corta estación de lluvias (junio-septiembre) cuando sube la CIT, y una larga estación seca de ocho meses con el harmatán. Muy caluroso: 30 °C de media, casi 35 °C antes de las lluvias.",
+    "c": "Sabana espinosa con acacias dispersas, muy degradada. Agricultura de secano de mijo y sorgo en la estación de lluvias, ganadería extensiva y recogida de leña; grave riesgo de desertificación."
+   },
+   "manual": "Apartados 1.3, 1.4.2 c) y 4.1 d)",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=mijo",
+     "texto": "Producción de mijo en el mundo"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Niamey"
+    }
+   ]
+  },
+  {
+   "id": "djenne-mezquita",
+   "titulo": "La Gran Mezquita de Yenné",
+   "lugar": "Yenné (Djenné), en el delta interior del Níger",
+   "pais": "Malí",
+   "lat": 13.9052,
+   "lon": -4.5554,
+   "tolerancia": 150,
+   "estacion": "mopti",
+   "foto": {
+    "archivo": "File:MaliDjennéMosquée.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/MaliDjenn%C3%A9Mosqu%C3%A9e.JPG/1920px-MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
+    "autor": "BluesyPete",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Gran edificio de adobe color arena con torres y vigas de madera que sobresalen de los muros, bajo un cielo azul"
+   },
+   "mirar": [
+    "Los muros de adobe (banco), de barro y paja, del color de la tierra.",
+    "Las vigas de madera de palmera que sobresalen: sirven de andamio para el revoque anual.",
+    "El cielo despejado y la luz intensa del final de la estación seca.",
+    "La plaza de tierra, que se usa como mercado los lunes."
+   ],
+   "koppen": "BSh",
+   "distractores": [
+    "Aw",
+    "BWh",
+    "Am"
+   ],
+   "clima": "Semiárido cálido (BSh). En Mopti, a 100 km, llueven 519 mm, casi todos de junio a septiembre, y hay ocho meses secos. La media anual es de 29 °C, con 34,5 °C en mayo.",
+   "notaKoppen": "",
+   "localizacion": "Centro de Malí, en una isla del río Bani, en el delta interior del Níger, que se inunda cada año en la estación de lluvias.",
+   "preguntas": [
+    {
+     "id": "djenne-ciudad",
+     "enunciado": "¿Qué tipo de ciudad es Yenné según la clasificación del manual?",
+     "opciones": [
+      {
+       "t": "Una ciudad histórica precolonial, nacida del comercio transahariano y del islam, en el contacto entre el Sahel y la sabana",
+       "r": "El manual distingue las ciudades históricas de las de origen colonial (apartado 3.4.1).",
+       "ok": true
+      },
+      {
+       "t": "Una ciudad colonial fundada por los franceses",
+       "r": "La mezquita actual se reconstruyó en 1907, pero la ciudad existe desde la Edad Media."
+      },
+      {
+       "t": "Una ciudad minera",
+       "r": "No hay minas en el delta interior."
+      },
+      {
+       "t": "Una gran metrópoli costera",
+       "r": "Está en el interior, a más de 1.000 km del mar."
+      }
+     ],
+     "explicacion": [
+      "Está declarada Patrimonio de la Humanidad por la UNESCO."
+     ]
+    },
+    {
+     "id": "djenne-delta",
+     "enunciado": "¿Qué permite la agricultura en el delta interior del Níger, en pleno Sahel?",
+     "opciones": [
+      {
+       "t": "La crecida anual del Níger y del Bani, que inunda la llanura: se cultiva arroz y se pastorea en los terrenos que deja el agua",
+       "r": "El manual cita el regadío del Níger entre las áreas de agricultura más intensiva del Sahel (4.1 d).",
+       "ok": true
+      },
+      {
+       "t": "Las lluvias abundantes de todo el año",
+       "r": "Solo llueve unos 500 mm en verano."
+      },
+      {
+       "t": "Los oasis de agua subterránea",
+       "r": "Los oasis son propios del Sahara."
+      },
+      {
+       "t": "Las plantaciones de cacao",
+       "r": "El cacao necesita un clima mucho más húmedo."
+      }
+     ],
+     "explicacion": [
+      "La crecida llega en otoño, después de las lluvias, porque el agua tarda meses en bajar desde el macizo de Futa Yallon."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Yenné, en el centro de Malí (14° N), en el delta interior del Níger, en el Sahel.",
+    "b": "Semiárido cálido (BSh): unos 500 mm de lluvia en una corta estación húmeda de verano y ocho meses secos; muy caluroso todo el año.",
+    "c": "Ciudad histórica de adobe en una llanura inundable. Agricultura de arroz en las tierras que inunda el río, pesca, ganadería trashumante y comercio; turismo cultural, hoy frenado por la inseguridad."
+   },
+   "manual": "Apartados 3.4.1 y 4.1 d)",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "agro",
+     "texto": "Regiones agrarias"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Mopti"
+    }
+   ]
+  },
+  {
+   "id": "erg-chebbi",
+   "titulo": "Las dunas del erg Chebbi al atardecer",
+   "lugar": "Erg Chebbi, junto a Merzouga, en el borde del Sahara",
+   "pais": "Marruecos",
+   "lat": 31.2015,
+   "lon": -4.0235,
+   "tolerancia": 200,
+   "estacion": "ouarzazate",
+   "foto": {
+    "archivo": "File:Erg Chebbi sunset.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Erg_Chebbi_sunset.jpg/1920px-Erg_Chebbi_sunset.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Erg_Chebbi_sunset.jpg",
+    "autor": "Thomas Fuhrmann",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Dunas de arena anaranjada con ondulaciones finas y el sol poniéndose en el horizonte"
+   },
+   "mirar": [
+    "Las dunas de arena, sin ninguna planta.",
+    "Los rizos (ripples) que el viento dibuja en la superficie de la arena.",
+    "Las crestas afiladas de las dunas, que avanzan con el viento.",
+    "El horizonte despejado, sin nubes."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BSk",
+    "Csa",
+    "Aw"
+   ],
+   "clima": "Desierto cálido (BWh). En Uarzazat, la estación de referencia, solo llueven 115 mm al año, irregulares, y la temperatura media pasa de 9,6 °C en enero a 30,8 °C en julio: más de 20 °C de amplitud anual, y mucha más entre el día y la noche.",
+   "notaKoppen": "El erg Chebbi está a unos 250 km al este de Uarzazat, ya fuera del Atlas: es todavía más seco (unos 60-80 mm al año).",
+   "localizacion": "Sureste de Marruecos, junto a la frontera argelina, al sur del Alto Atlas.",
+   "preguntas": [
+    {
+     "id": "erg-forma",
+     "enunciado": "¿Qué forma del modelado desértico es y cómo se forma?",
+     "opciones": [
+      {
+       "t": "Un erg: un mar de dunas formado por la acumulación de arena que transporta el viento",
+       "r": "El manual distingue los ergs (dunas) de los regs (llanuras de cantos), formados por la abrasión y la fragmentación de las rocas.",
+       "ok": true
+      },
+      {
+       "t": "Un reg, una llanura de guijarros",
+       "r": "En la foto no hay piedras, solo arena."
+      },
+      {
+       "t": "Una hamada, una meseta rocosa",
+       "r": "La hamada es roca desnuda, sin arena."
+      },
+      {
+       "t": "Una duna litoral",
+       "r": "Está a cientos de kilómetros del mar."
+      }
+     ],
+     "explicacion": [
+      "Los ergs ocupan solo una parte pequeña del Sahara: la mayor parte son regs y hamadas."
+     ]
+    },
+    {
+     "id": "erg-temp",
+     "enunciado": "¿Por qué las temperaturas varían tanto entre el día y la noche?",
+     "opciones": [
+      {
+       "t": "Porque el cielo despejado y el aire seco dejan que el suelo se caliente mucho de día y pierda el calor por radiación de noche",
+       "r": "El manual habla de diferencias de hasta 50 °C entre el día y la noche (apartado 1.4.3).",
+       "ok": true
+      },
+      {
+       "t": "Por la altitud",
+       "r": "El desierto está a unos 700 m, no es eso."
+      },
+      {
+       "t": "Por la cercanía del mar",
+       "r": "El mar suaviza las temperaturas, no las extrema."
+      },
+      {
+       "t": "Por las nubes nocturnas",
+       "r": "Precisamente no hay nubes."
+      }
+     ],
+     "explicacion": [
+      "Esa amplitud térmica fragmenta las rocas y produce la arena que acumulan los ergs."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Erg Chebbi, en el sureste de Marruecos (31° N), en el borde noroccidental del Sahara, al sur del Atlas.",
+    "b": "Desierto cálido (BWh): menos de 100 mm de lluvia al año, muy irregulares, bajo las altas presiones subtropicales; veranos muy calurosos, inviernos frescos y enorme amplitud entre el día y la noche.",
+    "c": "Erg (mar de dunas) sin vegetación. Actividad: turismo de desierto (excursiones en camello, campamentos) desde Merzouga; alrededor, pequeños oasis y ganadería nómada."
+   },
+   "manual": "Apartado 1.4.3",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "clima",
+     "texto": "Tipos de clima de Köppen"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Uarzazat"
+    }
+   ]
+  },
+  {
+   "id": "assekrem-ahaggar",
+   "titulo": "Picos volcánicos del Assekrem, en el Ahaggar",
+   "lugar": "Meseta del Assekrem, en el macizo del Ahaggar (Hoggar)",
+   "pais": "Argelia",
+   "lat": 23.2588,
+   "lon": 5.6363,
+   "tolerancia": 150,
+   "estacion": "tamanrasset",
+   "foto": {
+    "archivo": "File:Assekrem (ahaggar national park).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Assekrem_%28ahaggar_national_park%29.jpg/1920px-Assekrem_%28ahaggar_national_park%29.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Assekrem_%28ahaggar_national_park%29.jpg",
+    "autor": "Houcine.lk",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Montañas oscuras y desnudas con picos en forma de torre y laderas cubiertas de piedras, iluminadas por la luz dorada del amanecer"
+   },
+   "mirar": [
+    "Los picos en forma de torre o de pitón: son chimeneas volcánicas que la erosión ha dejado al descubierto.",
+    "Las laderas cubiertas de piedras sueltas, sin suelo ni vegetación.",
+    "El color oscuro de las rocas volcánicas (basaltos y fonolitas).",
+    "El sendero que sube a la meseta, a más de 2.700 m."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BWk",
+    "ET",
+    "BSh"
+   ],
+   "clima": "Desierto cálido (BWh) de montaña. En Tamanrasset, a 1.372 m, solo llueven 58 mm al año; la media va de 12,7 °C en enero a 29,8 °C en junio. En el Assekrem, 1.400 m más arriba, hace bastante más frío y en invierno hiela.",
+   "notaKoppen": "Con la altitud, el Assekrem tiene veranos frescos y podría clasificarse como BWk; Tamanrasset, a 50 km, es BWh.",
+   "localizacion": "Sur de Argelia, en el centro del Sahara, a unos 50 km al norte de Tamanrasset.",
+   "preguntas": [
+    {
+     "id": "assekrem-relieve",
+     "enunciado": "¿Qué tipo de relieve es el Ahaggar según el manual?",
+     "opciones": [
+      {
+       "t": "Un macizo del zócalo antiguo levantado, con coladas y chimeneas volcánicas recientes encima, en las Tierras Bajas del Sahara",
+       "r": "El manual cita el Ahaggar y el Tibesti entre los macizos que se elevan sobre las cuencas del Sahara.",
+       "ok": true
+      },
+      {
+       "t": "Una cordillera alpina, como el Atlas",
+       "r": "El Atlas es la única cordillera alpina de África."
+      },
+      {
+       "t": "Un erg",
+       "r": "Los ergs son campos de dunas, no montañas."
+      },
+      {
+       "t": "Un fragmento del Rift Valley",
+       "r": "El Rift está en África oriental."
+      }
+     ],
+     "explicacion": [
+      "Activad la capa de relieve del atlas y buscad el Ahaggar y el Tibesti."
+     ]
+    },
+    {
+     "id": "assekrem-vida",
+     "enunciado": "¿Qué actividad tradicional tiene la población de este macizo?",
+     "opciones": [
+      {
+       "t": "El pastoreo nómada de los tuaregs, con camellos y cabras, y el comercio caravanero; hoy también el turismo de montaña",
+       "r": "El manual cita a los tuaregs del área del Sahel-Sahara entre los grupos nómadas (apartado 3.2).",
+       "ok": true
+      },
+      {
+       "t": "Las plantaciones de cacao",
+       "r": "Imposible con menos de 100 mm de lluvia."
+      },
+      {
+       "t": "La agricultura de secano de trigo",
+       "r": "No hay lluvia suficiente."
+      },
+      {
+       "t": "La minería del carbón",
+       "r": "No hay carbón en el Ahaggar."
+      }
+     ],
+     "explicacion": [
+      "El ermitaño Charles de Foucauld construyó aquí un refugio en 1911, hoy visitado por los turistas."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Meseta del Assekrem, en el macizo del Ahaggar, en el sur de Argelia (23° N), en pleno Sahara.",
+    "b": "Desierto cálido de montaña (BWh, con tendencia a BWk por la altitud): menos de 60 mm de lluvia al año, cielos despejados, fuerte amplitud térmica diaria y heladas en invierno en las cumbres.",
+    "c": "Macizo volcánico sin vegetación, con algunas acacias y pastos en los cauces secos (uadis). Pastoreo nómada tuareg y turismo de montaña desde Tamanrasset."
+   },
+   "manual": "Apartados 1.2.1 y 1.4.3",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "relieve",
+     "texto": "Grandes unidades de relieve"
+    },
+    {
+     "pagina": "atlas.html",
+     "ancla": "altitud",
+     "texto": "Altitud"
+    }
+   ]
+  },
+  {
+   "id": "ghardaia-palmeral",
+   "titulo": "El palmeral de Gardaya, en el valle del M'zab",
+   "lugar": "Palmeral de Gardaya (Ghardaïa), en el valle del M'zab",
+   "pais": "Argelia",
+   "lat": 32.49,
+   "lon": 3.67,
+   "tolerancia": 150,
+   "estacion": "ghardaia",
+   "foto": {
+    "archivo": "File:Palmerai de Ghardaïa.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Palmerai_de_Gharda%C3%AFa.JPG/1920px-Palmerai_de_Gharda%C3%AFa.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palmerai_de_Gharda%C3%AFa.JPG",
+    "autor": "Djamai Wissem",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Palmeras datileras junto a una charca de agua con juncos, bajo un cielo azul con nubes"
+   },
+   "mirar": [
+    "Las palmeras datileras, muy juntas.",
+    "El agua retenida en el cauce: el uadi solo lleva agua tras las raras lluvias.",
+    "Las plantas que crecen junto al agua (juncos, hierbas).",
+    "El contraste con el desierto pedregoso que rodea el valle."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BSk",
+    "Csa",
+    "BWk"
+   ],
+   "clima": "Desierto cálido (BWh). En Gardaya solo llueven 75 mm al año; la temperatura media va de 11,3 °C en enero a 34,5 °C en julio.",
+   "notaKoppen": "",
+   "localizacion": "Norte del Sahara argelino, a unos 500 km al sur de Argel.",
+   "preguntas": [
+    {
+     "id": "ghardaia-agua",
+     "enunciado": "¿De dónde sale el agua que mantiene este palmeral?",
+     "opciones": [
+      {
+       "t": "De las aguas subterráneas, que se sacan con pozos, y de las crecidas ocasionales del uadi, que se retienen con presas y se reparten por canales",
+       "r": "El manual: en los oasis, la explotación de las aguas subterráneas permite el regadío (apartado 4.1 c).",
+       "ok": true
+      },
+      {
+       "t": "De la lluvia, abundante en invierno",
+       "r": "Solo llueven 75 mm al año."
+      },
+      {
+       "t": "De un gran río permanente, como el Nilo",
+       "r": "El M'zab es un uadi, seco casi todo el año."
+      },
+      {
+       "t": "Del deshielo del Atlas",
+       "r": "El Atlas queda a cientos de kilómetros."
+      }
+     ],
+     "explicacion": [
+      "Los mozabitas construyeron hace siglos un ingenioso sistema de pozos, presas y canales para repartir el agua de las crecidas."
+     ]
+    },
+    {
+     "id": "ghardaia-cultivo",
+     "enunciado": "¿Qué cultivos tiene un oasis como este?",
+     "opciones": [
+      {
+       "t": "La palmera datilera y, a su sombra, frutales, hortalizas y cereales (trigo y sorgo)",
+       "r": "El manual: en los oasis del Sahara el principal cultivo es la palmera datilera y los cereales.",
+       "ok": true
+      },
+      {
+       "t": "Café y cacao",
+       "r": "Son cultivos tropicales húmedos."
+      },
+      {
+       "t": "Arroz inundado",
+       "r": "Necesitaría demasiada agua."
+      },
+      {
+       "t": "Té",
+       "r": "El té necesita lluvias abundantes."
+      }
+     ],
+     "explicacion": [
+      "Argelia es el tercer productor mundial de dátiles."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Gardaya, en el valle del M'zab, en el norte del Sahara argelino (32,5° N).",
+    "b": "Desierto cálido (BWh): unos 75 mm de lluvia al año, muy irregulares; inviernos suaves (11 °C) y veranos muy calurosos (34,5 °C).",
+    "c": "Oasis con palmeral de palmera datilera regado con aguas subterráneas y las crecidas del uadi; cultivos en pisos bajo las palmeras. Ciudad histórica (ksar) mozabita, Patrimonio de la Humanidad, con comercio y turismo."
+   },
+   "manual": "Apartados 1.4.3 y 4.1 c)",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=datiles",
+     "texto": "Producción de dátiles en el mundo"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Gardaya"
+    }
+   ]
+  },
+  {
+   "id": "nilo-luxor",
+   "titulo": "El límite de los cultivos en el valle del Nilo",
+   "lugar": "Valle del Nilo cerca de Luxor (Alto Egipto)",
+   "pais": "Egipto",
+   "lat": 25.7,
+   "lon": 32.64,
+   "tolerancia": 200,
+   "estacion": "asuan",
+   "foto": {
+    "archivo": "File:Crop limit, Nile Valley-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Crop_limit%2C_Nile_Valley-2.jpg/1920px-Crop_limit%2C_Nile_Valley-2.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Crop_limit%2C_Nile_Valley-2.jpg",
+    "autor": "Fanny Schertzer",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Vista aérea de campos verdes regados, divididos en parcelas pequeñas, que terminan bruscamente ante el desierto ocre"
+   },
+   "mirar": [
+    "Los campos verdes, en parcelas pequeñas y regulares.",
+    "El límite brusco entre el verde regado y el desierto ocre: es la línea hasta donde llega el agua.",
+    "Los canales y las hileras de palmeras que separan las parcelas.",
+    "Las casas, construidas en el borde del desierto para no ocupar tierra fértil."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BSh",
+    "Csa",
+    "Aw"
+   ],
+   "clima": "Desierto cálido extremo (BWh). En Asuán no llegan a caer 2 mm al año; la media va de 16,3 °C en enero a 35,1 °C en julio. Sin el agua del Nilo no habría ningún cultivo.",
+   "notaKoppen": "Luxor está a unos 200 km al norte de Asuán: el clima es el mismo.",
+   "localizacion": "Alto Egipto, en el valle del Nilo, entre Asuán y El Cairo.",
+   "preguntas": [
+    {
+     "id": "nilo-densidad",
+     "enunciado": "¿Qué consecuencia tiene este paisaje en la distribución de la población egipcia?",
+     "opciones": [
+      {
+       "t": "Casi toda la población se concentra en el valle y el delta del Nilo, con más de 600 hab./km², mientras que el resto del país, desierto, está casi vacío",
+       "r": "El manual cita el valle bajo y el delta del Nilo entre las regiones de alta densidad (apartado 3.3.2).",
+       "ok": true
+      },
+      {
+       "t": "La población se reparte por igual por todo el país",
+       "r": "El 95 % de los egipcios vive en el 4 % del territorio."
+      },
+      {
+       "t": "La mayoría vive en los oasis del desierto occidental",
+       "r": "Los oasis tienen muy poca población."
+      },
+      {
+       "t": "La mayoría vive en las costas del mar Rojo",
+       "r": "Son poco pobladas, salvo algunos centros turísticos."
+      }
+     ],
+     "explicacion": [
+      "Comparad en el atlas la capa de densidad con la de clima."
+     ]
+    },
+    {
+     "id": "nilo-asuan",
+     "enunciado": "¿Qué cambió en este regadío la presa de Asuán (1970)?",
+     "opciones": [
+      {
+       "t": "Permite regar todo el año y hacer dos o tres cosechas, porque regula la crecida; pero retiene el limo fértil, que hay que sustituir con abonos",
+       "r": "El manual cita la presa de Asuán entre las grandes presas africanas (apartado 5.2).",
+       "ok": true
+      },
+      {
+       "t": "Secó el valle por completo",
+       "r": "El regadío depende precisamente de ella."
+      },
+      {
+       "t": "Hizo que lloviera más",
+       "r": "Una presa no cambia el clima regional."
+      },
+      {
+       "t": "Llevó el agua del Nilo hasta el Sahara central",
+       "r": "Solo algunos proyectos, como Toshka, riegan zonas del desierto occidental."
+      }
+     ],
+     "explicacion": [
+      "Hoy la Gran Presa del Renacimiento de Etiopía, aguas arriba, preocupa a Egipto porque puede reducir el caudal del Nilo Azul."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Valle del Nilo cerca de Luxor, en el Alto Egipto (26° N), en el desierto oriental del Sahara.",
+    "b": "Desierto cálido extremo (BWh): prácticamente sin lluvia, inviernos suaves y veranos muy calurosos, bajo las altas presiones subtropicales.",
+    "c": "Agricultura intensiva de regadío con el agua del Nilo (cereales, caña de azúcar, algodón, forrajes y hortalizas, con palmeras), con dos o tres cosechas al año; densidades rurales altísimas. Fuera del valle, desierto sin vegetación."
+   },
+   "manual": "Apartados 3.3.2, 4.2.1 y 5.2",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "densidad",
+     "texto": "Densidad de población"
+    },
+    {
+     "pagina": "ciudades.html",
+     "ancla": "mapa",
+     "texto": "Ciudades del valle del Nilo"
+    }
+   ]
+  },
+  {
+   "id": "ifrane-cedros",
+   "titulo": "Bosque de cedros del Atlas cerca de Ifrane",
+   "lugar": "Parque Nacional de Ifrane, en el Atlas Medio",
+   "pais": "Marruecos",
+   "lat": 33.4165,
+   "lon": -5.0812,
+   "tolerancia": 100,
+   "estacion": "ifrane",
+   "foto": {
+    "archivo": "File:Atlas Cedar Forest Ifrane Morocco - panoramio.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Atlas_Cedar_Forest_Ifrane_Morocco_-_panoramio.jpg/1920px-Atlas_Cedar_Forest_Ifrane_Morocco_-_panoramio.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Atlas_Cedar_Forest_Ifrane_Morocco_-_panoramio.jpg",
+    "autor": "Hiroki Ogawa",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "Cedros altos de copa densa y oscura junto a una carretera, con el suelo cubierto de hierba seca"
+   },
+   "mirar": [
+    "Los cedros, coníferas altas de copa densa y hoja perenne.",
+    "El suelo pedregoso cubierto de hierba y matorral.",
+    "El bosque claro, con los árboles separados.",
+    "La carretera: el bosque es muy visitado por los turistas que suben desde Fez y Mequínez."
+   ],
+   "koppen": "Csa",
+   "distractores": [
+    "Csb",
+    "BSk",
+    "Cfb"
+   ],
+   "clima": "Mediterráneo de montaña (Csa, en el límite con Csb). En Ifrane, a 1.663 m, llueven 961 mm, sobre todo en invierno (143 mm en diciembre), con nieve frecuente; el verano es seco. La media de enero es de 4,2 °C y la de julio, de 22,8 °C.",
+   "notaKoppen": "",
+   "localizacion": "Norte de Marruecos, en el Atlas Medio, a unos 60 km al sur de Fez.",
+   "preguntas": [
+    {
+     "id": "ifrane-lluvia",
+     "enunciado": "¿Por qué aquí, en el norte de África, llueve casi 1.000 mm?",
+     "opciones": [
+      {
+       "t": "Por la altitud y la exposición: las borrascas del frente polar que llegan del Atlántico en invierno descargan al subir por las montañas del Atlas",
+       "r": "El manual: en el Atlas la media térmica es de solo 14 °C y la vegetación es el bosque mediterráneo de montaña.",
+       "ok": true
+      },
+      {
+       "t": "Por el monzón de verano",
+       "r": "En verano no llueve: es el clima mediterráneo."
+      },
+      {
+       "t": "Porque está junto al ecuador",
+       "r": "Está a 33° N."
+      },
+      {
+       "t": "Por la corriente fría de Canarias",
+       "r": "Las corrientes frías dan aridez, no lluvia."
+      }
+     ],
+     "explicacion": [
+      "Al sur del Atlas, a sotavento, empieza el desierto: comparad Ifrane con Uarzazat en los climogramas."
+     ]
+    },
+    {
+     "id": "ifrane-uso",
+     "enunciado": "¿Qué uso tienen estas montañas según el manual?",
+     "opciones": [
+      {
+       "t": "Ganadería extensiva en los pastos y producción de madera, que se usa también como leña",
+       "r": "Apartado 4.1 b). El sobrepastoreo y la tala amenazan el cedro del Atlas, hoy en peligro.",
+       "ok": true
+      },
+      {
+       "t": "Plantaciones de cacao",
+       "r": "Hace demasiado frío."
+      },
+      {
+       "t": "Arrozales",
+       "r": "No hay agua ni calor suficientes."
+      },
+      {
+       "t": "Minería del oro",
+       "r": "No es una región minera."
+      }
+     ],
+     "explicacion": [
+      "En estos cedrales vive el macaco de Berbería, el único mono salvaje del norte de África."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Atlas Medio, cerca de Ifrane, en el norte de Marruecos (33,5° N), a unos 1.700 m de altitud.",
+    "b": "Mediterráneo de montaña (Csa/Csb): unos 950 mm, con máximo en invierno por las borrascas del frente polar y nieve frecuente; verano seco y fresco; inviernos fríos (4 °C de media en enero).",
+    "c": "Bosque mediterráneo de montaña de cedros del Atlas y encinas. Ganadería extensiva, explotación de madera y leña, y turismo de montaña y de nieve."
+   },
+   "manual": "Apartados 1.2.3, 1.4.4 c) y 4.1 b)",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "vegetacion",
+     "texto": "Formaciones vegetales"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Ifrane"
+    }
+   ]
+  },
+  {
+   "id": "franschhoek-vinedos",
+   "titulo": "Viñedos en el valle de Franschhoek",
+   "lugar": "Valle de Franschhoek, en la región vinícola del Cabo",
+   "pais": "Sudáfrica",
+   "lat": -33.91,
+   "lon": 19.12,
+   "tolerancia": 120,
+   "estacion": "ciudaddelcabo",
+   "foto": {
+    "archivo": "File:Franschhoek vineyard, Western Cape, South Africa (20318232350).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Franschhoek_vineyard%2C_Western_Cape%2C_South_Africa_%2820318232350%29.jpg/1920px-Franschhoek_vineyard%2C_Western_Cape%2C_South_Africa_%2820318232350%29.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Franschhoek_vineyard%2C_Western_Cape%2C_South_Africa_%2820318232350%29.jpg",
+    "autor": "South African Tourism",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Hileras de viñas con hojas rojizas de otoño al pie de montañas rocosas, bajo nubes rosadas al atardecer"
+   },
+   "mirar": [
+    "Las hileras de viñas, con las hojas rojizas del otoño austral (abril).",
+    "Las montañas de arenisca de la cordillera del Cabo al fondo.",
+    "El cultivo ordenado y mecanizable: es una agricultura comercial.",
+    "Las laderas con matorral, sin bosque."
+   ],
+   "koppen": "Csb",
+   "distractores": [
+    "Csa",
+    "Cfb",
+    "BSk"
+   ],
+   "clima": "Mediterráneo de verano templado (Csb). En Ciudad del Cabo llueven 493 mm, sobre todo de mayo a agosto (el invierno austral), y el verano es seco; la media va de 12,7 °C en julio a 21,9 °C en febrero.",
+   "notaKoppen": "Franschhoek está a unos 60 km, al pie de las montañas: llueve más (unos 900 mm) y el verano es más caluroso.",
+   "localizacion": "Suroeste de Sudáfrica, en la provincia del Cabo Occidental, al este de Ciudad del Cabo.",
+   "preguntas": [
+    {
+     "id": "franschhoek-clima",
+     "enunciado": "¿Por qué en el extremo sur de África hay un clima mediterráneo?",
+     "opciones": [
+      {
+       "t": "Porque está hacia los 34° S: en verano domina el anticiclón subtropical y en invierno llegan las borrascas del frente polar, igual que en el Magreb pero con las estaciones invertidas",
+       "r": "El manual: el clima mediterráneo se da en los extremos norte y sur del continente, a partir del paralelo 30° (apartado 1.4.4 c).",
+       "ok": true
+      },
+      {
+       "t": "Por la corriente cálida de Mozambique",
+       "r": "Esa corriente da lluvia en la costa oriental, no un clima mediterráneo."
+      },
+      {
+       "t": "Por la altitud",
+       "r": "Está casi al nivel del mar."
+      },
+      {
+       "t": "Por el monzón",
+       "r": "No hay monzón en el sur de África."
+      }
+     ],
+     "explicacion": [
+      "Comparad los climogramas de Ciudad del Cabo y Argel: el mismo ritmo, con seis meses de diferencia."
+     ]
+    },
+    {
+     "id": "franschhoek-agri",
+     "enunciado": "¿Qué tipo de agricultura es esta?",
+     "opciones": [
+      {
+       "t": "Una agricultura comercial y mecanizada de tipo mediterráneo (vid, frutales), orientada al mercado interior y a la exportación",
+       "r": "El manual cita la vid entre los cultivos del área mediterránea (4.1 a). Sudáfrica es el octavo productor mundial de vino.",
+       "ok": true
+      },
+      {
+       "t": "Agricultura itinerante de subsistencia",
+       "r": "Es la de las sabanas húmedas y los bosques tropicales."
+      },
+      {
+       "t": "Plantación de cacao",
+       "r": "El cacao es tropical."
+      },
+      {
+       "t": "Ganadería nómada",
+       "r": "No hay nomadismo en esta región."
+      }
+     ],
+     "explicacion": [
+      "Los primeros viñedos los plantaron hugonotes franceses a finales del siglo XVII: Franschhoek significa «rincón francés»."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Valle de Franschhoek, en el suroeste de Sudáfrica (34° S), al este de Ciudad del Cabo.",
+    "b": "Mediterráneo de verano templado (Csb): lluvias de invierno (de mayo a agosto) por las borrascas del frente polar y verano seco bajo el anticiclón subtropical; temperaturas suaves.",
+    "c": "Viñedos y frutales de agricultura comercial mecanizada, orientada a la exportación de vino y fruta; vegetación natural de matorral esclerófilo (fynbos). Turismo enológico."
+   },
+   "manual": "Apartados 1.2.3, 1.4.4 c) y 4.1 a)",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=vino",
+     "texto": "Producción de vino en el mundo"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Ciudad del Cabo"
+    }
+   ]
+  },
+  {
+   "id": "antananarivo-arrozales",
+   "titulo": "Arrozales en las Tierras Altas de Madagascar",
+   "lugar": "Alrededores de Antananarivo, en las Tierras Altas centrales",
+   "pais": "Madagascar",
+   "lat": -18.9,
+   "lon": 47.5,
+   "tolerancia": 120,
+   "estacion": "antananarivo",
+   "foto": {
+    "archivo": "File:Mada03-0032.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mada03-0032.jpg/1920px-Mada03-0032.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mada03-0032.jpg",
+    "autor": "Moongateclimber",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Arrozales en terrazas y parcelas inundadas al pie de una aldea de casas de ladrillo rojo, con humo de quemas"
+   },
+   "mirar": [
+    "Las parcelas de arroz en el fondo del valle, unas inundadas y otras cosechadas.",
+    "Las terrazas en las laderas, que retienen el agua.",
+    "Las casas de ladrillo rojo de la aldea, en lo alto, fuera de la tierra regable.",
+    "El humo de las quemas: la foto es de agosto, en la estación seca."
+   ],
+   "koppen": "Cwa",
+   "distractores": [
+    "Af",
+    "Aw",
+    "Csb"
+   ],
+   "clima": "Subtropical de altura con invierno seco (Cwa). En Antananarivo, a 1.310 m, llueven 1.171 mm, casi todos de noviembre a marzo (312 mm en enero); de mayo a septiembre apenas llueve. La altitud suaviza el calor: de 15,6 °C en julio a 22,1 °C en diciembre.",
+   "notaKoppen": "",
+   "localizacion": "Centro de Madagascar, en las Tierras Altas, entre 1.200 y 1.500 m de altitud.",
+   "preguntas": [
+    {
+     "id": "tana-clima",
+     "enunciado": "Madagascar está en el trópico. ¿Por qué no tiene aquí un clima tropical cálido?",
+     "opciones": [
+      {
+       "t": "Por la altitud: a más de 1.200 m la temperatura media baja a unos 20 °C y el mes más frío no llega a 18 °C; es un clima tropical de altura (Cwa en Köppen)",
+       "r": "El manual: en las montañas y altas mesetas, la altitud modifica los rasgos que marca la latitud (1.4.2 d).",
+       "ok": true
+      },
+      {
+       "t": "Por la corriente fría de Benguela",
+       "r": "Benguela baña la costa de Namibia, al otro lado del continente."
+      },
+      {
+       "t": "Porque está fuera del trópico",
+       "r": "Antananarivo está a 19° S, dentro del trópico."
+      },
+      {
+       "t": "Porque es un desierto",
+       "r": "Llueven más de 1.100 mm."
+      }
+     ],
+     "explicacion": [
+      "La costa oriental de Madagascar, a barlovento de los alisios, es ecuatorial (Toamasina: 3.198 mm)."
+     ]
+    },
+    {
+     "id": "tana-arroz",
+     "enunciado": "¿Qué cultivo es la base de la alimentación de Madagascar según el manual?",
+     "opciones": [
+      {
+       "t": "El arroz, cultivado en parcelas inundadas y terrazas",
+       "r": "El manual cita el arroz de Madagascar entre los cultivos tradicionales (apartado 4.2). Los malgaches, de origen en parte austronesio, son grandes consumidores de arroz.",
+       "ok": true
+      },
+      {
+       "t": "El mijo",
+       "r": "Es el cereal del Sahel."
+      },
+      {
+       "t": "La mandioca",
+       "r": "Es importante, pero el manual asocia la mandioca a las regiones forestales."
+      },
+      {
+       "t": "El trigo",
+       "r": "Es el cereal del norte de África."
+      }
+     ],
+     "explicacion": [
+      "El sistema de rozas por fuego en las colinas (tavy) ha causado una fuerte erosión en las Tierras Altas."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Alrededores de Antananarivo, en las Tierras Altas del centro de Madagascar (19° S), a unos 1.300 m.",
+    "b": "Tropical de altura con invierno seco (Cwa): lluvias de verano (noviembre-marzo) de unos 1.200 mm y estación seca de mayo a septiembre; temperaturas suaves por la altitud (15-22 °C).",
+    "c": "Arrozales en los fondos de valle y en terrazas, con colinas deforestadas (tanety) cubiertas de pradera; agricultura familiar muy intensiva en trabajo y alta densidad rural."
+   },
+   "manual": "Apartados 1.2, 1.4.2 d) y 4.2",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=arroz",
+     "texto": "Producción de arroz en el mundo"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Antananarivo"
+    }
+   ]
+  },
+  {
+   "id": "ashanti-cacao",
+   "titulo": "Secado del cacao en una finca de Ashanti",
+   "lugar": "Nkyerepoaso, municipio de Juaben, al este de Kumasi (región de Ashanti)",
+   "pais": "Ghana",
+   "lat": 6.8,
+   "lon": -1.4,
+   "tolerancia": 120,
+   "estacion": "kumasi",
+   "foto": {
+    "archivo": "File:A cocoa farm in Ghana.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/A_cocoa_farm_in_Ghana.jpg/1920px-A_cocoa_farm_in_Ghana.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:A_cocoa_farm_in_Ghana.jpg",
+    "autor": "King Bangaba",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Un agricultor remueve granos de cacao extendidos al sol sobre una mesa de secado, con árboles frondosos al fondo"
+   },
+   "mirar": [
+    "Los granos de cacao fermentados, extendidos al sol sobre esteras elevadas para que se sequen.",
+    "El agricultor, que los remueve a mano: es una explotación familiar.",
+    "Los árboles frondosos del fondo, restos del bosque que da sombra al cacao.",
+    "El suelo rojo, típico de los suelos ferralíticos."
+   ],
+   "koppen": "Aw",
+   "distractores": [
+    "Af",
+    "BSh",
+    "Cwa"
+   ],
+   "clima": "Tropical húmedo con una corta estación seca (Aw, en el límite con Am). En Kumasi llueven 1.371 mm con dos máximos (junio y octubre) y una estación seca de diciembre a febrero; la temperatura media está entre 25 y 29 °C.",
+   "notaKoppen": "",
+   "localizacion": "Centro-sur de Ghana, en la zona forestal del golfo de Guinea.",
+   "preguntas": [
+    {
+     "id": "ashanti-cacao-q",
+     "enunciado": "¿Qué tipo de agricultura es el cacao en Ghana y Costa de Marfil?",
+     "opciones": [
+      {
+       "t": "Un cultivo comercial de exportación heredado de la época colonial, hoy en manos de millones de pequeños agricultores que venden a juntas estatales o a exportadores",
+       "r": "El manual: el cacao es uno de los grandes productos de exportación del golfo de Guinea (4.1 e) y de las plantaciones de las tierras bajas tropicales (4.2.2).",
+       "ok": true
+      },
+      {
+       "t": "Un cultivo de subsistencia para el consumo de la familia",
+       "r": "El cacao se cultiva para vender; casi no se consume en el país."
+      },
+      {
+       "t": "Un cultivo de regadío del Sahel",
+       "r": "Necesita lluvia abundante y no se riega."
+      },
+      {
+       "t": "Un cultivo de las tierras altas frías",
+       "r": "El cacao necesita calor y humedad."
+      }
+     ],
+     "explicacion": [
+      "Costa de Marfil (36 %) y Ghana (10 %) producen casi la mitad del cacao del mundo."
+     ]
+    },
+    {
+     "id": "ashanti-dependencia",
+     "enunciado": "¿Qué riesgo tiene para estos países depender del cacao?",
+     "opciones": [
+      {
+       "t": "La dependencia de los precios del mercado mundial, que fijan los compradores de los países ricos; si el precio cae, se hunden los ingresos de los agricultores y del Estado",
+       "r": "El manual: la plantación tiene la desventaja de la dependencia extrema de los precios del mercado (4.2.2).",
+       "ok": true
+      },
+      {
+       "t": "Que el cacao agota el agua de los ríos",
+       "r": "No se riega."
+      },
+      {
+       "t": "Que no tiene compradores",
+       "r": "La demanda mundial es muy alta."
+      },
+      {
+       "t": "Que solo se puede cultivar con maquinaria",
+       "r": "Se cultiva casi todo a mano."
+      }
+     ],
+     "explicacion": [
+      "En 2023-2024 las malas cosechas dispararon el precio del cacao a máximos históricos. Muchos agricultores de Ghana han vendido sus tierras a la minería ilegal de oro."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Juaben, en la región de Ashanti, en el centro-sur de Ghana (7° N), cerca de Kumasi, en la zona forestal del golfo de Guinea.",
+    "b": "Tropical húmedo (Aw, en el límite con Am): unos 1.400 mm con dos máximos de lluvia y una corta estación seca en invierno; calor constante (25-29 °C).",
+    "c": "Bosque tropical en gran parte sustituido por fincas de cacao a la sombra de árboles, con mandioca, ñame, plátano y maíz para el consumo. Agricultura comercial de exportación en pequeñas explotaciones familiares."
+   },
+   "manual": "Apartados 1.4.2 a), 4.1 e) y 4.2.2",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=cacao",
+     "texto": "Producción de cacao en el mundo"
+    },
+    {
+     "pagina": "atlas.html",
+     "ancla": "agro",
+     "texto": "Regiones agrarias"
+    }
+   ]
+  },
+  {
+   "id": "nchanga-cobre",
+   "titulo": "La mina de cobre de Nchanga",
+   "lugar": "Mina a cielo abierto de Nchanga, en Chingola (Copperbelt)",
+   "pais": "Zambia",
+   "lat": -12.53,
+   "lon": 27.85,
+   "tolerancia": 120,
+   "estacion": "ndola",
+   "foto": {
+    "archivo": "File:Zambia 3.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Zambia_3.JPG/1920px-Zambia_3.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zambia_3.JPG",
+    "autor": "BlueSalo",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Grandes escombreras grises y una mina a cielo abierto bajo un cielo brumoso, con vegetación seca en primer plano"
+   },
+   "mirar": [
+    "Las enormes escombreras de roca estéril, grises y sin vegetación.",
+    "Las instalaciones de la mina y de tratamiento del mineral.",
+    "El cielo brumoso: polvo y humo de la estación seca (junio).",
+    "La vegetación seca de sabana arbolada (miombo) en primer plano."
+   ],
+   "koppen": "Cwa",
+   "distractores": [
+    "Aw",
+    "BSh",
+    "Af"
+   ],
+   "clima": "Subtropical de altura con invierno seco (Cwa). En Ndola, a 1.270 m, llueven 1.128 mm entre noviembre y marzo (301 mm en enero); de mayo a septiembre no llueve. La media va de 16 °C en julio a 24,5 °C en octubre, antes de las lluvias.",
+   "notaKoppen": "Chingola está a unos 100 km al noroeste de Ndola, en la misma meseta.",
+   "localizacion": "Norte de Zambia, en el Copperbelt, junto a la frontera de la RDC (Katanga).",
+   "preguntas": [
+    {
+     "id": "nchanga-geologia",
+     "enunciado": "¿Por qué hay tanto cobre en esta región según el manual?",
+     "opciones": [
+      {
+       "t": "Porque en las Tierras Altas aflora el zócalo precámbrico, con yacimientos fáciles de alcanzar; en las Tierras Bajas lo cubren sedimentos más recientes",
+       "r": "El manual cita el Copperbelt, el Witwatersrand y el centro de Zimbabue como grandes áreas mineras de las Tierras Altas (5.1).",
+       "ok": true
+      },
+      {
+       "t": "Porque son rocas volcánicas recientes",
+       "r": "El cobre del Copperbelt está en rocas muy antiguas."
+      },
+      {
+       "t": "Porque hay grandes cuencas sedimentarias de petróleo",
+       "r": "El petróleo está en el norte y en el golfo de Guinea."
+      },
+      {
+       "t": "Porque es una cordillera alpina",
+       "r": "Es una meseta del zócalo."
+      }
+     ],
+     "explicacion": [
+      "Zambia es hoy el séptimo productor mundial de cobre y la RDC, el segundo."
+     ]
+    },
+    {
+     "id": "nchanga-transporte",
+     "enunciado": "¿Qué problema tiene la minería del Copperbelt?",
+     "opciones": [
+      {
+       "t": "Su posición interior: está a unos 2.000 km de los puertos de exportación (Lobito, Dar es Salaam, Durban), y depende de ferrocarriles y carreteras de los países vecinos",
+       "r": "Apartado 5.2. Hoy se rehabilita el corredor de Lobito (Angola) para sacar el cobre por el Atlántico.",
+       "ok": true
+      },
+      {
+       "t": "Que no hay agua para las minas",
+       "r": "Llueve más de 1.100 mm."
+      },
+      {
+       "t": "Que el cobre ya no tiene demanda",
+       "r": "La demanda crece con la electrificación y los vehículos eléctricos."
+      },
+      {
+       "t": "Que está en la costa y sufre tormentas",
+       "r": "Está en el interior del continente."
+      }
+     ],
+     "explicacion": [
+      "Los países que dependen de un solo producto, como Zambia del cobre, están expuestos a las fluctuaciones de los precios mundiales (manual, 5.2)."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Chingola, en el Copperbelt del norte de Zambia (12,5° S), a unos 1.300 m, junto a la frontera de la RDC.",
+    "b": "Subtropical de altura con invierno seco (Cwa): unos 1.100 mm de lluvia de noviembre a marzo y estación seca de mayo a septiembre; temperaturas suaves por la altitud.",
+    "c": "Mina de cobre a cielo abierto con sus escombreras, en un paisaje de sabana arbolada (miombo). Minería de exportación y ciudades mineras; fuerte dependencia del precio del cobre y del transporte hasta los puertos."
+   },
+   "manual": "Apartados 5.1, 5.2 y 6.2.2",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=cobre",
+     "texto": "Producción de cobre en el mundo"
+    },
+    {
+     "pagina": "atlas.html",
+     "ancla": "recursos",
+     "texto": "Minería y energía"
+    }
+   ]
+  },
+  {
+   "id": "lagos-makoko",
+   "titulo": "Makoko y el Third Mainland Bridge, en Lagos",
+   "lugar": "Barrio de Makoko, en la laguna de Lagos",
+   "pais": "Nigeria",
+   "lat": 6.5318,
+   "lon": 3.3992,
+   "tolerancia": 120,
+   "estacion": "cotonu",
+   "foto": {
+    "archivo": "File:Aerial view of Makoko area of lagos.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aerial_view_of_Makoko_area_of_lagos.jpg/1920px-Aerial_view_of_Makoko_area_of_lagos.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Makoko_area_of_lagos.jpg",
+    "autor": "Olusegun Aderogba",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Vista aérea de un barrio denso de casas con tejados de chapa sobre el agua de una laguna, con un largo puente al fondo"
+   },
+   "mirar": [
+    "Las casas de madera con tejados de chapa, construidas sobre pilotes en la laguna.",
+    "Los canales que sirven de calles: se circula en canoa.",
+    "El puente al fondo (Third Mainland Bridge), que une el continente con la isla de Lagos.",
+    "La densidad altísima del barrio, sin espacios libres."
+   ],
+   "koppen": "Aw",
+   "distractores": [
+    "Af",
+    "BSh",
+    "Cfa"
+   ],
+   "clima": "Tropical húmedo (Aw, en el límite con Am). En Cotonú, a 100 km, llueven 1.341 mm con dos máximos (junio y octubre) y una corta estación seca en diciembre-enero; la temperatura media está entre 26 y 30 °C.",
+   "notaKoppen": "Lagos es algo más lluvioso que Cotonú (entre 1.500 y 1.800 mm según la estación). Nigeria no tiene normales de temperatura publicadas en la colección de la OMM.",
+   "localizacion": "Suroeste de Nigeria, en la costa del golfo de Guinea.",
+   "preguntas": [
+    {
+     "id": "makoko-ciudad",
+     "enunciado": "¿Qué rasgo de la ciudad africana muestra este barrio?",
+     "opciones": [
+      {
+       "t": "Los asentamientos informales que crecen sin planificación ni servicios básicos, donde viven los inmigrantes rurales; el manual los relaciona con el sector informal y la falta de infraestructuras",
+       "r": "Apartados 3.4 y 3.4.2.",
+       "ok": true
+      },
+      {
+       "t": "Un barrio residencial de lujo",
+       "r": "Es uno de los barrios más pobres de Lagos."
+      },
+      {
+       "t": "Un centro histórico precolonial",
+       "r": "Makoko nació como aldea de pescadores en el siglo XIX y creció con la inmigración."
+      },
+      {
+       "t": "Una zona industrial",
+       "r": "Es residencial; su principal actividad es la pesca y el procesado de pescado."
+      }
+     ],
+     "explicacion": [
+      "El Gobierno de Lagos ha derribado varias veces partes de Makoko para recuperar la laguna."
+     ]
+    },
+    {
+     "id": "makoko-lagos",
+     "enunciado": "¿Qué lugar ocupa hoy Lagos entre las ciudades africanas?",
+     "opciones": [
+      {
+       "t": "Con 12,8 millones de habitantes en 2025 (ONU, criterio común), es la segunda ciudad de África, tras El Cairo; gran puerto, centro financiero y antigua capital de Nigeria",
+       "r": "En el cuadro 6.5 del manual tenía 11,2 millones.",
+       "ok": true
+      },
+      {
+       "t": "Es la capital de Nigeria",
+       "r": "La capital es Abuya desde 1991."
+      },
+      {
+       "t": "Es una ciudad pequeña",
+       "r": "Es una de las mayores del mundo."
+      },
+      {
+       "t": "Ha perdido población",
+       "r": "Crece muy deprisa."
+      }
+     ],
+     "explicacion": [
+      "Abrid el mapa de ciudades y comparad 1975 con 2025."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Makoko, en la laguna de Lagos, en el suroeste de Nigeria (6,5° N), en la costa del golfo de Guinea.",
+    "b": "Tropical húmedo (Aw/Am): calor constante (26-30 °C) y unos 1.500-1.700 mm con dos máximos de lluvia y una corta estación seca en invierno.",
+    "c": "Asentamiento informal sobre pilotes en una laguna, sin servicios básicos, en una gran metrópoli costera. Actividades: pesca, procesado y venta de pescado y comercio informal; al fondo, el puente que une el continente con la isla de Lagos, el centro de negocios."
+   },
+   "manual": "Apartados 3.4, 3.4.2 y 6.2.1",
+   "enlaces": [
+    {
+     "pagina": "ciudades.html",
+     "ancla": "mapa",
+     "texto": "Mapa urbano"
+    },
+    {
+     "pagina": "atlas.html",
+     "ancla": "urbana",
+     "texto": "Población urbana"
+    }
+   ]
+  },
+  {
+   "id": "kgalagadi-dunas",
+   "titulo": "Dunas rojas del Kalahari en Kgalagadi",
+   "lugar": "Parque Transfronterizo de Kgalagadi, en el Kalahari",
+   "pais": "Sudáfrica",
+   "lat": -26.4,
+   "lon": 20.6,
+   "tolerancia": 300,
+   "estacion": "upington",
+   "foto": {
+    "archivo": "File:Dunes rouges du Kgalagadi kalahari.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Dunes_rouges_du_Kgalagadi_kalahari.JPG/1920px-Dunes_rouges_du_Kgalagadi_kalahari.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dunes_rouges_du_Kgalagadi_kalahari.JPG",
+    "autor": "Bougnat87",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Dunas bajas de arena roja con matas de hierba y arbustos dispersos bajo un cielo pálido"
+   },
+   "mirar": [
+    "La arena roja, teñida por los óxidos de hierro.",
+    "Las matas de hierba y los arbustos que fijan las dunas.",
+    "Las dunas bajas y redondeadas, sin crestas vivas.",
+    "La ausencia de cultivos y de casas."
+   ],
+   "koppen": "BWh",
+   "distractores": [
+    "BSh",
+    "Csb",
+    "Aw"
+   ],
+   "clima": "Desierto cálido (BWh). En Upington llueven 216 mm, sobre todo en verano (de diciembre a abril); la media va de 12,9 °C en julio a 28,3 °C en enero.",
+   "notaKoppen": "El sur del Kgalagadi está a unos 250 km al norte de Upington: el clima es parecido, algo más lluvioso hacia el norte.",
+   "localizacion": "Norte de Sudáfrica y suroeste de Botsuana, en el Kalahari.",
+   "preguntas": [
+    {
+     "id": "kalahari-arido",
+     "enunciado": "¿Por qué el interior del sur de África es árido?",
+     "opciones": [
+      {
+       "t": "Por las altas presiones subtropicales y porque las Tierras Altas del este detienen los vientos húmedos del Índico; en la costa atlántica, la corriente fría de Benguela aumenta todavía más la aridez",
+       "r": "El manual: el desierto del sur se extiende por el Namib y el Kalahari, limitado al este por las altas tierras que actúan de barrera (1.4.3).",
+       "ok": true
+      },
+      {
+       "t": "Por la altitud, que lo hace muy frío",
+       "r": "No es frío: es un desierto cálido."
+      },
+      {
+       "t": "Por la deforestación",
+       "r": "La aridez es climática."
+      },
+      {
+       "t": "Por la corriente cálida de Mozambique",
+       "r": "Esa corriente da lluvias en la costa oriental."
+      }
+     ],
+     "explicacion": [
+      "Comparad Upington (216 mm) con East London, en la costa índica (822 mm)."
+     ]
+    },
+    {
+     "id": "kalahari-vida",
+     "enunciado": "¿Qué uso tradicional tenía el Kalahari?",
+     "opciones": [
+      {
+       "t": "La caza y la recolección de los pueblos san (bosquimanos) y, en los bordes, la ganadería extensiva; hoy, en buena parte, parques naturales",
+       "r": "Es un desierto con algo de vegetación (savana xerófila), que permite una fauna importante.",
+       "ok": true
+      },
+      {
+       "t": "Las plantaciones de caña de azúcar",
+       "r": "La caña está en la costa húmeda de Natal."
+      },
+      {
+       "t": "Los arrozales",
+       "r": "No hay agua."
+      },
+      {
+       "t": "La industria siderúrgica",
+       "r": "No hay industria."
+      }
+     ],
+     "explicacion": [
+      "El manual cita las arenas del Kalahari entre los suelos arenosos y pobres de la sabana seca (1.4)."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Parque Transfronterizo de Kgalagadi, entre Sudáfrica y Botsuana (26° S), en el Kalahari.",
+    "b": "Desierto cálido (BWh): unos 200 mm de lluvia en verano, muy irregulares, bajo las altas presiones subtropicales y a sotavento de las Tierras Altas orientales; veranos muy calurosos e inviernos frescos.",
+    "c": "Dunas de arena roja fijadas por hierbas y arbustos (sabana xerófila). Parque natural con fauna adaptada a la aridez; alrededor, ganadería extensiva."
+   },
+   "manual": "Apartados 1.2.1, 1.4 y 1.4.3",
+   "enlaces": [
+    {
+     "pagina": "atlas.html",
+     "ancla": "clima",
+     "texto": "Tipos de clima de Köppen"
+    },
+    {
+     "pagina": "climas.html",
+     "ancla": "explorar",
+     "texto": "Climograma de Upington"
+    }
+   ]
+  },
+  {
+   "id": "clarens-highveld",
+   "titulo": "Granjas del Highveld cerca de Clarens",
+   "lugar": "Alrededores de Clarens, en el este del Estado Libre",
+   "pais": "Sudáfrica",
+   "lat": -28.4398,
+   "lon": 28.4364,
+   "tolerancia": 300,
+   "estacion": "bloemfontein",
+   "foto": {
+    "archivo": "File:Farms near Clarens.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Farms_near_Clarens.jpg/1920px-Farms_near_Clarens.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Farms_near_Clarens.jpg",
+    "autor": "Ossewa",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Amplia llanura con campos de cultivo verdes y pardos, pastos y bosquetes, y montañas de arenisca al fondo"
+   },
+   "mirar": [
+    "Los grandes campos de cultivo, regulares: es una agricultura mecanizada.",
+    "Los pastos de hierba (veld), sin árboles salvo los bosquetes plantados junto a las granjas.",
+    "Las montañas de arenisca al fondo: el borde de los Drakensberg y de Lesoto.",
+    "El verde del verano austral (enero), la estación de lluvias."
+   ],
+   "koppen": "BSk",
+   "distractores": [
+    "Cwb",
+    "Csb",
+    "Aw"
+   ],
+   "clima": "Semiárido frío (BSk) en Bloemfontein, a 1.354 m: 535 mm de lluvia, casi todos en verano, y una media que va de 7,9 °C en julio a 22,9 °C en enero, con heladas frecuentes en invierno.",
+   "notaKoppen": "Clarens está a unos 250 km al este de Bloemfontein, más alto (unos 1.850 m) y más lluvioso (unos 700 mm): su clima es subtropical de altura con invierno seco (Cwb). El manual lo llama subtropical de veranos lluviosos.",
+   "localizacion": "Este del Estado Libre (Sudáfrica), junto a la frontera de Lesoto, en las altas mesetas (Highveld).",
+   "preguntas": [
+    {
+     "id": "clarens-veg",
+     "enunciado": "¿Qué vegetación natural tienen estas altas mesetas?",
+     "opciones": [
+      {
+       "t": "Una pradera o sabana de altitud sin árboles, el veld, que el manual sitúa en las altas mesetas sudafricanas de Transvaal, Natal y Orange",
+       "r": "Apartado 1.4.4 b).",
+       "ok": true
+      },
+      {
+       "t": "Selva ecuatorial",
+       "r": "Hace demasiado frío y llueve poco."
+      },
+      {
+       "t": "Bosque mediterráneo de encinas",
+       "r": "Es la vegetación del Magreb y El Cabo."
+      },
+      {
+       "t": "Desierto sin vegetación",
+       "r": "Llueve lo suficiente para una pradera."
+      }
+     ],
+     "explicacion": [
+      "Las heladas de invierno y los incendios impiden que crezcan los árboles."
+     ]
+    },
+    {
+     "id": "clarens-agri",
+     "enunciado": "¿Qué tipo de agricultura es esta?",
+     "opciones": [
+      {
+       "t": "Agricultura comercial y mecanizada de cereales (maíz, trigo) y girasol, con ganadería de vacuno y ovino en grandes explotaciones",
+       "r": "El manual: las montañas y mesetas permiten una agricultura y ganadería intensiva y un policultivo para abastecer a poblaciones mayores (4.1 g).",
+       "ok": true
+      },
+      {
+       "t": "Agricultura itinerante de subsistencia",
+       "r": "Es propia de las sabanas húmedas y los bosques tropicales."
+      },
+      {
+       "t": "Plantaciones de cacao",
+       "r": "El cacao necesita un clima tropical húmedo."
+      },
+      {
+       "t": "Oasis de palmera datilera",
+       "r": "Son propios del desierto."
+      }
+     ],
+     "explicacion": [
+      "El Estado Libre es el «granero» de Sudáfrica. Comparad en el atlas la capa de regiones agrarias."
+     ]
+    }
+   ],
+   "modelo": {
+    "a": "Alrededores de Clarens, en el este del Estado Libre (Sudáfrica, 28,5° S), a unos 1.800 m, al pie de los Drakensberg.",
+    "b": "Subtropical de altura con lluvias de verano (Cwb; semiárido, BSk, más al oeste): unos 550-700 mm de octubre a marzo e invierno seco y frío, con heladas.",
+    "c": "Pradera de altitud (veld) en gran parte cultivada. Agricultura comercial mecanizada de maíz, trigo y girasol y ganadería de vacuno y ovino en grandes granjas; turismo de montaña."
+   },
+   "manual": "Apartados 1.2.3, 1.4.4 b) y 4.1 g)",
+   "enlaces": [
+    {
+     "pagina": "recursos.html",
+     "ancla": "produccion=maiz",
+     "texto": "Producción de maíz en el mundo"
+    },
+    {
+     "pagina": "atlas.html",
+     "ancla": "agro",
+     "texto": "Regiones agrarias"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "revisado": "diciembre de 2026",
+ "nota": "Afirmaciones del manual (edición de 2016, con datos de 2014-2015) frente a los datos oficiales más recientes, a mediados de diciembre de 2026. Las cifras de la ONU sobre población y ciudades se revisan cada pocos años: comparad siempre la fecha de cada dato.",
+ "items": [
+  {
+   "id": "poblacion_total",
+   "tema": "Toda África",
+   "apartado": "3.1.1 y cuadro 6.1",
+   "manual": "«Actualmente (2015) sobrepasa los 1.100 millones de habitantes»: 1.136 millones en el cuadro 6.1 y 2.428 millones proyectados para 2050. Cinco países (Nigeria, Egipto, Etiopía, Sudáfrica y la RDC) concentran «más del 40 %» (470,9 millones).",
+   "actual": "1.567 millones en 2025, el 19,0 % de la población mundial (casi uno de cada cinco habitantes del planeta). La ONU proyecta 2.485 millones para 2050. Esos cinco países suman hoy 676 millones (el 43,2 %).",
+   "nota": "Etiopía (137 millones) ha superado a Egipto (119), y Tanzania (72) a Sudáfrica (65). La ONU ha revisado al alza la población africana de 2015: 1.236 millones, no 1.136.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ]
+  },
+  {
+   "id": "crecimiento",
+   "tema": "Toda África",
+   "apartado": "3.1.1",
+   "manual": "Crecimiento anual del 2,46 % en 2010-2015, «más del doble de la media mundial (1,15 %)».",
+   "actual": "2,3 % anual en 2020-2025, frente al 0,85 % mundial: casi el triple.",
+   "nota": "El crecimiento africano se frena despacio, pero el del resto del mundo cae mucho más deprisa. Hoy la mitad del aumento anual de la población mundial es africano.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ],
+   "observaciones": "Cálculo propio: tasa media anual entre las poblaciones de 2020 y 2025 de las World Population Prospects 2024."
+  },
+  {
+   "id": "densidad",
+   "tema": "Toda África",
+   "apartado": "3.3.1",
+   "manual": "«Una baja densidad de población (37 hab./km²)»; en 3.3.1, 39 hab./km², por debajo de la media mundial.",
+   "actual": "52 hab./km² en 2025 (1.566 millones de habitantes sobre 29,9 millones de km² de tierra), todavía por debajo de la media mundial (unos 64 hab./km²).",
+   "nota": "Los contrastes siguen: menos de 5 hab./km² en Libia, Namibia, Mauritania y Botsuana; más de 500 en Ruanda y Mauricio. Abrid la capa de densidad del atlas.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    },
+    {
+     "titulo": "Banco Mundial, superficie de tierra (AG.LND.TOTL.K2)",
+     "url": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2"
+    }
+   ]
+  },
+  {
+   "id": "idh",
+   "tema": "Toda África",
+   "apartado": "Introducción y conclusión",
+   "manual": "«Según los últimos estudios realizados en 2014, los 17 países con menor nivel de desarrollo humano están todos localizados en el continente africano».",
+   "actual": "En el índice de 2025 (193 países), 18 de los 20 últimos son africanos; los otros dos son Yemen (184) y Afganistán (182). Los cinco últimos: Sudán del Sur, Somalia, Malí, República Centroafricana y Chad.",
+   "nota": "Varios países de la lista del manual han salido de los últimos puestos (Costa de Marfil, 158; Gambia, 169; la RDC, 171; Etiopía, 172), mientras que Sudán del Sur, Somalia y Sudán, en guerra, han caído al fondo.",
+   "fuentes": [
+    {
+     "titulo": "PNUD, Informe sobre Desarrollo Humano 2026 (índice de 2025)",
+     "url": "https://hdr.undp.org/data-center/human-development-index"
+    }
+   ]
+  },
+  {
+   "id": "independencias",
+   "tema": "Organización política",
+   "apartado": "2, c",
+   "manual": "«Al finalizar la Primera Guerra Mundial solo existían dos Estados independientes: Liberia (formado en 1897) y Etiopía, que lo sería hasta 1934».",
+   "actual": "Liberia se proclamó república independiente el 26 de julio de 1847. Etiopía perdió la independencia con la invasión italiana de 1935-1936 y la recuperó en 1941.",
+   "nota": "Errata del manual: 1897 por 1847. Egipto, independiente desde 1922 bajo tutela británica, y Sudáfrica, dominio británico desde 1910, también tenían gobierno propio.",
+   "fuentes": [
+    {
+     "titulo": "Encyclopaedia Britannica, List of African countries' independence dates",
+     "url": "https://www.britannica.com/topic/list-of-African-Countries-Independence-Dates"
+    }
+   ]
+  },
+  {
+   "id": "ua",
+   "tema": "Organización política",
+   "apartado": "2, c",
+   "manual": "La «Organization for African Unity (OAU), creada en 1963 en Addis Abeba para reforzar la unidad política».",
+   "actual": "La OUA dio paso a la Unión Africana (UA), fundada oficialmente en 2002 en la cumbre de Durban. Tiene 55 Estados miembros, incluida la República Árabe Saharaui Democrática. Desde 2021 funciona además la Zona de Libre Comercio Continental Africana (AfCFTA).",
+   "nota": "El manual ya cita la UA en la conclusión, pero en el apartado 2 sigue hablando de la OUA. La AfCFTA entró en vigor en 2019 y el comercio bajo sus reglas empezó el 1 de enero de 2021.",
+   "fuentes": [
+    {
+     "titulo": "Unión Africana, About the African Union",
+     "url": "https://au.int/en/overview"
+    },
+    {
+     "titulo": "Unión Africana, The African Continental Free Trade Area",
+     "url": "https://au.int/en/african-continental-free-trade-area"
+    }
+   ]
+  },
+  {
+   "id": "cedeao",
+   "tema": "Organización política",
+   "apartado": "2, c",
+   "manual": "La ECOWAS (CEDEAO), «constituida por Mauritania, Mali, Níger, Nigeria, Benin, Togo, Ghana, Burkina Faso, Costa de Marfil, Liberia, Guinea, Sierra Leona, Guinea-Bissau, Gambia y Senegal». La UEMOA, «compuesta por Níger, Mali, Burkina Faso, Benin, Togo, Costa de Marfil, Gambia y Senegal».",
+   "actual": "Malí, Burkina Faso y Níger, gobernados por juntas militares tras los golpes de 2020-2023, abandonaron la CEDEAO el 29 de enero de 2025 y han formado la Alianza de Estados del Sahel. La CEDEAO tiene hoy 12 miembros.",
+   "nota": "La lista del manual tiene errores: Mauritania dejó la CEDEAO en 2000 y falta Cabo Verde. En la UEMOA (ocho miembros, con el franco CFA) no está Gambia, sino Guinea-Bissau.",
+   "fuentes": [
+    {
+     "titulo": "CEDEAO, Burkina Faso, Mali and Niger's withdrawal from ECOWAS is now a reality (30-1-2025)",
+     "url": "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/"
+    },
+    {
+     "titulo": "UEMOA, Estados miembros",
+     "url": "https://www.uemoa.int/"
+    }
+   ]
+  },
+  {
+   "id": "esuatini",
+   "tema": "Organización política",
+   "apartado": "2 y 3.1.2",
+   "manual": "Swazilandia (en el reparto colonial, en la SADC y en el cuadro 6.4).",
+   "actual": "Desde el 19 de abril de 2018 el país se llama oficialmente Reino de Esuatini (eSwatini).",
+   "nota": "Usad el nombre actual. Es la última monarquía absoluta de África.",
+   "fuentes": [
+    {
+     "titulo": "BBC News, Swaziland king renames country 'the Kingdom of eSwatini' (19-4-2018)",
+     "url": "https://www.bbc.com/news/world-africa-43821512"
+    }
+   ]
+  },
+  {
+   "id": "brics",
+   "tema": "Organización política",
+   "apartado": "Conclusión",
+   "manual": "«La República sudafricana no pertenece al grupo de los denominados BRICs (Brasil, Rusia, India y China)».",
+   "actual": "Sudáfrica entró en el grupo en diciembre de 2010 (de ahí la S de BRICS) y asistió a su primera cumbre en 2011. Egipto y Etiopía son miembros de pleno derecho desde el 1 de enero de 2024, y Nigeria y Uganda, países socios desde 2025.",
+   "nota": "La afirmación ya era errónea cuando se publicó el manual (2016).",
+   "fuentes": [
+    {
+     "titulo": "Gobierno de la India, Brief on BRICS (2025)",
+     "url": "https://www.mea.gov.in/Portal/ForeignRelation/BRICS-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sudan",
+   "tema": "Organización política",
+   "apartado": "2, c y 3.2",
+   "manual": "Los conflictos y los refugiados: «guerras civiles en Etiopía, Ruanda, en el sur de Sudán, Angola...» (3.2).",
+   "actual": "Desde abril de 2023, la guerra entre el ejército sudanés y las Fuerzas de Apoyo Rápido ha creado la mayor crisis de desplazamiento del mundo: 12,6 millones de sudaneses refugiados, solicitantes de asilo o desplazados dentro del país a mediados de 2026.",
+   "nota": "Sudán del Sur se independizó en 2011 (el manual ya lo recoge en los cuadros) y ha pasado en guerra civil buena parte del tiempo desde entonces. En el Sahel, los golpes de Estado de Malí, Burkina Faso y Níger y la expansión yihadista han desplazado a millones de personas.",
+   "fuentes": [
+    {
+     "titulo": "ACNUR, Mid-Year Trends 2026",
+     "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fecundidad",
+   "tema": "Población",
+   "apartado": "3.1.2 y cuadro 6.2",
+   "manual": "Fecundidad de 4,7 hijos por mujer en África y 2,5 en el mundo (2015). Cuadro 6.2: Níger, 7,6; Sudán del Sur, 7,0; Somalia, Chad y RDC, 6,6... «Los diez países con la tasa de fecundidad más alta del mundo son todos africanos».",
+   "actual": "4,0 hijos por mujer en África y 2,25 en el mundo (2024). Los más altos: Chad (6,03), Somalia (6,01), RDC (5,98), República Centroafricana (5,95) y Níger (5,94). Nueve de los diez primeros son africanos; el noveno es Afganistán (4,8).",
+   "nota": "El título del cuadro 6.2 dice por error «fecundidad más baja»: son las más altas. La fecundidad baja en todo el continente, pero mucho más despacio que en Asia o América Latina.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ]
+  },
+  {
+   "id": "natalidad_mortalidad",
+   "tema": "Población",
+   "apartado": "3.1.2 y cuadro 6.3",
+   "manual": "Natalidad del 36 ‰ (mundo, 20 ‰), mortalidad del 10 ‰ (mundo, 8 ‰), crecimiento natural del 2,5 %.",
+   "actual": "En 2024: natalidad del 30,8 ‰ (mundo, 16,2 ‰), mortalidad del 7,6 ‰ (la misma que la media mundial) y crecimiento natural del 2,3 %.",
+   "nota": "La mortalidad africana ya iguala la mundial porque su población es muy joven, mientras que la del mundo envejece: es un efecto de la estructura por edades, no de una sanidad igual.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ]
+  },
+  {
+   "id": "mortalidad_infantil",
+   "tema": "Población",
+   "apartado": "3.1.2",
+   "manual": "Mortalidad infantil del 62 ‰ en África (mundo, 38 ‰) y del 67 ‰ en el África subsahariana.",
+   "actual": "47 ‰ en el África subsahariana y 28 ‰ en el mundo (2024). Los valores más altos: Sudán del Sur (72 ‰), Nigeria (70 ‰), Níger (66 ‰), Somalia (65 ‰) y Liberia (63 ‰).",
+   "nota": "Ha bajado casi a la mitad desde 2000 (89 ‰), pero sigue siendo la más alta del mundo.",
+   "fuentes": [
+    {
+     "titulo": "Banco Mundial, mortalidad infantil (SP.DYN.IMRT.IN)",
+     "url": "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN"
+    }
+   ]
+  },
+  {
+   "id": "esperanza_vida",
+   "tema": "Población",
+   "apartado": "3.1.2 y cuadro 6.4",
+   "manual": "Esperanza de vida de 59 años, «la más baja del mundo»; los quince países con menor esperanza de vida son africanos (de Malí, 55 años, a Sierra Leona, 46).",
+   "actual": "64,0 años en 2024 (mundo, 73,3). De los quince países con menor esperanza de vida, catorce son africanos (el otro es Nauru). Los más bajos: Nigeria (54,6), Chad (55,2), República Centroafricana (57,7), Sudán del Sur (57,7) y Lesoto (57,8).",
+   "nota": "La lista del cuadro 6.4 ha cambiado mucho: Botsuana pasa de 47 a 69 años y Esuatini de 49 a 64, sobre todo por el tratamiento del sida.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ]
+  },
+  {
+   "id": "edades",
+   "tema": "Población",
+   "apartado": "3.1.2",
+   "manual": "Menores de 15 años, el 41 % de la población africana (mundo, 26 %); mayores de 65 años, «apenas el 4 %» (mundo, 8 %).",
+   "actual": "En 2025, el 38,6 % tiene menos de 15 años (mundo, 24,2 %) y el 3,7 %, 65 años o más (mundo, 10,5 %).",
+   "nota": "La pirámide africana apenas ha cambiado, mientras que la mundial envejece deprisa. Comparad Níger y Túnez en la herramienta de pirámides.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ]
+  },
+  {
+   "id": "pobreza",
+   "tema": "Población",
+   "apartado": "3.1.3",
+   "manual": "«Más del 50 % de la población de los países situados en África al sur del Sahara viven por debajo del umbral de la pobreza».",
+   "actual": "El 45 % de la población del África subsahariana vivía con menos de 3 dólares diarios en 2024 (en el mundo, el 10 %).",
+   "nota": "El Banco Mundial cambió en 2025 el umbral de pobreza extrema a 3 dólares diarios (en paridad de poder adquisitivo de 2021), así que las cifras no se pueden comparar directamente con las del manual. El porcentaje baja, pero el número de pobres no, porque la población crece.",
+   "fuentes": [
+    {
+     "titulo": "Banco Mundial, pobreza con menos de 3 $ diarios (SI.POV.DDAY)",
+     "url": "https://data.worldbank.org/indicator/SI.POV.DDAY"
+    }
+   ]
+  },
+  {
+   "id": "urbanizacion",
+   "tema": "Ciudades",
+   "apartado": "3.4",
+   "manual": "«África es el continente menos urbanizado del mundo (40 %), aunque actualmente el ritmo de crecimiento de la población urbana alcanza casi el 4 % anual».",
+   "actual": "El 46,4 % de los africanos vive en ciudades (2025), frente al 57,8 % del mundo. La población urbana creció un 3,3 % anual entre 2020 y 2025.",
+   "nota": "Sigue siendo el continente menos urbanizado y el que más deprisa se urbaniza. Las cifras de la ONU usan las definiciones de cada país.",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Urbanization Prospects 2025",
+     "url": "https://population.un.org/wup/"
+    },
+    {
+     "titulo": "Naciones Unidas, World Population Prospects 2024",
+     "url": "https://population.un.org/wpp/"
+    }
+   ],
+   "observaciones": "Crecimiento urbano: cálculo propio con las WUP 2025 y las WPP 2024."
+  },
+  {
+   "id": "grandes_ciudades",
+   "tema": "Ciudades",
+   "apartado": "3.4 y cuadro 6.5",
+   "manual": "Seis aglomeraciones de más de 2,5 millones en los años noventa y «más de 15» en 2015. El Cairo (11,9 millones) y Lagos (11,2) encabezan el cuadro 6.5.",
+   "actual": "Con el criterio común de la ONU (WUP 2025), 37 ciudades africanas pasan de 2,5 millones y 88 del millón. Cuatro superan los 10 millones: El Cairo (25,6), Lagos (12,8), Luanda (11,4) y Kinsasa (10,9).",
+   "nota": "Luanda, que en el cuadro 6.5 tiene 2,8 millones, es ya la tercera ciudad de África. La ONU delimita ahora las ciudades por la densidad, de modo que sus cifras no se pueden comparar con las del manual (ved la herramienta de ciudades).",
+   "fuentes": [
+    {
+     "titulo": "Naciones Unidas, World Urbanization Prospects 2025",
+     "url": "https://population.un.org/wup/"
+    }
+   ]
+  },
+  {
+   "id": "agricultura",
+   "tema": "Agricultura",
+   "apartado": "4",
+   "manual": "La agricultura «genera aproximadamente un tercio del PIB y emplea a más del 50 % de la población activa» y tiene «el rendimiento más bajo de todas las regiones menos desarrolladas».",
+   "actual": "En el África subsahariana, la agricultura aporta el 17,9 % del PIB y el 49,3 % del empleo (2025). El rendimiento de los cereales es de 1.453 kg/ha (2024), un tercio de la media mundial (4.229 kg/ha en 2023).",
+   "nota": "El empleo agrario baja despacio (el 60 % en 2000), pero sigue siendo el más alto del mundo. El peso de la agricultura en el PIB ha subido algo desde 2000 porque la industria ha retrocedido.",
+   "fuentes": [
+    {
+     "titulo": "Banco Mundial, agricultura (% del PIB, NV.AGR.TOTL.ZS)",
+     "url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+    },
+    {
+     "titulo": "Banco Mundial, empleo agrario (SL.AGR.EMPL.ZS)",
+     "url": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS"
+    },
+    {
+     "titulo": "Banco Mundial, rendimiento de los cereales (AG.YLD.CREL.KG)",
+     "url": "https://data.worldbank.org/indicator/AG.YLD.CREL.KG"
+    }
+   ]
+  },
+  {
+   "id": "cacao",
+   "tema": "Agricultura",
+   "apartado": "4.1 y 4.2.2",
+   "manual": "En el golfo de Guinea, «el algodón, cacao, café, palmera aceitera y caucho son productos de exportación importantes».",
+   "actual": "África produce el 65 % del cacao mundial (2024). Costa de Marfil es la primera productora (36 %), seguida de Indonesia y Ghana (10 %); Nigeria y Camerún son la quinta y la sexta.",
+   "nota": "Ghana ha caído del 14 % de 2020 al 10 % por las enfermedades de los cacaotales y la minería ilegal de oro. Las malas cosechas de 2023-2024 dispararon el precio del cacao a máximos históricos.",
+   "fuentes": [
+    {
+     "titulo": "FAOSTAT, producción de cultivos (QCL)",
+     "url": "https://www.fao.org/faostat/en/#data/QCL"
+    }
+   ]
+  },
+  {
+   "id": "oro",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.1 y 5.2",
+   "manual": "Ocupa los primeros puestos del mundo en la producción de oro «(República de Sudáfrica)».",
+   "actual": "Ghana es hoy el primer productor africano: 150 t en 2025, frente a 90 t de Sudáfrica, que en 2015 producía 140 t. Según el World Gold Council, África produjo unas 1.010 t en 2024, más que ninguna otra región del mundo.",
+   "nota": "Sudáfrica fue el primer productor mundial hasta 2006. Malí, Burkina Faso, Sudán, Guinea y Tanzania también producen mucho oro, buena parte en minas artesanales.",
+   "fuentes": [
+    {
+     "titulo": "USGS, Mineral Commodity Summaries 2026: oro",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf"
+    },
+    {
+     "titulo": "Visual Capitalist, Gold production by country in 2024 (datos del World Gold Council)",
+     "url": "https://elements.visualcapitalist.com/visualizing-gold-production-by-country-in-2024"
+    }
+   ]
+  },
+  {
+   "id": "cobalto",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.2",
+   "manual": "La región minera del centro de África y el Cabo es «la primera zona mundial productora de oro, diamantes, cobalto, platino, cromo y cobre»; cobalto en la RDC.",
+   "actual": "La RDC produjo el 74 % del cobalto mundial en 2025. Para frenar la caída de precios suspendió las exportaciones en febrero de 2025, impuso cuotas en octubre y ha anunciado una nueva suspensión de cuatro meses desde el 30 de noviembre de 2026.",
+   "nota": "El cobalto es esencial para las baterías de los vehículos eléctricos. Gran parte de la producción congoleña pertenece a empresas chinas, y la minería artesanal plantea graves problemas de trabajo infantil.",
+   "fuentes": [
+    {
+     "titulo": "USGS, Mineral Commodity Summaries 2026: cobalto",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf"
+    },
+    {
+     "titulo": "AIE, Temporary suspension of cobalt export from the Democratic Republic of Congo",
+     "url": "https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo"
+    },
+    {
+     "titulo": "Benchmark, DRC announces new four-month cobalt export ban (23-11-2026)",
+     "url": "https://source.benchmarkminerals.com/article/drc-announces-new-four-month-cobalt-export-ban"
+    }
+   ]
+  },
+  {
+   "id": "hierro_simandou",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.1",
+   "manual": "Yacimientos de hierro ligados a los antiguos macizos, como los montes Nimba en Liberia.",
+   "actual": "Simandou (Guinea), el mayor yacimiento de hierro de alta ley sin explotar del mundo, empezó a producir el 11 de noviembre de 2025, con un ferrocarril de unos 600 km hasta un puerto nuevo. Desde noviembre de 2026 exporta también a Europa.",
+   "nota": "Podrá exportar hasta 120 millones de toneladas al año. Guinea, primera productora mundial de bauxita, se convertirá también en una gran exportadora de hierro.",
+   "fuentes": [
+    {
+     "titulo": "Rio Tinto, Simandou partners celebrate start of operations (11-11-2025)",
+     "url": "https://www.sec.gov/Archives/edgar/data/887028/000086306425000023/ex3d11simandoumr.htm"
+    },
+    {
+     "titulo": "PortNews, Guinea's Simandou ships first iron ore cargoes to Europe (1-12-2026)",
+     "url": "https://en.portnews.ru/news/400317/"
+    }
+   ]
+  },
+  {
+   "id": "uranio",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.2",
+   "manual": "«África posee, aproximadamente, un tercio de la producción mundial de uranio. Los mayores yacimientos de uranio se encuentran en Níger y Namibia, que ocupan el cuarto y quinto lugar mundial».",
+   "actual": "En 2024 Namibia fue el tercer productor mundial (12,2 %) y Níger, el octavo (1,6 %). África produjo en conjunto en torno al 14 % del uranio mundial.",
+   "nota": "Ya en 2015 África producía en torno al 12 %, no un tercio. Níger se ha hundido tras el golpe de Estado de 2023: la junta nacionalizó en junio de 2025 la mina de la Somaïr (Arlit), explotada por la francesa Orano.",
+   "fuentes": [
+    {
+     "titulo": "World Nuclear Association, World Uranium Mining Production",
+     "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production"
+    },
+    {
+     "titulo": "Reuters, Niger to nationalise uranium mine operated by France's Orano (20-6-2025)",
+     "url": "https://www.reuters.com/world/africa/niger-nationalize-somair-uranium-venture-operated-by-frances-orano-2025-06-19/"
+    }
+   ]
+  },
+  {
+   "id": "petroleo",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.2",
+   "manual": "«El continente africano a finales de 2015 representaba el 10,3 % de la producción mundial de petróleo», concentrada en Nigeria, Angola, Argelia, Egipto y Libia.",
+   "actual": "El 7,6 % en 2024. Orden actual: Nigeria (1,7 % mundial), Argelia, Angola, Libia y Egipto. Senegal produce petróleo desde junio de 2024 (Sangomar).",
+   "nota": "La refinería Dangote de Lagos (650.000 barriles diarios), la mayor de África, empezó a producir en enero de 2024: Nigeria, gran exportador de crudo, importaba casi toda su gasolina.",
+   "fuentes": [
+    {
+     "titulo": "Energy Institute, Statistical Review of World Energy, y Ember, vía Our World in Data",
+     "url": "https://github.com/owid/energy-data"
+    },
+    {
+     "titulo": "Reuters, Nigeria's Dangote refinery starts production after years of delays (13-1-2024)",
+     "url": "https://www.reuters.com/markets/commodities/nigerias-dangote-refinery-starts-production-after-years-delays-2024-01-13/"
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.2",
+   "manual": "Argelia, «primer productor africano de gas natural».",
+   "actual": "Sigue siéndolo (2,3 % de la producción mundial en 2024), seguida de Egipto y Nigeria. Senegal y Mauritania exportan gas natural licuado desde abril de 2025 (proyecto Greater Tortue Ahmeyim) y Mozambique desde 2022.",
+   "nota": "El gas africano gana peso en Europa como alternativa al ruso.",
+   "fuentes": [
+    {
+     "titulo": "Energy Institute, Statistical Review of World Energy, y Ember, vía Our World in Data",
+     "url": "https://github.com/owid/energy-data"
+    },
+    {
+     "titulo": "Policy Center for the New South, Senegal in the Offshore Oil and Gas Era (2025)",
+     "url": "https://www.policycenter.ma/publications/senegal-offshore-oil-and-gas-era"
+    }
+   ]
+  },
+  {
+   "id": "presas",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.2",
+   "manual": "«Entre las principales presas destacan Assuan en el Nilo (Egipto); Owen Falls en la cabecera del Nilo (Uganda); Akosomba en el Volta (Ghana); Kariba en el Zambeze».",
+   "actual": "La Gran Presa del Renacimiento Etíope (GERD), en el Nilo Azul, se inauguró el 9 de septiembre de 2025 con 5.150 MW: es la mayor central hidroeléctrica de África. Etiopía es hoy el primer productor africano de hidroelectricidad (32 TWh en 2025, el doble que Egipto).",
+   "nota": "Egipto y Sudán, aguas abajo, se oponen a la presa porque temen por su suministro de agua del Nilo.",
+   "fuentes": [
+    {
+     "titulo": "Reuters, Ethiopia opens Africa's largest hydroelectric dam to Egyptian protest (9-9-2025)",
+     "url": "https://www.reuters.com/sustainability/boards-policy-regulation/ethiopia-opens-africas-largest-hydroelectric-dam-egyptian-protest-2025-09-09/"
+    },
+    {
+     "titulo": "Energy Institute, Statistical Review of World Energy, y Ember, vía Our World in Data",
+     "url": "https://github.com/owid/energy-data"
+    }
+   ]
+  },
+  {
+   "id": "energia_hogares",
+   "tema": "Minería, energía e industria",
+   "apartado": "5.2",
+   "manual": "«La principal fuente de energía para el consumo de la mayoría de los Estados del continente africano es la madera»; la energía solar tiene una utilización «muy limitada».",
+   "actual": "En el África subsahariana, el 55 % de la población tenía electricidad en 2024 (el 26 % en 2000) y solo el 23 % cocinaba con combustibles limpios: el resto usa leña, carbón vegetal o residuos.",
+   "nota": "La solar crece deprisa, sobre todo con pequeñas instalaciones domésticas, pero con 64 TWh en 2024 África generó solo en torno al 1,5 % de la electricidad eólica y solar del mundo.",
+   "fuentes": [
+    {
+     "titulo": "Banco Mundial, acceso a la electricidad (EG.ELC.ACCS.ZS)",
+     "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"
+    },
+    {
+     "titulo": "Banco Mundial, combustibles limpios para cocinar (EG.CFT.ACCS.ZS)",
+     "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS"
+    },
+    {
+     "titulo": "Energy Institute, Statistical Review of World Energy, y Ember, vía Our World in Data",
+     "url": "https://github.com/owid/energy-data"
+    }
+   ]
+  },
+  {
+   "id": "industria",
+   "tema": "Minería, energía e industria",
+   "apartado": "6.1",
+   "manual": "La industria pesa menos del 20 % del PIB en la mayoría de los países, aunque Argelia, Angola y Gabón superan el 45 % (47,6 %, 57,8 % y 64 %).",
+   "actual": "En 2025: Argelia, 34,8 %; Angola, 27,1 %; Gabón, 47,2 %; Libia, 73,3 %. En el África subsahariana las manufacturas suponen el 9,6 % del PIB (13,9 % en 2000).",
+   "nota": "Las cifras altas se deben al petróleo, no a las fábricas. Hay nuevos polos: Marruecos fabricó en 2025 unos 500.000 vehículos (Tánger y Kenitra), casi tantos como Sudáfrica (618.000), y Etiopía ha creado parques industriales textiles, como el de Hawassa.",
+   "fuentes": [
+    {
+     "titulo": "Banco Mundial, industria y construcción (NV.IND.TOTL.ZS)",
+     "url": "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS"
+    },
+    {
+     "titulo": "Banco Mundial, manufacturas (NV.IND.MANF.ZS)",
+     "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+    },
+    {
+     "titulo": "OICA, estadísticas de producción de vehículos",
+     "url": "https://www.oica.net/production-statistics/"
+    }
+   ]
+  }
+ ]
+}

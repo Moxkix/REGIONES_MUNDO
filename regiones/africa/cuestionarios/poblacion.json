@@ -1,0 +1,263 @@
+{
+ "titulo": "Población de África",
+ "preguntas": [
+  {
+   "id": "niger-piramide",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "NER",
+    "anio": 2025
+   },
+   "enunciado": "Observad la pirámide de Níger en 2025. ¿Qué rasgos tiene?",
+   "opciones": [
+    {
+     "t": "Una base muy ancha y una cima estrechísima: el 46 % tiene menos de 15 años y solo el 2,6 %, 65 o más. Es la población más joven del mundo, con casi 6 hijos por mujer",
+     "r": "Es la pirámide de una población en plena explosión demográfica (manual, apartado 3.1.2).",
+     "ok": true
+    },
+    {
+     "t": "Una pirámide envejecida, con más ancianos que niños",
+     "r": "Es justo lo contrario."
+    },
+    {
+     "t": "Una pirámide rectangular",
+     "r": "Las generaciones jóvenes son mucho más numerosas."
+    },
+    {
+     "t": "Un hueco grande en las edades adultas por una guerra",
+     "r": "No hay huecos marcados."
+    }
+   ],
+   "explicacion": [
+    "La ONU proyecta que Níger pase de 28 millones en 2025 a 53 en 2050."
+   ],
+   "manual": "Apartado 3.1.2"
+  },
+  {
+   "id": "tunez-niger",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "TUN",
+    "anio": 2025,
+    "comparar": "NER"
+   },
+   "enunciado": "Comparad las pirámides de Túnez y Níger en 2025. ¿Qué explica la diferencia?",
+   "opciones": [
+    {
+     "t": "Túnez ha completado la transición demográfica (1,8 hijos por mujer, una pirámide que empieza a estrecharse por la base), mientras que Níger está en plena explosión: el norte de África va décadas por delante del Sahel",
+     "r": "El manual señala que el África septentrional tiene un crecimiento moderado (conclusión).",
+     "ok": true
+    },
+    {
+     "t": "Que Túnez tiene más inmigración",
+     "r": "No es la causa principal."
+    },
+    {
+     "t": "Que Níger tiene más mortalidad infantil y por eso menos niños",
+     "r": "Níger tiene muchísimos más niños."
+    },
+    {
+     "t": "No hay diferencias",
+     "r": "Son pirámides opuestas."
+    }
+   ],
+   "explicacion": [
+    "Túnez ya tiene un 10 % de mayores de 65 años; Níger, un 2,6 %."
+   ],
+   "manual": "Apartados 3.1.2 y conclusión"
+  },
+  {
+   "id": "nigeria-2050",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "NGA",
+    "anio": 2050
+   },
+   "enunciado": "Observad la pirámide de Nigeria en 2025 y en 2050. ¿Cuánta población tendrá según la ONU?",
+   "opciones": [
+    {
+     "t": "Unos 361 millones en 2050 (240 en 2025) y 477 en 2100: la población casi se duplicará en 75 años",
+     "r": "La ONU proyecta que la población africana pase de 1.567 millones en 2025 a 2.485 en 2050.",
+     "ok": true
+    },
+    {
+     "t": "Bajará a la mitad",
+     "r": "Seguirá creciendo mucho."
+    },
+    {
+     "t": "Se mantendrá estable",
+     "r": "Crece más del 2 % anual."
+    },
+    {
+     "t": "Superará a China en 2050",
+     "r": "China tendrá todavía más de 1.200 millones."
+    }
+   ],
+   "explicacion": [
+    "Fijaos en cómo la base de la pirámide deja de ensancharse en 2050: la fecundidad baja."
+   ],
+   "manual": "Apartado 3.1.1 y cuadro 6.1"
+  },
+  {
+   "id": "transicion-nga-egy",
+   "vista": {
+    "pestana": "transicion",
+    "pais": "NGA",
+    "comparar": "EGY"
+   },
+   "enunciado": "Comparad la transición demográfica de Nigeria y Egipto. ¿En qué fase está cada uno?",
+   "opciones": [
+    {
+     "t": "Los dos están en la segunda fase, con mortalidad baja y natalidad todavía alta; pero la natalidad de Egipto ha bajado mucho más (21 ‰ frente a 32 ‰ en 2024)",
+     "r": "La diferencia entre natalidad y mortalidad es el crecimiento natural: 2,1 % en Nigeria y 1,5 % en Egipto.",
+     "ok": true
+    },
+    {
+     "t": "Los dos han terminado la transición",
+     "r": "Su natalidad sigue alta."
+    },
+    {
+     "t": "Nigeria está en la fase final",
+     "r": "Es Egipto el que va por delante."
+    },
+    {
+     "t": "Ninguno ha empezado la transición",
+     "r": "La mortalidad ya ha bajado mucho en los dos."
+    }
+   ],
+   "explicacion": [
+    "La mortalidad de Nigeria (11,6 ‰) es alta incluso para África: su esperanza de vida, 54,6 años, es la más baja del mundo."
+   ],
+   "manual": "Apartado 3.1.2"
+  },
+  {
+   "id": "transicion-africa",
+   "vista": {
+    "pestana": "transicion",
+    "pais": "AFR",
+    "comparar": "EUR"
+   },
+   "enunciado": "Observad la transición del conjunto de África. ¿Qué la diferencia de la de Europa?",
+   "opciones": [
+    {
+     "t": "La mortalidad bajó deprisa desde 1950 con la medicina moderna, pero la natalidad baja muy despacio: la diferencia entre las dos curvas, el crecimiento natural, sigue por encima del 2 % anual",
+     "r": "Es el «desfase entre crecimiento demográfico y crecimiento productivo» del manual (apartado 4).",
+     "ok": true
+    },
+    {
+     "t": "La natalidad bajó antes que la mortalidad",
+     "r": "Fue al revés."
+    },
+    {
+     "t": "Las dos curvas se cruzaron en 1950",
+     "r": "Siguen muy separadas."
+    },
+    {
+     "t": "No hay ninguna diferencia",
+     "r": "En Europa la transición duró dos siglos y ya terminó."
+    }
+   ],
+   "explicacion": [
+    "Comparad África con Europa en la misma pestaña."
+   ],
+   "manual": "Apartados 3.1.1 y 3.1.2"
+  },
+  {
+   "id": "explorador",
+   "vista": {
+    "pestana": "explorador",
+    "x": "fecundidad",
+    "y": "esperanza_vida",
+    "anio": 2024
+   },
+   "enunciado": "En el explorador, con la fecundidad en el eje horizontal y la esperanza de vida en el vertical, ¿dónde quedan los países africanos?",
+   "opciones": [
+    {
+     "t": "La mayoría, abajo a la derecha: fecundidad alta y esperanza de vida baja. Los del norte de África y las islas (Túnez, Marruecos, Mauricio, Cabo Verde) se mezclan con los países de Asia y América Latina",
+     "r": "La relación es clara: donde la esperanza de vida es baja, la fecundidad es alta.",
+     "ok": true
+    },
+    {
+     "t": "Arriba a la izquierda, con los países ricos",
+     "r": "Allí están Europa, Japón o Corea."
+    },
+    {
+     "t": "Repartidos por igual en todo el gráfico",
+     "r": "Se concentran en una zona."
+    },
+    {
+     "t": "Abajo a la izquierda",
+     "r": "Esa zona (baja fecundidad y baja esperanza de vida) está casi vacía."
+    }
+   ],
+   "explicacion": [
+    "Buscad Botsuana: su esperanza de vida cayó por el sida y ha vuelto a subir hasta 69 años."
+   ],
+   "manual": "Apartado 3.1.2"
+  },
+  {
+   "id": "sudafrica-sida",
+   "vista": {
+    "pestana": "transicion",
+    "pais": "ZAF"
+   },
+   "enunciado": "Observad la transición de Sudáfrica. ¿Qué ocurrió con la mortalidad entre 1995 y 2010?",
+   "opciones": [
+    {
+     "t": "Subió: la epidemia de sida hizo caer la esperanza de vida varios años. Desde 2005, con los tratamientos antirretrovirales, la mortalidad volvió a bajar",
+     "r": "El sida explica en buena parte los valores del cuadro 6.4 del manual (Lesoto, Esuatini, Botsuana).",
+     "ok": true
+    },
+    {
+     "t": "Bajó de forma continua",
+     "r": "Hay un repunte muy claro."
+    },
+    {
+     "t": "Subió por una guerra",
+     "r": "Sudáfrica no tuvo una guerra en esos años."
+    },
+    {
+     "t": "No cambió",
+     "r": "El cambio es muy marcado."
+    }
+   ],
+   "explicacion": [
+    "Hoy la esperanza de vida de Sudáfrica es de 66 años (58 en 2000)."
+   ],
+   "manual": "Apartado 3.1.2 y cuadro 6.4"
+  },
+  {
+   "id": "etiopia",
+   "vista": {
+    "pestana": "piramides",
+    "pais": "ETH",
+    "anio": 2050,
+    "comparar": "COD"
+   },
+   "enunciado": "Observad la pirámide de Etiopía en 2025 y en 2050. ¿Qué está cambiando?",
+   "opciones": [
+    {
+     "t": "La base deja de ensancharse: la fecundidad ha bajado de 6,7 hijos por mujer en 2000 a 3,9 en 2024, y las generaciones jóvenes empiezan a tener el mismo tamaño",
+     "r": "Etiopía es uno de los países africanos donde más deprisa baja la fecundidad, sobre todo en las ciudades.",
+     "ok": true
+    },
+    {
+     "t": "La población disminuye",
+     "r": "Seguirá creciendo hasta los 227 millones en 2050."
+    },
+    {
+     "t": "La pirámide se invierte",
+     "r": "Seguirá siendo joven."
+    },
+    {
+     "t": "Nada: sigue igual desde 1950",
+     "r": "Ha cambiado mucho."
+    }
+   ],
+   "explicacion": [
+    "Comparad con la RDC, donde la fecundidad apenas ha bajado (6,0 hijos por mujer)."
+   ],
+   "manual": "Apartado 3.1.2"
+  }
+ ]
+}

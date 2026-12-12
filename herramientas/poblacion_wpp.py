@@ -25,7 +25,7 @@ import sys
 import numpy as np
 import pyreadr
 
-AGREGADOS = {900: "MUNDO", 903: "AFR", 935: "ASI", 908: "EUR", 904: "LAC", 905: "NAM", 909: "OCE"}
+AGREGADOS = {900: "MUNDO", 903: "AFR", 935: "ASI", 908: "EUR", 904: "LAC", 905: "AMN", 909: "OCE"}
 EXTRA = {"NOR": 578, "FRA": 250, "XKX": 412}
 ANIOS_PIR = list(range(1950, 2101, 5))
 ANIOS_EXP = [1990, 2000, 2010, 2020, 2024, 2050]

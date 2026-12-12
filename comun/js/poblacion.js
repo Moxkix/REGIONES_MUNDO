@@ -14,7 +14,7 @@
   const f0 = (n) => RM.formato(n, 0), f1 = (n) => RM.formato(n, 1);
   const reducido = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  const AGR = { MUNDO: "Mundo", AFR: "África", ASI: "Asia", EUR: "Europa", LAC: "América Latina y el Caribe", NAM: "América del Norte", OCE: "Oceanía" };
+  const AGR = { MUNDO: "Mundo", AFR: "África", ASI: "Asia", EUR: "Europa", LAC: "América Latina y el Caribe", AMN: "América del Norte", OCE: "Oceanía" };
 
   try {
     const [mundo, catalogo, indice, wpp, wdi, preguntas] = await Promise.all([

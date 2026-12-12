@@ -1,0 +1,3188 @@
+{
+"picos": [
+{
+"type": "Feature",
+"properties": {
+"n": "Kilimanjaro (Kibo) (volcán)",
+"h": 5895
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+37.355,
+-3.076
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Monte Kenia (Batian) (volcán)",
+"h": 5199
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+37.307,
+-0.152
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ruwenzori (pico Margherita)",
+"h": 5109
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.872,
+0.386
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meru (volcán)",
+"h": 4565
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+36.75,
+-3.25
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ras Dashen (meseta de Etiopía)",
+"h": 4550
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+38.37,
+13.24
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Karisimbi (Virunga) (volcán)",
+"h": 4507
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.45,
+-1.51
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Elgon (volcán)",
+"h": 4321
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+34.52,
+1.13
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Toubkal (Alto Atlas)",
+"h": 4167
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-7.915,
+31.06
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Monte Camerún (volcán)",
+"h": 4040
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+9.17,
+4.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Thabana Ntlenyana (Drakensberg)",
+"h": 3482
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.27,
+-29.47
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nyiragongo (volcán)",
+"h": 3470
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.25,
+-1.52
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Emi Koussi (Tibesti) (volcán)",
+"h": 3415
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.54,
+19.79
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jebel Marra (Darfur) (volcán)",
+"h": 3042
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+24.27,
+12.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sapitwa (Mulanje)",
+"h": 3002
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.59,
+-15.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ol Doinyo Lengai (volcán)",
+"h": 2962
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.91,
+-2.76
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tahat (Ahaggar)",
+"h": 2908
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+5.53,
+23.29
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Maromokotro (Tsaratanana)",
+"h": 2876
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+48.98,
+-14.01
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Fogo (Cabo Verde) (volcán)",
+"h": 2829
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-24.35,
+14.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tsiafajavona (Ankaratra) (volcán)",
+"h": 2643
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+47.25,
+-19.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Moco (Angola)",
+"h": 2620
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.17,
+-12.46
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Brandberg (Namibia)",
+"h": 2573
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.53,
+-21.15
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Karthala (Comoras) (volcán)",
+"h": 2361
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+43.36,
+-11.75
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Chélia (Aurès)",
+"h": 2328
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.43,
+35.32
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bintumani (Loma)",
+"h": 1945
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-10.99,
+9.17
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nimba",
+"h": 1752
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-8.48,
+7.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Erta Ale (Afar) (volcán)",
+"h": 613
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+40.67,
+13.6
+]
+}
+}
+],
+"ciudades": [
+{
+"type": "Feature",
+"properties": {
+"n": "Rabat",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-6.84,
+34.02
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Casablanca",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-7.59,
+33.57
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Fez",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-5.0,
+34.03
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Marrakech",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-7.99,
+31.63
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tánger",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-5.81,
+35.76
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Argel",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+3.06,
+36.75
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Orán",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-0.64,
+35.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Constantina",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.61,
+36.37
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Túnez",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+10.18,
+36.81
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sfax",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+10.76,
+34.74
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Trípoli",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.19,
+32.89
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bengasi",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+20.07,
+32.12
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "El Cairo",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.24,
+30.04
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Alejandría",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.92,
+31.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Asuán",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.9,
+24.09
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jartum",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.53,
+15.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Port Sudán",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+37.22,
+19.62
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "El Aaiún",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-13.2,
+27.15
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nuakchot",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-15.98,
+18.09
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dakar",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-17.45,
+14.69
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Banjul",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-16.58,
+13.45
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bisáu",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-15.6,
+11.86
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Conakri",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-13.68,
+9.64
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Freetown",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-13.23,
+8.48
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Monrovia",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-10.8,
+6.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Abiyán",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-4.01,
+5.36
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yamusukro",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-5.28,
+6.82
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Accra",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-0.19,
+5.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kumasi",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-1.62,
+6.69
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lomé",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.23,
+6.13
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Porto Novo",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+2.63,
+6.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cotonú",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+2.43,
+6.37
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lagos",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+3.38,
+6.52
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ibadán",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+3.9,
+7.38
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Abuya",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+7.49,
+9.06
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kano",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+8.52,
+12.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Port Harcourt",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+7.01,
+4.82
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bamako",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-8.0,
+12.64
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tombuctú",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-3.0,
+16.77
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Uagadugú",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-1.53,
+12.37
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Niamey",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+2.11,
+13.51
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Praia",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-23.51,
+14.93
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yamena",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.04,
+12.13
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yaundé",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+11.5,
+3.85
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Duala",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+9.7,
+4.05
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Malabo",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+8.78,
+3.75
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Libreville",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+9.45,
+0.39
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Santo Tomé",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.73,
+0.34
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bangui",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.56,
+4.39
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Brazzaville",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.27,
+-4.27
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kinsasa",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.31,
+-4.32
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lubumbashi",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+27.48,
+-11.66
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kisangani",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+25.19,
+0.52
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Luanda",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.23,
+-8.84
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Asmara",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+38.93,
+15.32
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Adís Abeba",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+38.75,
+9.03
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yibuti",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+43.15,
+11.59
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mogadiscio",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+45.34,
+2.05
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hargeisa",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+44.06,
+9.56
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Yuba",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.58,
+4.85
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kampala",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.58,
+0.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nairobi",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+36.82,
+-1.29
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mombasa",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+39.67,
+-4.04
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kigali",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+30.06,
+-1.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gitega",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.92,
+-3.43
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Buyumbura",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.36,
+-3.38
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dodoma",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.74,
+-6.17
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dar es Salaam",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+39.28,
+-6.79
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lusaka",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.32,
+-15.39
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kitwe",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.21,
+-12.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lilongüe",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+33.79,
+-13.96
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Harare",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.05,
+-17.83
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bulawayo",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.58,
+-20.15
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Maputo",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.57,
+-25.97
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Beira",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+34.84,
+-19.84
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Antananarivo",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+47.52,
+-18.88
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Moroni",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+43.26,
+-11.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Victoria",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+55.45,
+-4.62
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Port Louis",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+57.5,
+-20.16
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Windhoek",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.08,
+-22.56
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gaborone",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+25.91,
+-24.65
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Pretoria",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.19,
+-25.75
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Johannesburgo",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.05,
+-26.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ciudad del Cabo",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.42,
+-33.92
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Durban",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.03,
+-29.86
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gqeberha (Port Elizabeth)",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+25.6,
+-33.96
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Maseru",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+27.48,
+-29.31
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mbabane",
+"cap": 1
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.13,
+-26.31
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bloemfontein",
+"cap": 0
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+26.21,
+-29.09
+]
+}
+}
+],
+"cuencas": [
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca del Congo (Zaire)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+21.5,
+-1.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca del Chad"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6,
+14.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca del Níger"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-3.6,
+15.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca del Sudán"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+30.0,
+9.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca del Kalahari"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+22.0,
+-22.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca de Taudeni"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-5.5,
+21.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sahara"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.0,
+27.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Desierto de Libia"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+25.5,
+24.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sahel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+0.5,
+16.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Desierto del Namib"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.6,
+-24.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Macizo del Ahaggar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+5.6,
+24.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tibesti"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.2,
+21.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta de Etiopía"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+38.6,
+9.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Altas mesetas y chotts"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.5,
+34.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Highveld"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.0,
+-26.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Karoo"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+22.0,
+-32.1
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta de Katanga"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+26.4,
+-10.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Futa Yallon"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-12.2,
+11.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Macizo de Adamaua"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.2,
+7.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta de Bié"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.8,
+-12.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mesetas de Madagascar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+46.9,
+-20.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Meseta oriental africana"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+35.0,
+-6.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Nilo"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.0,
+31.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Níger"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.0,
+4.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Depresión de Qattara (−133 m)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+27.3,
+29.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Afar (lago Assal, −155 m)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+41.6,
+11.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Valle del Rift"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+36.3,
+1.6
+]
+}
+}
+],
+"industria": [
+{
+"type": "Feature",
+"properties": {
+"n": "Casablanca-Rabat-Kenitra",
+"tipo": "costa",
+"nota": "Primera región industrial del Magreb: alimentaria, textil, química de los fosfatos, cemento y automóvil (Stellantis en Kenitra desde 2019)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-7.0,
+33.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Argel-Orán (Arzew)",
+"tipo": "costa",
+"nota": "Industria pesada ligada a los hidrocarburos: refino, petroquímica y licuefacción de gas en Arzew y Skikda; mecánica y cemento."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.0,
+36.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Túnez-Sfax-Sousse",
+"tipo": "costa",
+"nota": "Textil y confección, mecánica y química de los fosfatos de Gafsa (Sfax, Gabès)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+10.4,
+35.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Alejandría",
+"tipo": "costa",
+"nota": "Primer puerto de Egipto: refino, petroquímica, textil del algodón y alimentaria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.92,
+31.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "El Cairo-Helwan",
+"tipo": "capital",
+"nota": "La mayor aglomeración industrial de África del Norte: siderurgia de Helwan, textil, automóvil, alimentaria y química."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.3,
+29.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dakar",
+"tipo": "costa",
+"nota": "Puerto y capital: aceite de cacahuete, conservas, química de los fosfatos y cemento."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-17.4,
+14.75
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Abiyán",
+"tipo": "costa",
+"nota": "Primer centro industrial del África occidental francófona: transformación del cacao y del café, refino y alimentaria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-4.0,
+5.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Accra-Tema",
+"tipo": "hidro",
+"nota": "Puerto de Tema y fundición de aluminio (VALCO), creada en los años sesenta con la energía de la presa de Akosombo, en el Volta."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+0.0,
+5.65
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lagos",
+"tipo": "costa",
+"nota": "Primera concentración industrial de África occidental: alimentaria, textil, cemento, química, montaje de vehículos."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+3.4,
+6.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Port Harcourt-Warri",
+"tipo": "mineria",
+"nota": "Refino y petroquímica del delta del Níger, la gran región petrolera de Nigeria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.4,
+5.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Duala-Edéa",
+"tipo": "hidro",
+"nota": "Puerto de Duala; en Edéa, junto a la presa del Sanaga, una fundición de aluminio (manual, 6.2.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+10.0,
+3.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Luanda",
+"tipo": "costa",
+"nota": "Refino, cemento, alimentaria y bebidas, financiados con la renta del petróleo."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.25,
+-8.85
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kinsasa",
+"tipo": "capital",
+"nota": "Capital de la RDC: alimentaria, textil, bienes de consumo, química y madera (manual, 6.2.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.3,
+-4.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Katanga (Lubumbashi-Likasi-Kolwezi)",
+"tipo": "mineria",
+"nota": "Antigua región de Shaba: fundición y refino de cobre y cobalto, química, alimentaria y confección para la población minera."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+26.6,
+-11.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Copperbelt (Kitwe-Ndola-Chingola)",
+"tipo": "mineria",
+"nota": "Cinturón del cobre de Zambia: refino de cobre, química y metalurgia."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.2,
+-12.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gauteng (Johannesburgo-Pretoria-Witwatersrand)",
+"tipo": "mineria",
+"nota": "La primera región industrial de África: nació del oro del Witwatersrand y hoy reúne siderurgia, mecánica, automóvil, química y armamento."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.1,
+-26.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sasolburg-Secunda",
+"tipo": "mineria",
+"nota": "Combustibles líquidos y química a partir del carbón (Sasol), con la técnica Fischer-Tropsch."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.6,
+-26.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Durban-Pietermaritzburg",
+"tipo": "costa",
+"nota": "Primer puerto de África austral: química, refino, automóvil (Toyota), papel y alimentaria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+30.9,
+-29.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gqeberha-East London",
+"tipo": "costa",
+"nota": "Automóvil (Volkswagen, Mercedes-Benz, Isuzu), neumáticos y componentes."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+26.5,
+-33.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Ciudad del Cabo",
+"tipo": "costa",
+"nota": "Alimentaria, vino, textil y confección, refino y astilleros."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.6,
+-33.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Harare-Bulawayo",
+"tipo": "capital",
+"nota": "Zimbabue: alimentaria, textil, metalurgia del ferrocromo y del níquel."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+30.0,
+-18.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nairobi",
+"tipo": "capital",
+"nota": "Capital de Kenia: alimentaria, bebidas, textil, química, montaje de vehículos y servicios."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+36.85,
+-1.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mombasa",
+"tipo": "costa",
+"nota": "Puerto de la línea férrea Mombasa-Kampala: refino, cemento y alimentaria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+39.65,
+-4.05
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Dar es Salaam",
+"tipo": "costa",
+"nota": "Puerto de Tanzania y salida del cobre de Zambia por el ferrocarril TAZARA: alimentaria, cemento, textil."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+39.25,
+-6.85
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jinja",
+"tipo": "hidro",
+"nota": "Segunda ciudad de Uganda en el manual y su centro industrial, junto a la presa de Owen Falls (hoy Nalubaale), en la salida del Nilo del lago Victoria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+33.2,
+0.43
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Adís Abeba",
+"tipo": "capital",
+"nota": "Capital de Etiopía: alimentaria, cuero, textil y cemento."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+38.75,
+9.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jartum",
+"tipo": "capital",
+"nota": "Alimentaria, textil del algodón de la Gezira y refino."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.55,
+15.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kano",
+"tipo": "capital",
+"nota": "Ciudad comercial del norte de Nigeria: cuero, textil y alimentaria (cacahuete)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+8.5,
+12.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Uagadugú",
+"tipo": "capital",
+"nota": "Capital de Burkina Faso: alimentaria, textil y bienes de consumo para un mercado pequeño."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-1.5,
+12.35
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Maputo (Mozal)",
+"tipo": "costa",
+"nota": "Puerto de Mozambique; fundición de aluminio Mozal, abierta en 2000 con electricidad de Sudáfrica y de Cahora Bassa."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.45,
+-25.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Tánger Med",
+"tipo": "nuevos",
+"nota": "Puerto y zonas francas abiertos en 2007; fábrica de Renault desde 2012. Hoy Marruecos es el primer fabricante de automóviles de África."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-5.5,
+35.85
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lekki (Lagos)",
+"tipo": "nuevos",
+"nota": "Zona franca con la refinería de Dangote, la mayor de África (650.000 barriles diarios), que empezó a producir en 2024."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+3.95,
+6.45
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hawassa",
+"tipo": "nuevos",
+"nota": "Parque industrial textil abierto en 2016, el mayor de los que Etiopía creó para atraer la confección para la exportación."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+38.48,
+7.05
+]
+}
+}
+],
+"recursos": [
+{
+"type": "Feature",
+"properties": {
+"n": "Delta del Níger",
+"tipo": "petroleo",
+"nota": "Primera región petrolera de África subsahariana (Nigeria, miembro de la OPEP)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.4,
+4.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hassi Messaoud",
+"tipo": "petroleo",
+"nota": "El mayor yacimiento de petróleo de Argelia, descubierto en 1956."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+6.07,
+31.68
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cuenca de Sirte (Libia)",
+"tipo": "petroleo",
+"nota": "Concentra la mayor parte del petróleo de Libia, el país con más reservas de África."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+19.5,
+29.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Cabinda y aguas profundas de Angola",
+"tipo": "petroleo",
+"nota": "Angola fue segundo productor de África; dejó la OPEP en 2024."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+12.0,
+-6.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Port-Gentil (Gabón)",
+"tipo": "petroleo",
+"nota": "Petróleo marino de Gabón (manual, 5.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+8.8,
+-0.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Golfo de Suez",
+"tipo": "petroleo",
+"nota": "Petróleo de Egipto en el golfo de Suez y el desierto occidental."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+33.0,
+28.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Heglig y Melut (Sudán y Sudán del Sur)",
+"tipo": "petroleo",
+"nota": "Desde 2011 casi todo el petróleo queda en Sudán del Sur, que lo exporta por el oleoducto de Port Sudán."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+30.5,
+10.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Golfo de Guinea (Guinea Ecuatorial)",
+"tipo": "petroleo",
+"nota": "Petróleo marino frente a Bioko."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+8.4,
+3.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jubilee (Ghana)",
+"tipo": "petroleo",
+"nota": "Yacimiento marino en producción desde 2010."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-2.9,
+4.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Doba (Chad)",
+"tipo": "petroleo",
+"nota": "Petróleo exportado por el oleoducto Chad-Camerún desde 2003."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.8,
+8.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Lago Alberto (Uganda)",
+"tipo": "petroleo",
+"nota": "Yacimientos descubiertos en 2006; la producción depende del oleoducto EACOP hasta Tanga."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.0,
+1.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hassi R'Mel",
+"tipo": "gas",
+"nota": "El mayor yacimiento de gas de Argelia, primer productor africano de gas natural (manual, 5.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+3.25,
+32.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Zohr (Egipto)",
+"tipo": "gas",
+"nota": "Gran yacimiento marino descubierto en 2015."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.9,
+32.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Rovuma (Cabo Delgado)",
+"tipo": "gas",
+"nota": "Grandes reservas de gas frente a Mozambique; la planta de licuefacción en tierra se paralizó en 2021 por la insurgencia."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+40.6,
+-10.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Greater Tortue (Mauritania-Senegal)",
+"tipo": "gas",
+"nota": "Gas marino compartido; exportó su primer cargamento de gas licuado en 2025."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-17.0,
+16.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mpumalanga (Witbank-Secunda)",
+"tipo": "carbon",
+"nota": "Primera cuenca hullera de África; alimenta las centrales térmicas de Eskom y la química de Sasol."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+29.3,
+-26.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Waterberg",
+"tipo": "carbon",
+"nota": "Grandes reservas de carbón de Sudáfrica."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+27.6,
+-23.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Hwange (Zimbabue)",
+"tipo": "carbon",
+"nota": "Carbón de Zimbabue (manual, 5.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+26.5,
+-18.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Moatize (Mozambique)",
+"tipo": "carbon",
+"nota": "Carbón de coque exportado por Nacala y Beira."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+33.7,
+-16.1
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Morupule (Botsuana)",
+"tipo": "carbon",
+"nota": "Carbón de Botsuana (manual, 5.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+26.9,
+-22.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Simandou (Guinea)",
+"tipo": "hierro",
+"nota": "Uno de los mayores yacimientos de hierro del mundo; empezó a exportar en noviembre de 2025."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-8.9,
+8.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Zuérate (Mauritania)",
+"tipo": "hierro",
+"nota": "Hierro exportado por el tren minero hasta Nuadibú."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-12.5,
+22.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sishen-Kolomela (Sudáfrica)",
+"tipo": "hierro",
+"nota": "Primeras minas de hierro de África."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+23.0,
+-27.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Nimba (Liberia y Guinea)",
+"tipo": "hierro",
+"nota": "Hierro ligado a los macizos antiguos (manual, 5.1)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-8.5,
+7.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Copperbelt (Zambia)",
+"tipo": "cobre",
+"nota": "Cinturón del cobre de Zambia."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.0,
+-12.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Katanga (Kolwezi, Tenke, Kamoa-Kakula)",
+"tipo": "cobre",
+"nota": "Cobre y cobalto: la RDC produce hoy unas tres cuartas partes del cobalto mundial."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+25.6,
+-10.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Phalaborwa",
+"tipo": "cobre",
+"nota": "Cobre, fosfatos y vermiculita de Sudáfrica."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+31.1,
+-23.95
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Witwatersrand",
+"tipo": "oro",
+"nota": "La mayor cuenca aurífera de la historia; Sudáfrica fue el primer productor mundial hasta 2006."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+27.0,
+-26.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Obuasi-Tarkwa (Ghana)",
+"tipo": "oro",
+"nota": "Ghana es hoy el primer productor de oro de África."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-1.9,
+5.8
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Sadiola-Loulo (Malí)",
+"tipo": "oro",
+"nota": "Oro del oeste de Malí."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-11.3,
+13.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Geita (Tanzania)",
+"tipo": "oro",
+"nota": "Oro del lago Victoria."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+32.2,
+-2.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Jwaneng y Orapa (Botsuana)",
+"tipo": "diamantes",
+"nota": "Botsuana es el primer productor de diamantes por valor."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+24.9,
+-23.0
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Mbuji-Mayi (RDC)",
+"tipo": "diamantes",
+"nota": "Diamantes industriales del Kasai."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+23.6,
+-6.1
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Catoca (Angola)",
+"tipo": "diamantes",
+"nota": "Una de las mayores minas de diamantes a cielo abierto."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+20.3,
+-9.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kimberley",
+"tipo": "diamantes",
+"nota": "Origen de la minería del diamante en el siglo XIX."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+24.8,
+-28.7
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Costa de Namibia (Oranjemund)",
+"tipo": "diamantes",
+"nota": "Diamantes marinos."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4,
+-28.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Koidu (Sierra Leona)",
+"tipo": "diamantes",
+"nota": "Diamantes de Sierra Leona."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-10.97,
+8.64
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bushveld (Rustenburg)",
+"tipo": "otros",
+"nota": "Platino, paladio, cromo y vanadio: Sudáfrica da la mayor parte del platino del mundo."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+27.3,
+-25.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gran Dique (Zimbabue)",
+"tipo": "otros",
+"nota": "Platino y cromo."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+30.5,
+-18.5
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Moanda (Gabón)",
+"tipo": "otros",
+"nota": "Manganeso de Gabón (manual, 6.2.2)."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.2,
+-1.6
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Campo de manganeso del Kalahari",
+"tipo": "otros",
+"nota": "Manganeso: Sudáfrica es el primer productor mundial."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+22.9,
+-27.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Arlit (Níger)",
+"tipo": "otros",
+"nota": "Uranio de Níger (manual, 3.4.1 y 5.2), nacionalizado por la junta militar en 2025."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+7.37,
+18.75
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Rössing y Husab (Namibia)",
+"tipo": "otros",
+"nota": "Uranio de Namibia."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.05,
+-22.48
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Boké (Guinea)",
+"tipo": "otros",
+"nota": "Bauxita: Guinea es hoy el primer exportador mundial."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-14.3,
+10.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Khouribga (Marruecos)",
+"tipo": "otros",
+"nota": "Fosfatos: Marruecos tiene la mayor parte de las reservas mundiales."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-6.9,
+32.9
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Bou Craa (Sáhara Occidental)",
+"tipo": "otros",
+"nota": "Fosfatos del Sáhara Occidental."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-12.9,
+26.3
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Gafsa (Túnez)",
+"tipo": "otros",
+"nota": "Fosfatos de Túnez."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+8.8,
+34.4
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"n": "Kivu (coltán y estaño)",
+"tipo": "otros",
+"nota": "Coltán, estaño y oro, en el centro de los conflictos del este de la RDC."
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+28.9,
+-2.4
+]
+}
+}
+]
+}

@@ -19,8 +19,9 @@
     "Central America": "América Central", "Oceania": "Oceanía", "Eastern Asia": "Asia oriental", "Southern Asia": "Asia meridional",
     "South-eastern Asia": "Sudeste asiático", "Western Asia": "Asia occidental",
   };
-  const ANTIGUOS = { SUN: "URSS", YUG: "Yugoslavia", CSK: "Checoslovaquia", ETP: "Etiopía (con Eritrea)", ETH_PDR: "Etiopía (con Eritrea)", BLX: "Bélgica-Luxemburgo", SCG: "Serbia y Montenegro", SDN_ANTIGUO: "Sudán (antes de 2011)", UE27: "Unión Europea (27)", MUNDO: "Mundo", EUU: "Unión Europea", WLD: "Mundo",
-    SAS: "Asia meridional (Banco Mundial)", EAS: "Asia oriental y Pacífico (Banco Mundial)", MEA: "Oriente Medio y Norte de África (Banco Mundial)" };
+  const ANTIGUOS = { SUN: "URSS", YUG: "Yugoslavia", CSK: "Checoslovaquia", ETP: "Etiopía (con Eritrea)", ETH_PDR: "Etiopía (con Eritrea)", BLX: "Bélgica-Luxemburgo", SCG: "Serbia y Montenegro", SDN_ANTIGUO: "Sudán (antes de 2011)", UE27: "Unión Europea (27)", MUNDO: "Mundo", AFRICA: "África", EUU: "Unión Europea", WLD: "Mundo",
+    SAS: "Asia meridional (Banco Mundial)", EAS: "Asia oriental y Pacífico (Banco Mundial)", MEA: "Oriente Medio y Norte de África (Banco Mundial)",
+    SSF: "África subsahariana (Banco Mundial)", AFE: "África oriental y austral (Banco Mundial)", AFW: "África occidental y central (Banco Mundial)" };
   const PALETA = ["#2f5d8a", "#c9973f", "#3f8f86", "#8a6aa8", "#b5533c", "#6f9a4a"];
   const f1 = (n) => RM.formato(n, 1), f0 = (n) => RM.formato(n, 0);
 

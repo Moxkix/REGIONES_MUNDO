@@ -1,0 +1,329 @@
+{
+ "titulo": "Climas de África",
+ "preguntas": [
+  {
+   "id": "makoua",
+   "enunciado": "Abrid Makoua, sobre el ecuador: 1.642 mm y una amplitud térmica de solo 1,7 °C. ¿Por qué tiene dos máximos de lluvia (abril y octubre)?",
+   "opciones": [
+    {
+     "t": "Porque la CIT pasa dos veces al año sobre el ecuador: hacia el norte en marzo-abril y hacia el sur en septiembre-octubre",
+     "r": "El manual: la zona ecuatorial registra los máximos pluviométricos cuando la CIT se instala sobre el ecuador (apartado 1.3).",
+     "ok": true
+    },
+    {
+     "t": "Por el monzón de invierno",
+     "r": "No hay monzón de invierno en el Congo."
+    },
+    {
+     "t": "Por las borrascas del frente polar",
+     "r": "No llegan al ecuador."
+    },
+    {
+     "t": "Porque llueve más en verano",
+     "r": "En el ecuador no hay un verano térmico marcado."
+    }
+   ],
+   "explicacion": [
+    "Julio y agosto son los meses menos lluviosos (54-56 mm): por eso Köppen lo clasifica como Am y no Af."
+   ],
+   "manual": "Apartados 1.3 y 1.4.1"
+  },
+  {
+   "id": "uagadugu",
+   "enunciado": "Abrid Uagadugú: 783 mm, casi todos de junio a septiembre, y seis meses secos. ¿Qué clima es?",
+   "opciones": [
+    {
+     "t": "Tropical seco o sudanés, en el límite con el semiárido (BSh en Köppen): la lluvia llega en verano, cuando la CIT sube hacia el norte, y el resto del año domina el harmatán",
+     "r": "El manual describe la alternancia de una estación seca y otra húmeda (apartado 1.4.2).",
+     "ok": true
+    },
+    {
+     "t": "Mediterráneo",
+     "r": "En el mediterráneo llueve en invierno."
+    },
+    {
+     "t": "Ecuatorial",
+     "r": "En el ecuador no hay seis meses secos."
+    },
+    {
+     "t": "Desértico",
+     "r": "Con casi 800 mm no es un desierto."
+    }
+   ],
+   "explicacion": [
+    "El mes más cálido es abril (33,5 °C), antes de las lluvias, que refrescan el verano."
+   ],
+   "manual": "Apartados 1.3 y 1.4.2"
+  },
+  {
+   "id": "gradiente",
+   "enunciado": "Comparad Bohicon (Benín), Uagadugú y Mopti, de sur a norte. ¿Qué cambia?",
+   "opciones": [
+    {
+     "t": "Al alejarse del ecuador disminuye la lluvia (1.123, 783 y 519 mm) y se alarga la estación seca (3, 6 y 8 meses con menos de 30 mm): del tropical húmedo al semiárido saheliense",
+     "r": "Es la sucesión del dominio tropical de doble estación (apartado 1.4.2).",
+     "ok": true
+    },
+    {
+     "t": "Aumenta la lluvia hacia el norte",
+     "r": "Es al revés."
+    },
+    {
+     "t": "Bajan mucho las temperaturas",
+     "r": "Las tres son muy cálidas; la amplitud aumenta hacia el norte."
+    },
+    {
+     "t": "No cambia nada",
+     "r": "Cambian la lluvia y la estación seca."
+    }
+   ],
+   "explicacion": [
+    "Bohicon sustituye a Ibadán, una de las estaciones de la figura 6.5, porque Nigeria no tiene normales de temperatura publicadas."
+   ],
+   "manual": "Apartado 1.4.2 y figura 6.5"
+  },
+  {
+   "id": "tamanrasset",
+   "enunciado": "Abrid Tamanrasset: 58 mm al año. ¿Qué explica la aridez del Sahara?",
+   "opciones": [
+    {
+     "t": "Las altas presiones subtropicales, que dominan casi todo el año en torno al trópico: el aire desciende, se calienta y no se forman nubes",
+     "r": "El manual: el desierto se extiende en torno a los trópicos por la constante presencia de las altas presiones subtropicales (1.4.3).",
+     "ok": true
+    },
+    {
+     "t": "La altitud del Ahaggar",
+     "r": "La altitud explica unos inviernos más frescos, no la aridez."
+    },
+    {
+     "t": "La corriente cálida de Mozambique",
+     "r": "Está en el otro extremo del continente."
+    },
+    {
+     "t": "La deforestación",
+     "r": "El Sahara es árido por el clima."
+    }
+   ],
+   "explicacion": [
+    "Comparad con In Salah, en el centro del Sahara: 14 mm y casi 24 °C de amplitud anual."
+   ],
+   "manual": "Apartado 1.4.3"
+  },
+  {
+   "id": "argel",
+   "enunciado": "Abrid Argel: 601 mm con el máximo en noviembre-enero y un verano casi sin lluvia. ¿Qué clima es?",
+   "opciones": [
+    {
+     "t": "Mediterráneo (Csa): en invierno llegan las borrascas del frente polar; en verano dominan las altas presiones subtropicales",
+     "r": "Apartado 1.4.4 c).",
+     "ok": true
+    },
+    {
+     "t": "Tropical seco",
+     "r": "En el tropical seco llueve en verano."
+    },
+    {
+     "t": "Subtropical de veranos lluviosos",
+     "r": "Es el de la costa sureste de Sudáfrica."
+    },
+    {
+     "t": "Ecuatorial",
+     "r": "La amplitud térmica (15 °C) es imposible junto al ecuador."
+    }
+   ],
+   "explicacion": [
+    "Comparad con Casablanca: el mismo ritmo, con algo menos de lluvia y veranos más frescos por la corriente de Canarias."
+   ],
+   "manual": "Apartado 1.4.4"
+  },
+  {
+   "id": "cabo",
+   "enunciado": "Abrid Ciudad del Cabo y comparadla con Argel. ¿Qué tienen en común y en qué se diferencian?",
+   "opciones": [
+    {
+     "t": "Las dos tienen clima mediterráneo (lluvias de invierno y verano seco), pero con las estaciones invertidas: en El Cabo llueve de mayo a agosto, el invierno austral",
+     "r": "El manual sitúa el clima mediterráneo en los dos extremos del continente, a partir del paralelo 30 (1.4.4 c).",
+     "ok": true
+    },
+    {
+     "t": "Las dos tienen lluvias de verano",
+     "r": "Las dos tienen lluvias de invierno."
+    },
+    {
+     "t": "Ciudad del Cabo es tropical",
+     "r": "Está a 34° S."
+    },
+    {
+     "t": "No se parecen en nada",
+     "r": "Son el mismo clima en los dos hemisferios."
+    }
+   ],
+   "explicacion": [
+    "Ciudad del Cabo tiene veranos más frescos (21,9 °C) que Argel (26,6 °C): es un Csb."
+   ],
+   "manual": "Apartado 1.4.4 c"
+  },
+  {
+   "id": "antananarivo",
+   "enunciado": "Abrid Antananarivo, a 19° S y 1.310 m. ¿Por qué Köppen no lo clasifica como clima tropical (A)?",
+   "opciones": [
+    {
+     "t": "Porque la altitud baja la temperatura: el mes más frío (julio) tiene 15,6 °C, menos de los 18 °C que exige el grupo A. Es un clima templado de invierno seco (Cwa), tropical de altura",
+     "r": "El manual: con la altitud disminuyen las temperaturas en los climas tropicales de altura (1.4.2 d).",
+     "ok": true
+    },
+    {
+     "t": "Porque llueve muy poco",
+     "r": "Llueven 1.171 mm."
+    },
+    {
+     "t": "Porque no tiene estación seca",
+     "r": "De mayo a septiembre apenas llueve."
+    },
+    {
+     "t": "Porque está fuera del trópico",
+     "r": "Está a 19° S, dentro del trópico."
+    }
+   ],
+   "explicacion": [
+    "Comparad con Toamasina, en la costa oriental de la misma isla: 3.198 mm y ningún mes seco."
+   ],
+   "manual": "Apartado 1.4.2 d"
+  },
+  {
+   "id": "toamasina",
+   "enunciado": "Comparad Toamasina (costa este de Madagascar) con Mahajanga (costa oeste). ¿Por qué una es mucho más lluviosa?",
+   "opciones": [
+    {
+     "t": "Porque los alisios del sureste, cargados de humedad del Índico, descargan en la costa oriental y en la vertiente de las Tierras Altas; la costa occidental queda a sotavento y tiene una larga estación seca",
+     "r": "El manual: los alisios del sureste aportan lluvias en el litoral índico del hemisferio sur (apartado 1.3).",
+     "ok": true
+    },
+    {
+     "t": "Porque Mahajanga está más cerca del ecuador",
+     "r": "Están a una latitud parecida."
+    },
+    {
+     "t": "Por la corriente de Benguela",
+     "r": "Benguela está en el Atlántico."
+    },
+    {
+     "t": "Por la altitud",
+     "r": "Las dos están en la costa."
+    }
+   ],
+   "explicacion": [
+    "Toamasina: 3.198 mm, ningún mes seco (Af). Mahajanga: 1.376 mm, seis meses secos (Aw). Mahajanga sustituye a Beira, de la figura 6.5."
+   ],
+   "manual": "Apartado 1.3"
+  },
+  {
+   "id": "eastlondon",
+   "enunciado": "Abrid East London, en la costa sureste de Sudáfrica: 822 mm, ningún mes seco y un máximo suave en verano. ¿Qué clima es?",
+   "opciones": [
+    {
+     "t": "Subtropical húmedo de fachada oriental (Cfa), el que el manual llama subtropical de veranos lluviosos o «tipo chino»: los alisios y la corriente cálida de Mozambique aportan humedad",
+     "r": "Apartado 1.4.4 b).",
+     "ok": true
+    },
+    {
+     "t": "Mediterráneo",
+     "r": "En el mediterráneo el verano es seco."
+    },
+    {
+     "t": "Desértico",
+     "r": "Llueve demasiado."
+    },
+    {
+     "t": "Ecuatorial",
+     "r": "Está a 33° S, con inviernos frescos (15,9 °C)."
+    }
+   ],
+   "explicacion": [
+    "La caña de azúcar se cultiva en esta costa a latitudes muy altas gracias a la corriente cálida (manual, 1.3)."
+   ],
+   "manual": "Apartados 1.3 y 1.4.4 b"
+  },
+  {
+   "id": "lusaka",
+   "enunciado": "Abrid Lusaka: llueve de noviembre a marzo y de mayo a septiembre no cae ni una gota. ¿Por qué el régimen es el inverso del de Uagadugú?",
+   "opciones": [
+    {
+     "t": "Porque está en el hemisferio sur: la CIT llega a Zambia en el verano austral (noviembre-marzo), cuando en el Sahel es la estación seca",
+     "r": "El manual: el África del hemisferio sur registra en noviembre-enero la época de máximas precipitaciones (1.3).",
+     "ok": true
+    },
+    {
+     "t": "Porque está a más altitud",
+     "r": "La altitud explica las temperaturas suaves, no el calendario de las lluvias."
+    },
+    {
+     "t": "Porque es mediterráneo",
+     "r": "En el mediterráneo el verano es seco."
+    },
+    {
+     "t": "Por el monzón asiático",
+     "r": "No influye en Zambia."
+    }
+   ],
+   "explicacion": [
+    "Abrid la pestaña de dinámica atmosférica y comparad la posición de la CIT en enero y en julio."
+   ],
+   "manual": "Apartado 1.3"
+  },
+  {
+   "id": "dakar",
+   "enunciado": "Dakar está en la costa atlántica y solo recibe 392 mm, con nueve meses secos. ¿Qué lo explica?",
+   "opciones": [
+    {
+     "t": "Que está en el Sahel, donde la estación de lluvias es corta, y que la corriente fría de Canarias refresca la costa y reduce la lluvia; por eso las temperaturas son suaves (21,6-28,4 °C)",
+     "r": "El manual: la corriente de Canarias reduce las temperaturas y aumenta la aridez en la costa noroccidental (1.3).",
+     "ok": true
+    },
+    {
+     "t": "Que es un clima ecuatorial",
+     "r": "Tiene nueve meses secos."
+    },
+    {
+     "t": "Que es un clima mediterráneo",
+     "r": "Las lluvias caen en verano (agosto-septiembre)."
+    },
+    {
+     "t": "La altitud",
+     "r": "Dakar está al nivel del mar."
+    }
+   ],
+   "explicacion": [
+    "Comparad con Niamey, a la misma latitud pero en el interior: más lluvia y mucho más calor."
+   ],
+   "manual": "Apartado 1.3"
+  },
+  {
+   "id": "cit-julio",
+   "enunciado": "En la pestaña de dinámica atmosférica, ¿dónde está la CIT en julio y qué consecuencia tiene?",
+   "opciones": [
+    {
+     "t": "Hacia los 18° N: el aire húmedo del Atlántico sur avanza sobre África occidental y llueve en la región sudanesa y el Sahel, mientras que al sur del ecuador es la estación seca",
+     "r": "Es exactamente lo que describe el manual en el apartado 1.3 y la figura 6.3.",
+     "ok": true
+    },
+    {
+     "t": "Sobre el ecuador, todo el año",
+     "r": "La CIT se desplaza con el sol."
+    },
+    {
+     "t": "Al sur del ecuador, sobre Zambia",
+     "r": "Esa es su posición en enero."
+    },
+    {
+     "t": "Sobre el Mediterráneo",
+     "r": "Nunca llega tan al norte."
+    }
+   ],
+   "explicacion": [
+    "En enero la CIT baja hasta unos 15° S en el este del continente."
+   ],
+   "manual": "Apartado 1.3 y figura 6.3"
+  }
+ ]
+}

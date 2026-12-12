@@ -1,0 +1,378 @@
+{
+ "titulo": "Producciones y recursos de África",
+ "preguntas": [
+  {
+   "id": "cacao",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "cacao"
+   },
+   "enunciado": "África produce el 65 % del cacao mundial. ¿Qué país es el primer productor?",
+   "opciones": [
+    {
+     "t": "Costa de Marfil, con el 36 % (2024), seguida de Indonesia y de Ghana (10 %)",
+     "r": "El manual cita el cacao entre los grandes productos de exportación del golfo de Guinea (4.1 e).",
+     "ok": true
+    },
+    {
+     "t": "Nigeria",
+     "r": "Es el quinto (6,7 %)."
+    },
+    {
+     "t": "Brasil",
+     "r": "Hoy produce menos del 5 %."
+    },
+    {
+     "t": "Sudáfrica",
+     "r": "No produce cacao: el clima no lo permite."
+    }
+   ],
+   "explicacion": [
+    "La caída de Ghana desde 2020 (del 14 % al 10 %) se debe a las enfermedades de los cacaotales y a la minería ilegal de oro."
+   ],
+   "manual": "Apartados 4.1 y 4.2.2"
+  },
+  {
+   "id": "mijo",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "mijo"
+   },
+   "enunciado": "El manual asocia el mijo y el sorgo a la sabana y al Sahel. ¿Qué peso tiene África en el mijo mundial?",
+   "opciones": [
+    {
+     "t": "Produce cerca del 42 %; Níger es el segundo productor del mundo, tras la India, y Malí y Nigeria también están entre los cinco primeros",
+     "r": "Son cereales resistentes a la sequía, base de la alimentación del Sahel.",
+     "ok": true
+    },
+    {
+     "t": "Menos del 5 %",
+     "r": "Es uno de los grandes productores del mundo."
+    },
+    {
+     "t": "Todo el mijo del mundo",
+     "r": "La India es el primer productor."
+    },
+    {
+     "t": "Solo lo produce Egipto",
+     "r": "Egipto no está entre los grandes productores."
+    }
+   ],
+   "explicacion": [
+    "Abrid también el sorgo: Nigeria es el segundo productor mundial."
+   ],
+   "manual": "Apartado 4.1 d"
+  },
+  {
+   "id": "datiles",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "datiles"
+   },
+   "enunciado": "¿Qué peso tiene África en la producción de dátiles?",
+   "opciones": [
+    {
+     "t": "Cerca del 43 %: Egipto es el segundo productor mundial y Argelia el tercero, con Sudán, Túnez y Libia detrás",
+     "r": "El manual: en los oasis del Sahara el principal cultivo es la palmera datilera (4.1 c).",
+     "ok": true
+    },
+    {
+     "t": "Ninguno: los dátiles son asiáticos",
+     "r": "El norte de África es uno de los grandes productores."
+    },
+    {
+     "t": "El 100 %",
+     "r": "Arabia Saudí es el primer productor."
+    },
+    {
+     "t": "Solo los produce Marruecos",
+     "r": "Marruecos produce poco, en comparación."
+    }
+   ],
+   "explicacion": [
+    "Egipto riega sus palmerales con el agua del Nilo y en los oasis del desierto occidental."
+   ],
+   "manual": "Apartado 4.1 c"
+  },
+  {
+   "id": "oro",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "oro"
+   },
+   "enunciado": "El manual dice que África ocupa los primeros puestos del mundo en oro «(República de Sudáfrica)». ¿Qué ha cambiado?",
+   "opciones": [
+    {
+     "t": "Ghana ha adelantado a Sudáfrica: 150 t frente a 90 t en 2025. Sudáfrica, primer productor mundial hasta 2006, ha quedado por detrás de una decena de países porque sus minas son cada vez más profundas y caras",
+     "r": "En 2015 Sudáfrica producía 140 t y Ghana 85.",
+     "ok": true
+    },
+    {
+     "t": "Sudáfrica sigue siendo el primer productor mundial",
+     "r": "Hoy el primero es China."
+    },
+    {
+     "t": "África ya no produce oro",
+     "r": "Sigue siendo una de las grandes regiones productoras."
+    },
+    {
+     "t": "El oro ha sido sustituido por el cobre en Sudáfrica",
+     "r": "Sudáfrica sigue produciendo oro, pero menos."
+    }
+   ],
+   "explicacion": [
+    "Muchos otros países africanos producen oro (Malí, Burkina Faso, Sudán, Guinea, Tanzania), pero la fuente solo detalla los mayores."
+   ],
+   "manual": "Apartados 5.1 y 5.2"
+  },
+  {
+   "id": "cobalto",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "cobalto"
+   },
+   "enunciado": "¿Qué país domina la producción mundial de cobalto y por qué es estratégico?",
+   "opciones": [
+    {
+     "t": "La República Democrática del Congo, con el 74 % del total (2025): el cobalto es esencial para las baterías de los vehículos eléctricos y los móviles",
+     "r": "El manual ya citaba el cobalto de la RDC (5.2). En 2025 el país suspendió las exportaciones y luego impuso cuotas para subir los precios.",
+     "ok": true
+    },
+    {
+     "t": "Sudáfrica",
+     "r": "Sudáfrica produce sobre todo platino, oro y carbón."
+    },
+    {
+     "t": "Australia",
+     "r": "Produce poco más del 1 %."
+    },
+    {
+     "t": "Nigeria",
+     "r": "Nigeria produce petróleo, no cobalto."
+    }
+   ],
+   "explicacion": [
+    "Gran parte de la producción congoleña está en manos de empresas chinas."
+   ],
+   "manual": "Apartado 5.2"
+  },
+  {
+   "id": "cobre",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "cobre"
+   },
+   "enunciado": "El manual dice que Sudáfrica, Zambia y la RDC son los mayores productores de cobre del mundo. ¿Es así hoy?",
+   "opciones": [
+    {
+     "t": "En parte: la RDC es el segundo productor mundial (14 %) y Zambia el séptimo (4 %), pero el primero es Chile y Sudáfrica ya no destaca",
+     "r": "El Copperbelt de Zambia y Katanga (RDC) forman una sola región minera.",
+     "ok": true
+    },
+    {
+     "t": "Sí, los tres son los tres primeros",
+     "r": "Chile, la RDC y Perú son los tres primeros."
+    },
+    {
+     "t": "No: África ya no produce cobre",
+     "r": "Produce cerca del 18 %."
+    },
+    {
+     "t": "Sudáfrica es el primero",
+     "r": "Sudáfrica produce muy poco cobre."
+    }
+   ],
+   "explicacion": [
+    "La RDC ha multiplicado su producción de cobre desde 2015 con nuevas minas como Kamoa-Kakula."
+   ],
+   "manual": "Apartado 5.2"
+  },
+  {
+   "id": "bauxita",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "bauxita"
+   },
+   "enunciado": "¿Qué país africano es el primer productor mundial de bauxita?",
+   "opciones": [
+    {
+     "t": "Guinea, con el 34 % del total en 2025, por delante de Australia y China",
+     "r": "El manual cita la bauxita del oeste del continente (5.2), ligada a sedimentos recientes.",
+     "ok": true
+    },
+    {
+     "t": "Ghana",
+     "r": "Produce bauxita, pero mucha menos."
+    },
+    {
+     "t": "Sudáfrica",
+     "r": "No produce bauxita."
+    },
+    {
+     "t": "Egipto",
+     "r": "No produce bauxita."
+    }
+   ],
+   "explicacion": [
+    "Casi toda se exporta sin transformar, sobre todo a China: es el modelo de dependencia de las materias primas."
+   ],
+   "manual": "Apartado 5.2"
+  },
+  {
+   "id": "uranio",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "uranio"
+   },
+   "enunciado": "El manual dice que Níger y Namibia son el cuarto y el quinto productor mundial de uranio. ¿Cómo están hoy?",
+   "opciones": [
+    {
+     "t": "Namibia ha subido al tercer puesto (12 % en 2024), mientras que Níger ha caído al octavo (1,6 %) tras el golpe de Estado de 2023 y la nacionalización de la mina de Arlit",
+     "r": "Kazajistán y Canadá son los dos primeros productores mundiales.",
+     "ok": true
+    },
+    {
+     "t": "Los dos son los dos primeros",
+     "r": "El primero es Kazajistán."
+    },
+    {
+     "t": "Los dos han dejado de producir",
+     "r": "Namibia produce más que nunca."
+    },
+    {
+     "t": "No han cambiado",
+     "r": "Han cambiado mucho."
+    }
+   ],
+   "explicacion": [
+    "El manual dice que África produce un tercio del uranio mundial: en realidad, ni en 2015 llegaba al 15 %."
+   ],
+   "manual": "Apartado 5.2"
+  },
+  {
+   "id": "petroleo",
+   "vista": {
+    "pestana": "produccion",
+    "producto": "petroleo"
+   },
+   "enunciado": "¿Qué parte del petróleo mundial produce hoy África?",
+   "opciones": [
+    {
+     "t": "El 7,6 % en 2024, frente al 10,3 % que da el manual para 2015; Nigeria, Argelia, Angola, Libia y Egipto siguen siendo los mayores productores",
+     "r": "La guerra de Libia, los robos y los sabotajes en el delta del Níger y el agotamiento de los campos explican la caída.",
+     "ok": true
+    },
+    {
+     "t": "La mitad",
+     "r": "Es mucho menos."
+    },
+    {
+     "t": "Nada",
+     "r": "Sigue siendo un gran exportador."
+    },
+    {
+     "t": "Más que Oriente Medio",
+     "r": "Oriente Medio produce más del triple."
+    }
+   ],
+   "explicacion": [
+    "Nuevos productores: Senegal (desde 2024) y, pronto, Uganda."
+   ],
+   "manual": "Apartado 5.2"
+  },
+  {
+   "id": "energia",
+   "vista": {
+    "pestana": "energia",
+    "paisA": "DZA",
+    "paisB": "ZAF"
+   },
+   "enunciado": "En el balance energético, comparad Argelia y Sudáfrica. ¿Qué diferencia hay?",
+   "opciones": [
+    {
+     "t": "Argelia produce mucho más petróleo y gas del que consume y exporta el resto; Sudáfrica depende del carbón, que cubre más de dos tercios de su consumo y casi toda su electricidad",
+     "r": "El manual: petróleo y gas en el norte y el oeste; carbón en el área meridional (5.2).",
+     "ok": true
+    },
+    {
+     "t": "Las dos dependen de la energía nuclear",
+     "r": "Solo Sudáfrica tiene una central nuclear, y aporta poco."
+    },
+    {
+     "t": "Argelia importa casi toda su energía",
+     "r": "Es uno de los grandes exportadores de gas del mundo."
+    },
+    {
+     "t": "Las dos dependen de la hidroelectricidad",
+     "r": "La hidroelectricidad es mínima en los dos."
+    }
+   ],
+   "explicacion": [
+    "El Energy Institute solo desglosa el consumo de cuatro países africanos. Las series no incluyen la leña ni el carbón vegetal, la principal energía de los hogares en gran parte del continente."
+   ],
+   "manual": "Apartado 5.2"
+  },
+  {
+   "id": "empleo-agrario",
+   "vista": {
+    "pestana": "agrario",
+    "indicador": "empleo_agrario"
+   },
+   "enunciado": "En la evolución del sector agrario, comparad el empleo agrario del África subsahariana con el del mundo. ¿Qué veis?",
+   "opciones": [
+    {
+     "t": "La agricultura sigue empleando a casi la mitad de los trabajadores del África subsahariana (49 % en 2025, 60 % en 2000), el doble que la media mundial (26 %)",
+     "r": "El manual: la agricultura emplea a más del 50 % de la población activa (apartado 4).",
+     "ok": true
+    },
+    {
+     "t": "El empleo agrario es menor que en España",
+     "r": "En España es del 3 %."
+    },
+    {
+     "t": "Ha desaparecido",
+     "r": "Sigue siendo el primer sector."
+    },
+    {
+     "t": "Ha subido desde 2000",
+     "r": "Ha bajado once puntos."
+    }
+   ],
+   "explicacion": [
+    "Abrid también el rendimiento de los cereales: 1.453 kg/ha en el África subsahariana, un tercio de la media mundial."
+   ],
+   "manual": "Apartado 4"
+  },
+  {
+   "id": "rendimiento",
+   "vista": {
+    "pestana": "agrario",
+    "indicador": "rendimiento_cereales"
+   },
+   "enunciado": "¿Qué país africano tiene rendimientos de cereales comparables a los de los países desarrollados?",
+   "opciones": [
+    {
+     "t": "Egipto (más de 7.000 kg/ha), gracias al regadío del Nilo, muy por encima de España (unos 3.800)",
+     "r": "El manual destaca la agricultura intensiva de regadío del valle del Nilo (4.2.1).",
+     "ok": true
+    },
+    {
+     "t": "Níger",
+     "r": "Con menos de 600 kg/ha, tiene uno de los rendimientos más bajos del mundo."
+    },
+    {
+     "t": "La RDC",
+     "r": "Produce menos de 900 kg/ha."
+    },
+    {
+     "t": "Ninguno",
+     "r": "Egipto y Sudáfrica tienen rendimientos altos."
+    }
+   ],
+   "explicacion": [
+    "Etiopía ha más que duplicado sus rendimientos desde 2000 (de 1.116 a 2.632 kg/ha)."
+   ],
+   "manual": "Apartados 4 y 4.2.1"
+  }
+ ]
+}

@@ -17,6 +17,12 @@
   // Asia meridional y oriental (capítulo 5): solo ciudades de 500.000 hab. o más, capitales y las tres mayores de cada país,
   // agrupadas por el código de ciudad de la ONU (City_Code) porque en China hay muchos nombres repetidos.
   const ASIA = "TUR,SYR,LBN,ISR,PSE,JOR,IRQ,IRN,SAU,KWT,BHR,QAT,ARE,OMN,YEM,AFG,PAK,IND,NPL,BTN,BGD,LKA,MDV,MMR,THA,LAO,KHM,VNM,MYS,SGP,IDN,PHL,BRN,TLS,CHN,HKG,MAC,MNG,PRK,KOR,TWN".split(",");
+  // África (capítulo 6): misma regla que Asia (500.000 hab. o más en algún año, capitales y las tres mayores de cada país,
+  // agrupadas por City_Code). En urbano_nacional.txt se añadieron los agregados de la ONU sin código ISO:
+  // AFRICA -> AFR, Sub-Saharan Africa -> SSA, Northern Africa -> AFN, Western Africa -> AFO, Middle Africa -> AFC,
+  // Eastern Africa -> AFE, Southern Africa -> AFS (no se usan NAF, MAF ni SAF porque MAF es San Martín y NAM, Namibia).
+  // Las dos filas de Manzini (Esuatini), con códigos distintos para 1975-2010 y 2025-2050, se unieron en una.
+  const AFRICA = "DZA,AGO,BEN,BWA,BFA,BDI,CMR,CPV,CAF,TCD,COM,COD,COG,CIV,DJI,EGY,GNQ,ERI,SWZ,ETH,GAB,GMB,GHA,GIN,GNB,KEN,LSO,LBR,LBY,MDG,MWI,MLI,MRT,MUS,MAR,MOZ,NAM,NER,NGA,RWA,STP,SEN,SYC,SLE,SOM,ZAF,SSD,SDN,TZA,TGO,TUN,UGA,ESH,ZMB,ZWE".split(",");
   const COMPARAR = "USA,CAN,JPN,CHN,IND,BRA,NGA,TUR,AUS,MEX,EGY,KOR,NZL".split(",");
   const BASE = "https://population.un.org/wup/assets/Download/";
 

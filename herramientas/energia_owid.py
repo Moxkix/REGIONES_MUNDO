@@ -104,7 +104,7 @@ def main(csv_path):
         if not ener:
             continue
         inverso = {v: k for k, v in iso.items()}
-        inverso.update({"UE27": "European Union (27)", "MUNDO": "World"})
+        inverso.update({"UE27": "European Union (27)", "MUNDO": "World", "AFRICA": "Africa"})
         primero = ener.get("desde", 1990)
         series = {}
         for cod in ener["paises"]:

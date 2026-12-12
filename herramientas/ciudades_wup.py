@@ -4,7 +4,7 @@ Uso: python3 herramientas/ciudades_wup.py
 
 Lee herramientas/wup2025/*.txt (ver extraer.js) y la población total de datos/poblacion/<ID>.json
 (WPP 2024) y escribe:
-  datos/ciudades/ciudades.json      ciudades de 100 000 hab. o más (500 000 en Asia meridional y oriental), 1975-2050
+  datos/ciudades/ciudades.json      ciudades de 100 000 hab. o más (500 000 en Asia meridional y oriental y en África), 1975-2050
   datos/ciudades/urbanizacion.json  porcentaje de población urbana (definiciones nacionales), 1950-2050
   datos/ciudades/tamano.json        peso de las ciudades por tamaño en la población de cada país
 """
@@ -88,12 +88,31 @@ NOMBRES = {
     "Masqąt (Muscat)": "Mascate", "Ad-Dawhah (Doha)": "Doha", "Abū Ẓabī (Abu Dhabi)": "Abu Dabi", "Dubai": "Dubái",
     "Al-Manāmah (Manama)": "Manama", "Aden ('Adan)": "Adén", "Ulaanbaatar": "Ulán Bator", "Islāmābād": "Islamabad",
     "Jerusalem": "Jerusalén", "Al-Quds (East Jerusalem)": "Jerusalén Este", "Makkah (Mecca)": "La Meca",
-    "Esfahan": "Isfahán", "Tamar (Hong Kong)": "Hong Kong", "Macau - Zhuhai": "Macao-Zhuhai", "Cape Town": "Cuttack",
+    "Esfahan": "Isfahán", "Tamar (Hong Kong)": "Hong Kong", "Macau - Zhuhai": "Macao-Zhuhai",
+    # África
+    "El Djazaïr (Algiers)": "Argel", "Oran": "Orán", "Constantine": "Constantina", "Boumerdes": "Bumerdés",
+    "Al-Qahirah (Cairo)": "El Cairo", "Alexandria": "Alejandría", "Aswan": "Asuán", "Asyut": "Asiut", "Faiyum": "El Fayum",
+    "Banha": "Benha", "El Mansura": "Mansura", "Al Zaqaziq": "Zagazig", "El Mahalla El Kubra": "Mahalla el-Kubra",
+    "Suhaj": "Sohag", "Al Minya": "Minia", "Al Ismailiya": "Ismailía", "Damietta": "Damieta", "Rosetta": "Rosetta (Rashid)",
+    "Beni Suef": "Beni Suef", "شبلنجة": "Shiblanga", "Ţarābulus (Tripoli)": "Trípoli", "Benghazi": "Bengasi", "Tunis": "Túnez",
+    "Tangier": "Tánger", "Marrakesh": "Marrakech", "Meknes": "Mequinez", "Tétouan": "Tetuán", "Laayoune (El-Aaiun)": "El Aaiún",
+    "Nouakchott": "Nuakchot", "Nouadhibou": "Nuadibú", "Abidjan": "Abiyán", "Yamoussoukro": "Yamusukro",
+    "Ouagadougou": "Uagadugú", "N'Djaména": "Yamena", "Yaoundé": "Yaundé", "Douala": "Duala", "Kinshasa": "Kinsasa",
+    "Kasaï-Oriental": "Mbuji-Mayi", "Ādīs Ᾱbeba (Addis Ababa)": "Adís Abeba", "Muqdisho (Mogadishu)": "Mogadiscio",
+    "Al-Kharṭūm (Khartoum)": "Jartum", "Johannesburg": "Johannesburgo", "Cape Town": "Ciudad del Cabo",
+    "Gqeberha": "Gqeberha (Port Elizabeth)", "Lilongwe": "Lilongüe", "Bujumbura": "Buyumbura", "Djibouti": "Yibuti",
+    "Coyah (Conacry)": "Conakri", "Bissau": "Bisáu", "Juba": "Yuba", "Cotonou": "Cotonú", "Porto-Novo": "Porto Novo",
+    "Abuja": "Abuya", "Ibadan": "Ibadán", "São Tomé": "Santo Tomé", "Zanzibar City": "Zanzíbar", "Mek'elē": "Mekele",
+    "Gonder": "Gondar", "Wad Madanī": "Wad Medani", "Al-Ubayyid": "El Obeid", "Al-Fashir": "El Fasher",
+    "Port Sudan": "Port Sudán", "Massawa": "Massaua", "João Teves": "João Teves (isla de Santiago)",
+    "Klipgat": "Klipgat (norte de Pretoria)", "Evaton": "Evaton (Vaal)", "Masetjhaba View": "Masetjhaba View (East Rand)",
+    "Chief Albert Luthuli Park": "Chief Albert Luthuli Park (East Rand)",
 }
 # Ciudades con el mismo nombre en un país: se distinguen por la longitud (redondeada) del centro
 HOMONIMOS = {("CHN", "Suzhou", 117): "Suzhou (Anhui)", ("CHN", "Suzhou", 121): "Suzhou (Jiangsu)",
              ("CHN", "Fuyang", 116): "Fuyang (Anhui)", ("CHN", "Fuyang", 120): "Fuyang (Hangzhou)",
-             ("CHN", "Yingkou", 110): "Yingkou [Hunan, según la ONU]", ("CHN", "Yingkou", 122): "Yingkou (Liaoning)"}
+             ("CHN", "Yingkou", 110): "Yingkou [Hunan, según la ONU]", ("CHN", "Yingkou", 122): "Yingkou (Liaoning)",
+             ("IND", "Cape Town", 86): "Cuttack"}
 
 
 def num(x):
@@ -145,7 +164,8 @@ def main():
                 "partidas por un río aparecen en dos núcleos. Perm (Rusia, un millón de habitantes) no figura en el archivo de la ONU. "
                 "En la llanura del Ganges y en Kerala la población rural es tan densa que la rejilla forma «ciudades» de millones de "
                 "habitantes con el nombre de una localidad pequeña (Hajipur, en Bihar, casi 10 millones): son, en realidad, campos "
-                "densísimamente poblados. En Asia meridional y oriental se incluyen las ciudades de 500.000 hab. o más en algún año, "
+                "densísimamente poblados; lo mismo ocurre en el valle del Nilo (Luxor, con más de 4 millones) y en el sureste de Nigeria. "
+                "En Asia meridional y oriental y en África se incluyen las ciudades de 500.000 hab. o más en algún año, "
                 "las capitales y las tres mayores de cada país; en el resto de regiones, las de 100.000 o más. "
                 "Hasta 2025 son estimaciones; 2035 y 2050 son proyecciones. Población en miles.",
         "anios": ANIOS, "ultimoEstimado": 2025,
@@ -189,9 +209,11 @@ def main():
         "anios": ANIOS_U,
         "agregados": {"URSS15": "Antigua URSS (15 Estados)", "UE27": "Unión Europea (27)", "EUR": "Europa", "EEU": "Europa oriental",
                       "NEU": "Europa del norte", "SEU": "Europa del sur", "WEU": "Europa occidental", "CAS": "Asia central",
-                      "NAM": "América del Norte", "DEV": "Regiones desarrolladas", "WLD": "Mundo",
+                      "AMN": "América del Norte", "DEV": "Regiones desarrolladas", "WLD": "Mundo",
                       "EAS": "Asia oriental", "SEA": "Sureste asiático", "SAS": "Asia meridional", "WAS": "Asia occidental",
                       "LDR": "Regiones menos desarrolladas",
+                      "AFR": "África", "SSA": "África subsahariana", "AFN": "África del Norte", "AFO": "África occidental",
+                      "AFC": "África central", "AFE": "África oriental", "AFS": "África austral",
                       **{r["id"]: r["titulo"] for r in catalogo if r["id"] in series}},
         "series": series,
     }, open(os.path.join(SALIDA, "urbanizacion.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
