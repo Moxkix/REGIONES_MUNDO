@@ -88,3 +88,7 @@ svg .fila-tam.region text.rot { font-weight: 600; }
   .controles-ciudades .modo-corto label { padding: .35rem .45rem; font-size: .78rem; }
   .tarjeta-red ol { columns: 1; }
 }
+
+/* Selector «Ir a una ciudad» (alternativa con teclado al clic en el mapa) */
+.ir-ciudad { display: flex; align-items: center; gap: .5rem; margin: .5rem 0 0; font-family: var(--sans); font-size: .85rem; }
+.ir-ciudad select { max-width: 22rem; }

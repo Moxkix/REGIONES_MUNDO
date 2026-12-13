@@ -35,6 +35,10 @@
       <div class="rejilla-ciudades">
         <figure class="marco-mapa">
           <svg id="mapa-ciudades" role="img" aria-label="Mapa de las ciudades de la región, con círculos proporcionales a su población"></svg>
+          <div class="ir-ciudad">
+            <label for="ir-ciudad">Ir a una ciudad</label>
+            <select id="ir-ciudad"><option value="">Elige una ciudad…</option></select>
+          </div>
           <div class="mapa-controles">
             <button type="button" id="mapa-mas" aria-label="Acercar">+</button>
             <button type="button" id="mapa-menos" aria-label="Alejar">−</button>
@@ -44,7 +48,7 @@
         <div class="panel-ciudad">
           <figure class="fig-ranking">
             <figcaption id="tit-ranking"></figcaption>
-            <svg id="ranking-ciudades" role="img" aria-label="Las mayores ciudades de la región"></svg>
+            <svg id="ranking-ciudades" role="group" aria-label="Las mayores ciudades de la región"></svg>
           </figure>
           <div id="ficha-ciudad" class="ficha-ciudad" aria-live="polite"></div>
         </div>

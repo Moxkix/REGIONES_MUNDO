@@ -72,7 +72,7 @@
         const pag = paginaFoto(foto), bus = busqueda(foto);
         aviso.innerHTML = pendiente
           ? "<span>Fotografía pendiente de incorporar.</span>" + (!(op && op.mini) && bus ? ' <a href="' + bus + '" target="_blank" rel="noopener">Buscar en Wikimedia Commons</a>' : "")
-          : "<span>No se ha podido cargar la fotografía.</span>" + (pag ? ' <a href="' + pag + '" target="_blank" rel="noopener">Abrirla en Wikimedia Commons</a>' : "");
+          : "<span>No se ha podido cargar la fotografía.</span>" + (pag && !(op && op.mini) ? ' <a href="' + pag + '" target="_blank" rel="noopener">Abrirla en Wikimedia Commons</a>' : "");
         img.replaceWith(aviso);
       };
       if (!fuentes.length) { fallo(true); return; }

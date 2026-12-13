@@ -74,8 +74,8 @@
       document.getElementById("b-paises").innerHTML =
         '<h2 id="t-paises">Datos por país</h2><p>' + RM.esc(D.nota) + "</p>" +
         '<div class="tabla-desplazable"><table class="datos tabla-paises"><thead><tr>' +
-        cols.map(([c, t, , num]) => '<th class="' + (num ? "num" : "") + '"><button type="button" data-c="' + c + '"' +
-          (orden[0] === c ? ' aria-sort="' + (orden[1] > 0 ? "ascending" : "descending") + '"' : "") + ">" + t + "</button></th>").join("") +
+        cols.map(([c, t, , num]) => '<th class="' + (num ? "num" : "") + '"' +
+          (orden[0] === c ? ' aria-sort="' + (orden[1] > 0 ? "ascending" : "descending") + '"' : "") + '><button type="button" data-c="' + c + '">' + t + "</button></th>").join("") +
         "</tr></thead><tbody>" + f.map((d) => "<tr>" + cols.map(([c, , dec, num]) => {
           let v = d[c];
           if (c === "poblacion" && v != null) v = v / 1e6;

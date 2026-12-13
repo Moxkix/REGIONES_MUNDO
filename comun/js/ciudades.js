@@ -41,6 +41,13 @@
     const hayProy = Y[Y.length - 1] > ULT;
     const ciudades = todas.filter((c) => REGION.includes(c.pais));
     const porClave = new Map(ciudades.map((c) => [c.clave, c]));
+    // Selector «Ir a una ciudad»: la misma ficha que al pulsar un círculo, accesible con teclado
+    const irCiudad = document.getElementById("ir-ciudad");
+    if (irCiudad) {
+      ciudades.slice().sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
+        .forEach((c) => irCiudad.add(new Option(c.nombre + " (" + nombre(c.pais) + ")", c.clave)));
+      irCiudad.addEventListener("change", () => { const c = porClave.get(irCiudad.value); if (c) elegir(c); });
+    }
     const val = (c, y) => c.v[iy(y)];
     const fuenteC = '<a href="' + D.url + '">' + RM.esc(D.fuente) + "</a>";
     const ficha = RM.fichaFlotante();
@@ -175,7 +182,9 @@
       const svg = d3.select("#ranking-ciudades").attr("viewBox", [0, 0, W, H]);
       svg.selectAll("*").remove();
       const g = svg.selectAll("g").data(top).join("g").attr("transform", (c, i) => "translate(0," + (i * fila + 4) + ")")
-        .style("cursor", "pointer").on("click", (ev, c) => elegir(c));
+        .style("cursor", "pointer").on("click", (ev, c) => elegir(c))
+        .attr("tabindex", 0).attr("role", "button")
+        .on("keydown", (ev, c) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); elegir(c); } });
       g.append("text").attr("class", "rot").attr("x", izq - 6).attr("y", 13).attr("text-anchor", "end")
         .text((c) => c.nombre.length > 22 ? c.nombre.slice(0, 21) + "…" : c.nombre).append("title").text((c) => c.nombre + " (" + nombre(c.pais) + ")");
       g.append("rect").attr("class", (c) => "barra-c" + (c.cap ? " capital" : "") + (M.elegida === c ? " elegida" : ""))
@@ -185,6 +194,7 @@
 
     function elegir(c) {
       M.elegida = c;
+      if (irCiudad && irCiudad.value !== c.clave) irCiudad.value = c.clave;
       pintarMapa();
       const el = document.getElementById("ficha-ciudad");
       const pts = Y.map((y, i) => ({ y, v: c.v[i] })).filter((d) => d.v != null);

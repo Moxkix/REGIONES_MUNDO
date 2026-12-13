@@ -255,6 +255,8 @@
     sx.addEventListener("change", () => { X.x = sx.value; pintarExplorador(false); });
     sy.addEventListener("change", () => { X.y = sy.value; pintarExplorador(false); });
     document.getElementById("ex-rastro").addEventListener("change", (e) => { X.rastro = e.target.checked; pintarExplorador(false); });
+    const exPais = document.getElementById("ex-pais");
+    exPais.addEventListener("change", () => { X.elegido = exPais.value || null; pintarExplorador(false); });
     const playEx = document.getElementById("ex-play");
     playEx.addEventListener("click", () => {
       if (X.play) { clearInterval(X.play); X.play = null; playEx.textContent = "Reproducir"; return; }
@@ -306,6 +308,15 @@
       ejes.append("text").attr("class", "rot region").attr("x", W - m.r).attr("y", H - 8).attr("text-anchor", "end").text(IND[X.x].nombre);
       ejes.append("text").attr("class", "rot region").attr("x", m.l).attr("y", m.t - 4).text(IND[X.y].nombre);
 
+      // «Seguir un país»: lista de los países del gráfico, sincronizada con la burbuja elegida
+      const exSel = document.getElementById("ex-pais");
+      if (exSel && exSel.options.length - 1 !== ids.length) {
+        const previo = X.elegido;
+        exSel.length = 1;
+        ids.slice().sort((a, b) => nombre(a).localeCompare(nombre(b), "es")).forEach((id) => exSel.add(new Option(nombre(id), id)));
+        exSel.value = previo || "";
+      }
+      if (exSel) exSel.value = X.elegido || "";
       const puntos = ids.map((id) => {
         const vx = valor(X.x, id, X.anio), vy = valor(X.y, id, X.anio), vp = valor("poblacion", id, X.anio);
         return vx && vy ? { id, x: vx[0], y: vy[0], ax: vx[1], ay: vy[1], p: vp ? vp[0] : 0 } : null;
